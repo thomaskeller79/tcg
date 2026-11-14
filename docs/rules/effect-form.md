@@ -2,7 +2,7 @@
 
 *The internal structure every card's and ability's rules text is written in. Card text shown to players may use shorter wording ("you may," "kicker," "choose one or more"); every such wording must translate into this form. Kept deliberately compact, so that a card validator or an AI can read and check it.*
 
-**Decisions:** D83, D91, D92, D94, D95, D96, D104, D108, D130, D135, D141, D142, D148, D149, D150, D155, D162, D164 (`history/decisions.md`)
+**Decisions:** D83, D91, D92, D94, D95, D96, D104, D108, D130, D135, D141, D142, D148, D149, D150, D155, D162, D164, D171 (`history/decisions.md`)
 
 ---
 
@@ -15,12 +15,13 @@ option      ::= [(cost)] selection* (instruction | nested)*               -- opt
 nested      ::= [condition] chooser choose count [repeatable] at resolution option+   -- only inside a cast-time option; its options hold instructions only
 selection   ::= name := chooser choose count [at resolution] constraint* [(cost)]
 count       ::= min..max                                                  -- integers or expressions over variables
-instruction ::= [output :=] [condition] verb arg*
+instruction ::= basic+                                                     -- carried out together (D171)
+basic       ::= [output :=] [condition] verb arg*
 condition   ::= predicate over variables, selections, outputs, game state
 arg         ::= name | reference | card name | creation triple
 ```
 
-An effect is a list of choices, each a list of options, each a list of instructions. Card text may be worded differently and compiles into this form, possibly with a blow-up (an effect shared by several options is restated in each).
+An effect is a list of choices, each a list of options, each a list of instructions, each a block of basic instructions. A block is flat: it holds basic instructions only, never another block or a choice. The basic instructions of one instruction are checked together and run in declared order, and the death check, observation and triggers come once, after the whole instruction (`interaction-stack.md` §Resolution). Card text may be worded differently and compiles into this form, possibly with a blow-up (an effect shared by several options is restated in each).
 
 **One level of nesting, bounded by time (D135).** An option of a choice made at casting may contain a choice made at resolution where an instruction would stand, with its own chooser and an optional condition: "(fell a creature you control) T1's controller chooses: they discard, or you draw." An option of a choice made at resolution holds only instructions. Choices at casting never nest — they are all yours and made at once, so they flatten into one menu.
 
@@ -30,7 +31,7 @@ An effect is a list of choices, each a list of options, each a list of instructi
 
 Until the game runs end to end, only cards of this restricted shape are legal (D104). Every such card is a valid card in the full form, so extending the scope only adds.
 
-- **Rules text** is targets (objects selected at cast, any number) plus a **sequence of instructions** (`verb arg*`), run in card order — one effect with one option, chosen by you, at cast.
+- **Rules text** is targets (objects selected at cast, any number) plus a **sequence of instructions** (each a block of basic instructions `verb arg*`), run in card order — one effect with one option, chosen by you, at cast.
 - **Not in scope:** modes, conditions, outputs, repeatable picks, choices at resolution, choosers other than you. A Pretend on a creation shows a different permanent, never none (D155).
 - **A permanent card** has no target but its implicit location.
 - **Abilities** of a permanent (static, triggered, activated) follow the same shape, and function only on the Island (an activated one through its Trace). Abilities that function from Hand, Library or Discard are not in scope, with one exception: **card statics restricting the card's own location target** (D110) — the Slice filter (D32, e.g. Flying: enters in Sky) and restrictions such as "can only target a terrain holding a Remnant you control."
@@ -65,21 +66,21 @@ Picks of a repeatable effect run in **menu order**, repeats back to back.
 
 ## Outputs
 
-An instruction can bind an output for later instructions in the same option. **The output is the instruction's state diff** — everything it changed, including the permanents it felled (they fall immediately after it, `interaction-stack.md` §Resolution) — and conditions and arguments query it ("how many creatures fell"). An output exists only during its trace's resolution; it never reaches the trace's stored state, so Remand never touches it. It is in one of three states:
+A basic instruction can bind an output for later instructions in the same option. **The output is the basic instruction's state diff** — everything it changed, including the permanents it felled (they fall right after its instruction, `interaction-stack.md` §Resolution) — and conditions and arguments query it ("how many creatures fell"). An output exists only during its trace's resolution; it never reaches the trace's stored state, so Remand never touches it. It is in one of three states:
 
-- **unbound** — its instruction didn't run (its condition was false, or it read an unbound output);
-- **empty** — its instruction ran or fizzled and affected nothing ("up to 2 target creatures gain trample" with 0 targets);
+- **unbound** — its basic instruction didn't run (its condition was false, or it read an unbound output);
+- **empty** — its basic instruction ran or failed and affected nothing ("up to 2 target creatures gain trample" with 0 targets);
 - **a value.**
 
-**An instruction that reads an unbound output doesn't run, and its own output is unbound too.** So "didn't happen" propagates and is never mistaken for "happened, with no effect": after `felled := [if X ≥ 2] damage(T, 3)`, "if it did not fall this way" (`[if felled = ∅]`) is true only when the damage actually happened (or fizzled) without felling anything.
+**A basic instruction that reads an unbound output doesn't run, and its own output is unbound too.** So "didn't happen" propagates and is never mistaken for "happened, with no effect": after `felled := [if X ≥ 2] damage(T, 3)`, "if it did not fall this way" (`[if felled = ∅]`) is true only when the damage actually happened (or fizzled) without felling anything.
 
 ## Conditions
 
-A condition sits on the instruction only. A condition on a fact already settled at cast (a variable) collapses into the trace text when that step completes; any other condition is evaluated just before its instruction runs (`interaction-stack.md` §Resolution).
+A condition sits on the basic instruction only. A condition on a fact already settled at cast (a variable) collapses into the trace text when that step completes; any other condition is evaluated in its instruction's check, just before the instruction runs; a basic instruction whose condition is false drops out of its instruction (`interaction-stack.md` §Resolution).
 
 ## Instructions (D141)
 
-**Every instruction is apply(object, f_true, f_A, f_B, f_NA, f_NB)** underneath (D149, D162): one function for the true value and one for each observer's belief (both Champions and both neutral seats), "keep" and "set to `?`" included. Card text states only the true effect; each copy carries out the trace as it believes it (`asymmetric-information.md` §Deduced properties), and *Pretend* (D150) supplies what the other copies believe. A target is trace content: the same object in every copy unless a Pretend names another; a non-targeted effect names nothing, and each copy applies it to the permanents it believes in (D164).
+**Every basic instruction is apply(object, f_true, f_A, f_B, f_NA, f_NB)** underneath (D149, D162): one function for the true value and one for each observer's belief (both Champions and both neutral seats), "keep" and "set to `?`" included. Card text states only the true effect; each copy carries out the trace as it believes it (`asymmetric-information.md` §Deduced properties), and *Pretend* (D150) supplies what the other copies believe. A target is trace content: the same object in every copy unless a Pretend names another; a non-targeted effect names nothing, and each copy applies it to the permanents it believes in (D164).
 
 The basic instructions are a slim set for the engine; card text may use **aliases** chosen for clarity ("draw" for a move from Library to Hand, "return to Hand" for a put, "counter" for destroying a trace; names in `PLAN.md` Track A item 39).
 
@@ -91,6 +92,8 @@ The basic instructions are a slim set for the engine; card text may use **aliase
 | Stats (D143) | deal damage, heal, ±Health; slow, quicken, ±Energy; ±Power; gain or lose an ability |
 | Resources | add mana |
 | Island | attach, detach, gain control, bond, unbond, raise, attack, defend |
+
+**Attack** is one fight — attacker, target (terrain, Slice, entity), defenders; Attacks merged into one trace are fights of one instruction (D171, `interaction-stack.md` §Combat integration).
 
 Put, copy and create are essentially identical, as are destroy and cease to exist; they stay apart until cards show whether they need to differ. What refers to an object (a modifier, an equipped Item, a target on the stack) survives a move, not a put.
 

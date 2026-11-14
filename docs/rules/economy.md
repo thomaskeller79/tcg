@@ -2,7 +2,7 @@
 
 *The full resource model in one place. There are **two** resources — mana and Energy — and the same shape — "mana access + a private action budget" — repeats for every actor, **including the Champion and the Companion**. Learn it once, it applies everywhere (pillar 3).*
 
-**Decisions:** D8 (terrain/mana), D9 (Champion economy), D10 (Action Points), D15 (Defend cost), D22 (Companion), D45 (Speed), D47 (Activation Capacity), D48, D49 (Champion/Companion Attack), D58 (Energy), D65 (Defend once per round), D76 (first-turn Energy asymmetry), D77 (mana accounting), D87 (Terrain holds no Energy), D88, D110 (Remnant holds no Energy), D89 (summoning sickness), D92 (Instant blocks active play), D114 (Setup is entering; Haste X), D116 (`~` cost; Attack `3~En`, Defend `1~En`), D134 (connected Champion/Companion costs), D143 (stat changes), D144 (Duration), D147 (Health as a cost), D168 (Power, Health, damage), D158 (`!` drains at C5), D160 (entry Energy) — `history/decisions.md`
+**Decisions:** D8 (terrain/mana), D9 (Champion economy), D10 (Action Points), D15 (Defend cost), D22 (Companion), D45 (Speed), D47 (Activation Capacity), D48, D49 (Champion/Companion Attack), D58 (Energy), D65 (Defend once per round), D76 (first-turn Energy asymmetry), D77 (mana accounting), D87 (Terrain holds no Energy), D88, D110 (Remnant holds no Energy), D89 (summoning sickness), D92 (Instant blocks active play), D114 (Setup is entering; Haste X), D116 (`~` cost; Attack `3~En`, Defend `1~En`), D134 (connected Champion/Companion costs), D143 (stat changes), D144 (Duration), D147 (Health as a cost), D168 (Power, Health, damage), D158 (`!` drains at C5), D160 (entry Energy), D171 (merging physical actions) — `history/decisions.md`
 
 ---
 
@@ -54,8 +54,8 @@ This is pillar 5 at its purest: the base rules *are* abilities, so the engine ne
 
 ### Speed (Slow/Quick/Reactive/Instant, D45)
 Every card/ability has one of four **Speeds**, gated by what's currently sitting in **Pending** (the Aether's next-to-resolve section, D38):
-- **Slow** — controller's main phase only, Pending empty.
-- **Quick** — whenever only **Physical Traces** (the trace left by Move/Attack/Ascend/Descend) are in Pending.
+- **Slow** — controller's main phase only, Pending empty — or, for a physical ability, holding only one physical trace of yours it merges into (D171, `interaction-stack.md` §Merging physical actions).
+- **Quick** — whenever only **Physical Traces** (the trace left by Move, Attack, Ascend, Descend, Defend, Equip or Un-equip) are in Pending.
 - **Reactive** — whenever no **Instant Trace** is in Pending.
 - **Instant** — whenever no Instant is in Pending; while it sits in Pending, nothing can be actively put into the Aether and `Now` advances automatically until it has resolved — zero response window for anyone, not even another Instant. Triggers are still added and resolve normally. A deliberate simplification that keeps the top speed tier free of unbounded stack/priority-passing complexity.
 

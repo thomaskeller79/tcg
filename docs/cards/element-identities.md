@@ -131,7 +131,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 **Philosophy: until it's seen, it can be anything.** Not evil in itself, though at home in the frightening: an army nobody can count. It values possibility and privacy: what isn't known can't be held against you. Light wants every question answered; Darkness wants every question kept open.
 
 **Identity: keeps things unobserved.** Darkness doesn't make the opponent believe something false (deceit is Water's); it makes them observe nothing at all.
-- **Areas of darkness:** covers hexes so nothing inside is observed — the scenario `PLAN.md` Track A item 2 mentions. Darkness hides a place. Inside, the opponent only has deductions.
+- **Areas of darkness:** covers hexes so nothing inside is observed — a group under it moves as one trace (D171), and what the opponent sees of that is `PLAN.md` Track A item 69. Darkness hides a place. Inside, the opponent only has deductions.
 - **Hidden traces:** the opponent observes nothing of a Darkness trace, either directly or because it's cast under a cloud of darkness. Needed to make everything else here work.
 - **Hidden marks** (working name): effects Darkness puts on any permanent, whoever controls it, that help or hurt — and that the opponent doesn't even know exist. No false belief, no observation at all. A weaker relative: observing everything an enemy creature observes, without taking control of it. The extreme, hard to model: taking control by secret compulsion, so the creature still looks like the opponent's until it turns.
 - **Breaking knowledge:** makes known cards anonymous again and pushes beliefs from certain back to deduced. It doesn't destroy what the opponent knows; it makes it unreliable.

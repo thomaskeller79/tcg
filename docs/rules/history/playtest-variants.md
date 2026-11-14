@@ -302,13 +302,34 @@ slot"), and the ruin is an ordinary Structure with its own abilities.
 
 ---
 
-## Combat procedure (D117)
+## Combat procedure (D117, D171)
 
-**Current rule:** Defend is a Quick activated ability played in response to the Attack trace; its
-trace adds the creature to the Attack as a defender; defenders accumulate bit by bit; the Attack
-checks at resolution whether it is still defended. See `../interaction-stack.md` §Combat integration.
-**Playtest point:** defending bit by bit lets the defender always answer last with another body —
-watch whether combat tilts too far toward the defender (with gang-up, D13).
+**Current rule:** Attacks activated while your Attack trace is the only thing in Pending merge into
+it, one fight per attacker, also against different targets (D171). Defend is a Quick activated
+ability against a target attacking permanent; its trace adds the creature to that attacker's fight;
+defenders accumulate bit by bit; each fight checks at resolution whether it is still defended, and
+all fights resolve as one instruction. See `../interaction-stack.md` §Combat integration.
+**Playtest points:** defending bit by bit lets the defender always answer last with another body —
+watch whether combat tilts too far toward the defender (with gang-up, D13). Merged attacks show the
+defender every attacker before it commits — watch whether players ever merge, or always attack one
+at a time.
+
+### Variant — a trace closes once its controller passes · NOT ADOPTED, the fix if needed
+A trace accepts merges only until its controller first passes priority, so attackers are fixed
+before any defender is declared (declare attackers, then defenders). Dropped because the attacker
+could attack again right after the resolution anyway, the defender can still defend a late attacker,
+and attacking bit by bit offsets the defender's last word (D117). **Adopt if** joining after
+defenders are known turns out too strong.
+
+### Variant — attack merging only through a keyword · NOT ADOPTED, worth a playtest
+Attacks never merge by default; a keyword grants it, e.g. **Pack**: "`3~En`, Quick: this creature
+joins target attacking creature's Attack trace, attacking the same target; it has +1 Power while
+another creature is attacking." Pessimistic default, and merging shows up only where a card makes
+it pay off. **Against (why not adopted):** the base rules cost the same — fights in one trace, Defend
+on an attacking permanent, fights resolved as one instruction — the keyword only gates who may
+merge; and one mechanism for all physical actions was preferred, leaving room for synergies not yet
+seen (a Quick spell boosting every attacking creature). Revisit if merged attacks turn out to be
+either never used or too strong.
 
 ### Variant — combat phase · NOT ADOPTED, worth a playtest
 Action → Combat → Action, the combat phase a sequence of steps with priority windows (declare
@@ -317,8 +338,9 @@ several attackers on one hex and "who defends whom", decisions made with every a
 fewer interruptions (two windows and one defender step per combat), a clear combat moment for card
 text and the GUI. Never rejected in the records — only postponed as "simpler for now" (D3, D21).
 **Against:** loses interleaving (attack, free a hex, move through it), puts priority windows outside
-the Aether, and makes Attack not a trace while Move still is. Item 2 (simultaneous actions) could
-bring back interleaving and give the multi-attacker depth to moves too.
+the Aether, and makes Attack not a trace while Move still is. D171 gives several attackers on one
+hex and "who defends whom" inside the Aether, with interleaving kept; what it doesn't give is a
+single declare-defenders step.
 
 ### Variant — Defend counters Attack · NOT ADOPTED
 The user's option: the Attack creates a rule-made, Instant "declare defenders" trace; declaring

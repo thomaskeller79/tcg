@@ -280,6 +280,14 @@ D18's collapse to the full truth stays as the fallback for anything a card doesn
 
 ---
 
+### D117 — Defend is a Quick response to the Attack; defenders are added bit by bit; the Attack checks at resolution whether it is defended; Champion and Companion Defend doubled while bonded — replaced parts
+
+*Replaced by D171.*
+
+- **Defend is an ordinary Quick activated ability**, "Defend target attack" (`1~AP`, D116), played by an eligible creature (D115) in response to the Attack trace. It leaves a Physical Trace; when that resolves, it **adds its creature to the Attack trace as a defender** (user's precision: a change to the Attack trace's state). Not defending is passing. Both windows come from the Aether itself, with no special rule. D75's "at most one Physical Trace in Pending" becomes "at most one Slow physical action"; Defend is the one Quick physical action.
+
+---
+
 ### D110 — Remnant and Ruin are new objects; fell / destroy / raise; no "sacrifice"; card location restrictions are card statics — replaced parts
 
 *Replaced by D170.*
@@ -331,6 +339,14 @@ Lasting changes remain properties of the object; only short-term memory moves to
 *Replaced by D110.*
 
 Removal vocabulary (proposed: "destroy", "sacrifice") and how a creature ceases to exist outright, given that destroying it leaves a Grave (D88), are decided in `PLAN.md` Track A item 27.
+
+---
+
+### D95 — Effect normal form: one "choose" primitive, block scope, three-state outputs, conditions on instructions — replaced parts
+
+*Replaced by D171.*
+
+**Conditions sit on the instruction only.** Considered: conditions on the effect, or in both places — two places add no expressiveness; the instruction is where just-in-time checks happen anyway. Accepted gap, later reopened as `PLAN.md` item 33: a condition can't gate a choice.
 
 ---
 
@@ -627,6 +643,14 @@ New first-move-advantage balancing lever: the Champion of the player who goes fi
 
 ---
 
+### D45 — Speed system (Slow/Quick/Reactive/Instant) replaces D5, D23, and the enumerated priority-window list — replaced parts
+
+*Replaced by D171.*
+
+- **Slow** — controller's main phase only, and only while Pending is empty. (≈ today's sorcery-speed.)
+
+---
+
 ### D44 — Terminology: retire "Unit," adopt Actor/Object, confirm "permanent" spans both
 
 *Replaced by D103, D136.*
@@ -752,6 +776,14 @@ Zones: **Hand, Library** (deck), **Play** (permanents on the Board), and **Aethe
 
 ---
 
+### D13 — Combat damage: mutual, simultaneous, attacker-assigns, gang-up — replaced parts
+
+*Replaced by D171.*
+
+Scope: sequential → **one attacker vs a hex's declared defenders** now; many-to-many rides the deferred phased scheduler (D3).
+
+---
+
 ### D9 — Champion runs on mana + Action Points, like a creature; killing it wins — replaced parts
 
 *Replaced by D77; the Channel model was already replaced within D9.*
@@ -783,3 +815,14 @@ Board is fully visible by default; all concealment (Mist/Submerged/Mimic) is opt
 *Replaced by D45.*
 
 The engine has a real priority/stack capability (LIFO, responses-to-responses). Kept tame by: (1) priority only at **defined windows** (something goes on the stack; a Combat is declared); (2) **most default cards are sorcery-speed**, so the stack is invisible to new players. Unifies instants, combat tricks, and traps into one mechanism. **Biggest complexity commitment so far**; accepted because the user wants MTG-style interaction and it feeds the deception pillar. → `../interaction-stack.md`.
+
+---
+
+### D3 — Combat runs sequentially now, but stays revertible to a phased model
+
+*Replaced by D171.*
+
+Default: sequential resolution (declare/resolve one attack at a time), with **defend-once-per-turn** as a tactical primitive. Minor goal: model every fight as an explicit `Combat` object (`{attackers, target hex, declared defenders} → resolve`) so sequential vs. phased is only a **scheduling policy** — a later revert is a scheduler swap, not a rewrite. Simultaneous multi-attacker-on-one-hex is the feature the phased scheduler would unlock. → `../overview.md` §3–4.
+
+---
+
