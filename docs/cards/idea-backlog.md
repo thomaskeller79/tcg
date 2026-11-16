@@ -58,6 +58,23 @@ Light's and Darkness's ways are settled (`PLAN.md` Track C item 1); these are th
 
 ---
 
+## Remnants
+
+How each Element uses the dead is in `element-identities.md` (a "The dead" entry per Element, 2026-11-16); these are the card sketches from that round. Numbers are placeholders.
+
+- **Remnant traits (Corpse, Husk, Ash):** a fallen creature leaves a Remnant with the trait Corpse; raise effects ask for a Corpse. When Air calls the spirit out, Corpse becomes Husk: still a body (Metal builds with it, Water brews with it, Earth grows from it), but no raise asks for it. Fire's dead leave Ash, which phoenixes and other Fire cards ask for. Cards name what they use, never what they can't (D133). Rules side: `PLAN.md` Track A item 98.
+- **Fire:** the pyre — fell or burn your own Remnants for a burst usable only this turn; the dying flare — a Fire creature explodes when it falls and damages everything next to it; scorched ground where a Fire creature died, burning for a while; cremating enemy Remnants (the answer to Ice and Darkness); a phoenix reborn from its own Ash, so the enemy can attack or scatter the Ash to stop the rebirth.
+- **Metal:** a frame or construct that takes in parts of several Remnants, each adding one of its abilities (a Frankenstein built on metal). Considered: a dying Unit rebuilt with metal parts, half machine (saves a Unit rather than using the dead); trophies (a weapon made from a defeated enemy).
+- **Earth:** a Remnant turns into a new creature growing from it (fungi), bigger the longer it lay; decay makes its hex richer (stronger terrain, easier to bond); ancestors buried in Earth's land strengthen its living creatures there; burial sinks a body into the Root, where something breaks out later. Fossils came up for Metal (lasting forever) and may fit Earth better.
+- **Darkness:** uncounted dead (under the cloud, the opponent doesn't learn whether its attack made something fall); nameless Remnants in darkness; questioning a Remnant to learn what its creature observed; writing a Remnant's ability into a Tome; a nightmare — the Remnant haunts its killer as a hidden mark, leaking or breaking its knowledge; ravens or shades feeding on a Remnant, becoming cheap watchers.
+- **Ice:** "Raise target Corpse; it comes back exactly as it died" — one target, the whole creature, expensive; thawing — pay now, the creature returns a few rounds later (slow build); a raised Ice creature recharges slowly; keeping Remnants on ice, so nobody else can burn or take them.
+- **Water:** a Potion with "as an additional cost, consume a Remnant" — cheap and potent; a dissolving body poisons its hex for a long time; will-o'-the-wisps — a Remnant in water rises as a false light that lures enemies (onto the biters); the drowned — bodies pulled under that rise later as lures, not as an army. From the user's old notes: Water harvests souls as a resource.
+- **Air:** Last Breath keyword — "Last Breath — Move 2: when this creature falls, it may first move up to 2 for free" (variants: push an adjacent enemy, 1 damage within 2); brief ghost — "Target Corpse you own returns as a Spirit: Health 1, high Energy, Flying, its Power; at the end of the next round it fades, leaving a Husk" (the user's favourite for Air); carrying the dead — "Move up to two Remnants up to 3 hexes each", maybe with a card draw. Air is the weakest of the eight so far; worth another look.
+- **Light:** Neutral spirits from Remnants, with an agenda (avenge their death, reveal who killed them), won over the usual way; releasing — a raised, assembled or transformed creature returns to a Remnant or its parts.
+- **Without an owner:** an army of the dead (zombies, with decay). Not Darkness's (the user: zombies are Magic's black, not Darkness) and not Ice's (one perfect raise); Water's drowned is the closest. Light resurrecting (user's old notes) was dropped: Ice owns bringing a creature back, Light's dead return as Neutral spirits.
+
+---
+
 ## Items, Structures and creatures without an Element
 
 - **Masks:** an idea for Water — a mask is a false form (a Mimic as an Item).

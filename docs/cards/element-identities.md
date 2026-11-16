@@ -33,6 +33,7 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 - **Neutral actors:** Light has a general advantage with Neutral permanents. It creates Neutral actors whose Behavior favours Light — powerful early and cheap, since the opponent knows what they'll do — and existing Neutrals lean toward it (e.g. they don't attack Light creatures). Usable often because it isn't broken, unlike taking control.
 - **Restoring the true self:** cleanses a creature back to its printed stats, or flickers it, which also sends it back as what it really is.
 - **Banners:** Light's Item kind. Clearly visible to everyone, a banner affects all Units in an area around it that follow it. Unlike Fire's musical instruments it needs no Energy, and its effect lasts as long as its conditions hold.
+- **The dead return as Neutral spirits** with a will and an agenda of their own: avenging their death, naming their killer. Light doesn't resurrect; it wins a spirit over like any Neutral, ally first. Air's spirits are the Champion's; Light's are their own. Light also answers what was made from the dead: a raised, assembled or transformed creature isn't its true self, so Light releases it (a raised creature goes back to a Remnant, a construct falls apart into its parts).
 
 **Creatures: guardians and leaders.** Few, and they stand in front of the Neutral and won-over creatures that make up most of Light's army. Defending is their job, often with Defender. Transcendental: at the start of its controller's turn, all damage is removed from it — they take hits on the opponent's turn and are whole again on yours. Medium Health (enough to hold one turn), low to medium Power, medium Energy, mostly spent defending. Some fly (Air is the neighbour).
 
@@ -58,7 +59,7 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 - **Now or never:** what Fire gives is only usable this turn, then it's gone — cards drawn that must be played now, chances that burn out.
 - **Pacts:** power now, price later — the mirror of Ice's slow build (pay now, get more later). A creature gains an ability or a boost at once; the drawback waits as a trace in Future and comes due on a fixed turn. Everything is fuel, including your own future.
 - **Musical instruments:** Fire's Item kind. A bonus or ability for everyone in an area, usually costing all of the user's Energy.
-- **No corpses:** what Fire kills doesn't leave a normal Remnant. Whether it leaves nothing or something else (ash Fire can use) is open.
+- **The dead: Fire doesn't want Remnants.** Its dead burn up, explode or leave scorched ground; at most they leave Ash, which Fire can use (a phoenix is reborn from its own Ash). It also cremates the enemy's Remnants: Fire is the removal for the dead. Card sketches in `idea-backlog.md` §Remnants.
 
 **Weaknesses:** can't hold ground (its own area becomes ash); spreading doesn't pick sides and burns its own Units; runs dry in a long game.
 
@@ -84,6 +85,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **Conducting:** Metal objects connect to each other: effects pass along a chain of connected Metal Units and Structures (a Power Grid giving every connected Metal Unit +1 Power; magnetism pulling a connected Metal Unit closer).
 - **Precision:** strikes one exact target instead of an area. Lightning is Metal's: the spark runs along what Metal built.
 - **Heavy bodies:** high Health, little Energy (Iron Golem with 2 Energy is Metal in spirit); slow on its own, mobile only as part of the machine. Takes force head-on: Armor and toughness.
+- **The dead: raw material for one lasting construct.** Metal puts parts of several Remnants on a frame of its own (the jaws of one, the wings of another); the flesh is borrowed, the frame that holds it is Metal's. Each Remnant built in adds something to the one construct. Fits the dwarves, who may carry metal parts themselves.
 
 **Weaknesses:** slow and arrives late; a bare Metal Unit is unimpressive, its strength is its equipment; rigid, can't adapt, and losing the one invested Unit hurts badly; take one link out of a connected group and the rest are stranded; belongs on the Ground (Sky and Root are hard for it); predictable.
 
@@ -112,6 +114,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **The Root is its home:** Earth Units burrow (Subterranean), travel unseen and break out where nobody expected, right next to a Champion whose defenders are walled off. Root Units are expensive, which is what the ramp pays for. Its hiding is physical, not magical — it fits the idea that physical actions in the Root go unseen (`PLAN.md` Track A item 69).
 - **Striking from its own ground:** area effects like Fire's, but always starting from a terrain in Earth's own realm — an earthquake that breaks Structures or damages Units around that point, or a landslide that shoves everything in an area together, by force and downhill (Water moves things where it wants them, Air clears them away). The further the realm reaches, the further Earth can strike.
 - **Runes:** Earth's Item kind. Placed on a hex, with a lasting, possibly hidden effect there. (Needs Items that sit on a hex, not on a Unit.)
+- **The dead: new life and land.** Earth raises nothing; something new grows out of the dead (fungi and the like), and the body turns into ground. The decay feeds the land where it lies, growth takes its time (the longer a Remnant lies in the ground, the more comes out), the dead strengthen their living kin on Earth's land, and buried bodies sink into the Root to break out later as something new.
 
 **How a game goes:** a slow siege. Each turn the front moves a few hexes, the enemy realm shrinks, and in the end the Champion stands alone on a small island of its own land — and something breaks out of the ground beside it.
 
@@ -123,7 +126,6 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 
 **To think about:**
 - **Changing what a terrain is:** turning terrain into another kind, healing scorched ground, earthquakes shifting hexes. Part of the open terrain question.
-- **Earth and the dead:** the dead return to the ground and feed it (Circle of Life). A possible Earth angle on Remnants, distinct from Ice raising them unchanged.
 ## Darkness
 
 *Between Earth and Ice; opposite Light.*
@@ -138,6 +140,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **A hidden army:** gathers many creatures of all sizes and roles under its cloud. The threat is that the opponent can't count it: how big it is, what's in it, where it strikes.
 - **Ruling by fear:** on the control axis (`PLAN.md` Track C item 1) Darkness takes creatures into its full control, from any state, and never leaves one neutral: a creature ruled by fear would turn back to its old beliefs without the pressure. Sometimes it only severs a creature (it turns hostile to its old controller without joining Darkness). The mirror of Light: Light ends at ally and needs consent for the last step, Darkness skips consent. A card design option, not a must: tying the control to a condition that keeps up the pressure (an upkeep, as long as the dominating creature lives, while the creature stays in darkness, a Duration). Some evil is fine in every Element; Darkness just mustn't be all evil.
 - **Tomes:** Darkness's Item kind. A reusable machine that grants abilities: whoever reads it learns what it holds — knowledge comes from books. What a creature learned can stay hidden, so a plain soldier suddenly knows something. Balanced the usual ways (the reading costs Energy or mana, limited uses), a pact is not needed. (Sigils, marks on a creature that grant abilities, were considered and don't fit: knowledge leaves no visible marks. Maybe for another Element.)
+- **The dead: secrets and spies.** Bodies lie where it's dark. Under the cloud the opponent doesn't learn what fell, or whether anything did, and Remnants in darkness can't be told apart. The dead still know things: Darkness questions them or writes what they could do into a Tome. A Remnant can haunt its killer as a nightmare (a hidden mark that leaks or breaks the killer's knowledge), or feed carrion birds and shades that become the army's watchers. Not zombies: an army of the dead isn't Darkness's.
 
 **Creatures: an army of specialists.** Plain soldiers in different sizes, plus roles: unseen hunters (stronger while unobserved, the strike force), cloud carriers (take an area of darkness with them as they move, the backbone), watchers (scouts, invisible or seeing through enemy eyes), mark planters (put hidden marks on what they touch). Stats vary by role.
 
@@ -162,7 +165,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **Locking values:** a frozen permanent can't change, for better or worse — protects Ice's own investment or freezes an enemy before it grows. Stasis goes further: a permanent is taken out of play, held in the Aether's Future, and comes back exactly as it was.
 - **Slow build:** pay now, and the spell waits in the Aether's Future until it's ready, then arrives bigger than its cost. The mirror of Fire's "now or never": later, but bigger. While it waits the opponent sees it coming and can prepare, and Fire can speed it up before it's ready.
 - **Crystals:** Ice's Item kind. They charge up over several rounds under certain conditions, then release a big, delayed effect.
-- **Preserving the dead:** Ice keeps Remnants intact, and when it raises one it comes back exactly as it died, permanent changes included. By default a raise reads the printed card (`PLAN.md` Track C item 13); Ice would be the exception. Not armies of the dead: *that* one, unchanged. (Would need a rule: a Remnant keeps only name and traits today.)
+- **The dead: one perfect raise.** A Remnant is ice-cold and Ice keeps it intact; when Ice raises one it comes back exactly as it died, permanent changes included — what Ice failed to keep, it makes so again. Not armies of the dead: *that* one, unchanged. A raised creature is strong but slow (quick energy is heat, and heat makes it rot). The "one" shows on the cards, not as a rule: Ice raises one target Remnant, brings back the whole creature, and pays a lot and waits for it (it thaws back over rounds). By default a raise reads the printed card (`PLAN.md` Track C item 13); Ice needs a Remnant that remembers the creature as it died (`PLAN.md` Track A item 98).
 - **Freezing ground:** puts terrain bonds on hold, makes terrain impassable or passable (frozen water can be walked on).
 
 **Weaknesses:** no growth, falls behind anything that builds up; reactive, needs the opponent to act first; freezing doesn't pick sides; Fire undoes it.
@@ -190,6 +193,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **Washing back:** Bounce is Water's. Against enemies it's brutal on Metal, whose investment is exactly the permanent changes a Bounce wipes. On its own permanents it's a resource: a biter strikes once and flows back to the Mind, ready to be cast again.
 - **Healing as moving damage:** damage persists and healing is rare; Water washes damage off one Unit or shifts it onto another.
 - **Deceit:** Water takes false forms: its Units look like something else (Mimics), so its threats may not be what they seem. The opponent believes something false — unlike Darkness, where they observe nothing. Every Element has some disguise in its own way (Fire's fades with its Summon trace); Water's lasts, and it's Water's main strength. Pretends (a false claim, not a false form) sit on the knowledge axis and belong to no Element: a bluffing tool every Element uses its own way.
+- **The dead dissolve:** Water has no form, so its dead lose theirs. A Remnant is a strong ingredient (an additional cost for a cheap, potent Potion); a dissolving body poisons the ground or water around it, slow and lasting (Fire's scorched ground burns briefly, Earth's decay feeds new life); and the dead in the swamp rise as will-o'-the-wisps, false lights that lure enemies off the path.
 
 **Weaknesses:** low Power, rarely kills quickly; nothing it does lasts and its Units don't grow; needs something to push against.
 
@@ -225,6 +229,7 @@ Abilities tied to the terrain a Unit stands on (bonuses or transforming terrain)
 - **Powder clouds:** Air's Item kind. Thrown, it bursts into a cloud that stays as a zone and affects everyone who crosses it, maybe drifting with the wind.
 - **Speed:** acts at faster Speeds. The Element of the first move, not the last word.
 - **Free of the network:** cares least about how its terrain connects. Its effects don't need bonded ground, and its Units neither block nor bridge flow. Freedom and weakness in one.
+- **The dead: Air takes the spirit and leaves the body.** A Remnant is stuck in one place, the least Air-like thing there is. Air calls the spirit out for a brief ghost (no Health, lots of Energy, under the Champion's control) that strikes once and fades; the body stays behind, empty (a Husk, see `idea-backlog.md` §Remnants), so nobody can raise it. A dying Air creature's last breath is one free action as the spirit leaves; unlike with Fire's dying flare, the body stays. Air also moves Remnants around the board.
 
 **Weaknesses:** almost no Health; can't guard, block or occupy terrain to choke a bond; little lasting presence if the hit-and-run doesn't finish the game.
 
