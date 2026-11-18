@@ -2,7 +2,7 @@
 
 *The internal structure every card's and ability's rules text is written in. Card text shown to players may use shorter wording ("you may," "kicker," "choose one or more"); every such wording must translate into this form. Kept deliberately compact, so that a card validator or an AI can read and check it.*
 
-**Decisions:** D83, D91, D92, D94, D95, D96, D104, D108, D130, D135, D141, D142, D148, D149, D150, D155, D162, D164, D171 (`history/decisions.md`)
+**Decisions:** D83, D91, D92, D94, D95, D96, D104, D108, D130, D135, D141, D142, D148, D149, D150, D155, D162, D164, D171, D173 (`history/decisions.md`)
 
 ---
 
@@ -76,7 +76,7 @@ A basic instruction can bind an output for later instructions in the same option
 
 ## Conditions
 
-A condition sits on the basic instruction only. A condition on a fact already settled at cast (a variable) collapses into the trace text when that step completes; any other condition is evaluated in its instruction's check, just before the instruction runs; a basic instruction whose condition is false drops out of its instruction (`interaction-stack.md` §Resolution).
+A condition sits on the basic instruction only. A condition on a fact already settled at cast (a variable) collapses into the trace text when that step completes; any other condition is evaluated in its instruction's check, just before the instruction runs; a basic instruction whose condition is false drops out of its instruction (`interaction-stack.md` §Resolution). **A condition that reads an unknown value is false** (D173): in a copy where the value is `?` (`asymmetric-information.md` §Deduced properties). The same holds for a selection and for a modifier's condition.
 
 ## Instructions (D141)
 

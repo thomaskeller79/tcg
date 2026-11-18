@@ -4,7 +4,25 @@
 
 ---
 
+### D165 — Belief objects: a contradicted observation destroys a whole lie; damage taken is observed — replaced parts
+
+*Replaced by D173.*
+
+From **Adopted:**
+
+- **A lie is only ever destroyed, never altered.** … a contradiction on a derived belief object destroys its roots.
+
+- **When (Q-c): a contradicted observation.** … A contradiction destroys the belief objects behind the false values the contradicted instruction read, its checks included (D164: a move reads Flying and the Move surcharge, an Attack reads Ranged, an activation's timing reads Haste).
+
+---
+
 ### D164 — The observation model: what can be observed, what is certain, everything else deduced; a contradiction observes what the instruction read — replaced parts
+
+*Replaced by D172.*
+
+- **Q1** (part): An observer always observes its own objects in Mind and Island and everything in the Aether, and every terrain;
+
+- **Targets are trace content** (part): AP spent stays public, since a move's trace names its creature as content.
 
 *Replaced by D165.*
 
@@ -83,6 +101,14 @@ From **Considered and rejected:**
 ---
 
 ### D152 — Observation lives on the terrain; sight lost forgets location; a move keeps the opponent's belief — replaced parts
+
+*Replaced by D173.*
+
+- **Sight lost forgets:** a player's location belief becomes `?` when they observed the permanent before the instruction and don't after — computed from the true state, whatever the belief holds.
+
+*Replaced by D172.*
+
+- **A move keeps the opponent's belief by default** (part): it names the creature to everyone (D153).
 
 *Replaced by D164.*
 

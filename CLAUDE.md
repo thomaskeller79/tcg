@@ -21,5 +21,6 @@ The user wants to train their own vocabulary. Whenever the user uses an outdated
 | Remnant as a non-permanent object | a Remnant **is** a permanent, of type Remnant | D170 |
 | color, colors (black, red…) | **Element** (Light, Fire, Metal, Earth, Darkness, Ice, Water, Air) | D51 |
 | sacrifice (a permanent) | **fell** — there is no "sacrifice" | D110 |
+| non-physical trace | **magical** trace — a trace is physical or magical | D172 |
 
 Add a row whenever a decision settles a term the user used differently before. The current terms live in `docs/rules/glossary.md`.

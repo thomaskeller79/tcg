@@ -405,12 +405,13 @@ changes. Claude against: death should feel like a loss, and killing a buffed cre
 weaker answer whenever a raise is around. Kept the printed card as the playtest version; the
 scenarios that test it are `PLAN.md` Track C item 13.
 
-## What a contradiction reveals (D146, D164, D165)
+## What a contradiction reveals (D146, D164, D165, D173)
 
-**Current rule (D165):** an observation — the certain properties and the damage a creature takes —
+**Current rule (D165, D173):** an observation — the certain properties and the damage a creature takes —
 that contradicts what an observer's copy carried out destroys, for that observer, the belief
 objects behind the false values the instruction read (its checks included), with everything
-resting on them; each attachment is then deduced again. One Pretend is one belief object. A belief
+resting on them, and traces back through their sources until an object of the other side or a
+value the observer can't observe; each attachment is then deduced again. One Pretend is one belief object. A belief
 that is `?` stays `?`. The first three variants below differ from it only in what is observed.
 
 ### Variant — destroy on read (the base solution) · NOT ADOPTED (playtest)
@@ -509,6 +510,13 @@ value true. No replay, but one too low in that case.
   with a death check, ghosts and all in every copy.
 - **A list of changes for every value, recomputed on every read:** exact, but too much computation
   over a long game; D165 keeps such a list only where two or more lies meet on one value.
+
+### Variant — an area effect shows its caster what it hit (D173) · NOT ADOPTED, possible Element identity
+A spell into a Root the caster can't see ("1 damage to each creature in the Root of h4 and its
+neighbors") would show its caster the damage it dealt and what fell, and so where. Under D173 the
+caster's belief changes nothing for a permanent whose terrain is `?`. As a default it makes every area
+spell a scouting tool and weakens the Root; as one Element's strength (reducing uncertainty, D173 B5)
+it may be worth a card.
 
 ## Observation (D152, D164)
 
