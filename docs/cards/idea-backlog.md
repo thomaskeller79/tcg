@@ -10,19 +10,8 @@
 
 Core mechanics every Element needs in its own way (`PLAN.md` Track C item 1).
 
-### Card draw
-- **Plain draw** (Light, Water, Air in the notes): "Draw 2 cards."
-- **Filter** (Water if you draw more than you discard, else Air; Ice also had a filtering variant): "Draw 3 cards, then discard 1." (could also be Metal)
-- **Replace** (Air: improves the hand without changing its size): "Discard 2 cards, then draw 2 cards." / "Draw 2 cards, then discard 2 cards."
-- **Selection** (Light: makes possible futures visible and lets you pick one): "Reveal the top 5 cards of your Library. Put one into your hand and the rest on the bottom." / "Look at the top 3 cards of your Library and rearrange them."
-- **Draw paid by giving something up** (Darkness): "Discard a card: draw 2 cards." / "Pay 3 Health: draw 2 cards." / "Fell a creature: draw 2 cards." Also a variant where you give up cards while drawing. (The notes give fell costs in general to Darkness.)
-- **Cantrips and tutors:** for Items (Metal: "When you cast this Item, draw a card." / "Search your Library for an Item card and put it into your hand.") and for Structures (Earth, the same with Structures).
-
-### The opponent's hand
-- **Discard:** Fire burning resources, Darkness stealing thoughts, Ice freezing thoughts.
-- **Confuse:** make 2 or more cards look "empty", so the opponent can't be sure what they play.
-- **Take a card** ("drain card"), theft and manipulation (Darkness). A Darkness twist: the theft is unobserved — the opponent notices something is missing, not what.
-- **Nullify a future draw:** add a card to the opponent's Library that does nothing, or is even bad while in hand.
+### Cantrips
+- For Items (Metal: "When you cast this Item, draw a card.") and for Structures (Earth, the same with Structures). The rest of card draw and the opponent's hand is placed in `mid-level.md` §The Mind.
 
 ### Removal
 - **Creatures**, split by the notes: direct damage Metal, area damage Fire (+ Earth?), exile Darkness, weaken (−x Power / −x Health), drain Energy, take control. "Think of this for each Element."

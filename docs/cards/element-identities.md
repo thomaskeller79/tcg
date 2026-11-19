@@ -1,6 +1,6 @@
 # Element Identities — Brainstorm
 
-*Not rules. The high-level identities of the eight Elements (`PLAN.md` Track C item 1): started as Claude's take, then worked through with the user pair by pair against the user's earlier notes. What was left over from those notes (card ideas, mid-level material) is in `idea-backlog.md`. Still open in item 1: the mid-level pass and Structures as horizontal cycles.*
+*Not rules. The high-level identities of the eight Elements (`PLAN.md` Track C item 1): started as Claude's take, then worked through with the user pair by pair against the user's earlier notes. What was left over from those notes (card ideas, mid-level material) is in `idea-backlog.md`; the mid-level pass is in `mid-level.md`. Still open in item 1: the rest of the mid-level pass and Structures as horizontal cycles.*
 
 **Structures:** no Structure kind per Element. Structures come in Element-spanning cycles (a shrine, a school, a workshop or barracks… for each Element), and each Element's member works its own way along its axis. Details in `PLAN.md` Track C item 1.
 
@@ -113,6 +113,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **Shaping the board:** changes its shape, not what it produces. Walls (as Structures) block movement and cut the enemy army apart; chasms swallow Ground Units into the Root; quicksand traps a Unit that enters it.
 - **The Root is its home:** Earth Units burrow (Subterranean), travel unseen and break out where nobody expected, right next to a Champion whose defenders are walled off. Root Units are expensive, which is what the ramp pays for. Its hiding is physical, not magical — it fits the idea that physical actions in the Root go unseen (D172).
 - **Striking from its own ground:** area effects like Fire's, but always starting from a terrain in Earth's own realm — an earthquake that breaks Structures or damages Units around that point, or a landslide that shoves everything in an area together, by force and downhill (Water moves things where it wants them, Air clears them away). The further the realm reaches, the further Earth can strike.
+- **Holding the present:** "you are where you stand", read in time. Fire spends the future and Ice keeps the past; Earth holds the now — the hand in the Mind (it rewards holding cards: conjured cards, hand order, cards that grow while held) and Pending in the Aether (its traces are hard to counter, delay or redirect). Details in `mid-level.md`.
 - **Runes:** Earth's Item kind. Placed on a hex, with a lasting, possibly hidden effect there. (Needs Items that sit on a hex, not on a Unit.)
 - **The dead: new life and land.** Earth raises nothing; something new grows out of the dead (fungi and the like), and the body turns into ground. The decay feeds the land where it lies, growth takes its time (the longer a Remnant lies in the ground, the more comes out), the dead strengthen their living kin on Earth's land, and buried bodies sink into the Root to break out later as something new.
 
