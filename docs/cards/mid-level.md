@@ -135,6 +135,19 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 ---
 
+## The Aether
+
+*In progress.*
+
+### Open — decide at the end of the pass, after checking the lower levels
+
+**Who counters.** Ice no longer counters: it freezes traces in Future (change, not destroy; close to a counter: "Target trace gains Delay 1 and Frozen."). Darkness's soft counter pushes a trace into darkness so its controller must fight to keep it ("Destroy target trace unless its controller pays 3", or "The controller of target trace loses control of it; a trace without controller fizzles when it resolves. It gains '3 mana: regain control of this. Activate only if you are its last controller.'"). Three alternatives:
+1. **Darkness gets the hard counter** ("Destroy target trace"); the soft counter may go elsewhere.
+2. **Darkness soft, Metal hard:** the blade, a precise cut through one bond.
+3. **Darkness soft, Air hard:** cutting ties — "anything you're tied to can be taken"; Darkness clouds the bond, Air cuts it.
+
+---
+
 ## For the Island pass
 
 - **Light** is strongest at breaking Pretends and Mimics.
