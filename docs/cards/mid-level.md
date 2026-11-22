@@ -39,7 +39,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Metal** | Tutor for any card; Structures that draw each turn; conjure (with Earth); arranging its own Library | — | — |
 | **Earth** | Conjure (with Metal); copying cards in hand; hand order; hand size; tutor for its big creatures and Structures | — | Strong at improving cards in hand; in the Aether: rooted traces in Pending |
 | **Darkness** | Plain draw | Forced discard, you pick | Curse (probably); looks alone and unobserved; hides |
-| **Ice** | Recursion with Delay; delayed draw | Tax; lock | Reads the opponent's Discard |
+| **Ice** | Recursion with Countdown; delayed draw | Tax; lock | Reads the opponent's Discard |
 | **Water** | Quick recursion; steal draw | Mill (with Air); junk; erasing the Discard; meddling with the Library (tentative) | Transmute (probably) |
 | **Air** | Draw then discard (loot, filter); put back, on the bottom | Mill (with Water) | Discount |
 | **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove |
@@ -82,14 +82,14 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Hiding:** makes known cards unknown again.
 
 **Ice — keeping the past.**
-- **Recursion with Delay:** what was played comes back, slowly and once. *"Choose 2 permanent cards in your Discard that aren't the source of a permanent on the Island. They gain 'Mana cost: cast this from your Discard, then destroy this.' and 'Delay 4.'"*
-- **Delayed draw:** later, but more. *"Draw 3 cards. Delay 4."*
+- **Recursion with Countdown:** what was played comes back, slowly and once. *"Choose 2 permanent cards in your Discard that aren't the source of a permanent on the Island. They gain 'Mana cost: cast this from your Discard, then destroy this.' and 'Countdown 4.'"*
+- **Delayed draw:** later, but more. *"Draw 3 cards. Countdown 4."*
 - **Lock:** freezing thoughts — a card can't be cast for a while.
 - **Tax:** the opponent's cards cost more. With counter and lock, Ice risks being no fun to play against; handled in card design (e.g. tax mostly from permanents the opponent can remove), not by taking tools away.
 - **Reading the opponent's Discard:** their hidden past.
 
 **Water — flow, poison and forgetting.**
-- **Quick recursion:** no Delay, it keeps flowing. *"Return target card from your Discard to your hand."*
+- **Quick recursion:** no Countdown, it keeps flowing. *"Return target card from your Discard to your hand."*
 - **Steal draw:** moving other things, in the Mind — a card from the opponent's Library or hand into Water's.
 - **Mill** (shared with Air): constant dripping wears the Library down; a milled card is unknown even to its owner.
 - **Junk:** poison in the Library — bad cards created in the opponent's Mind, possibly looking like real cards until drawn.
@@ -130,7 +130,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 ### Open
 - **Sharing forced discard and erasing the Discard** between Darkness and Water.
-- **Delay X** as a printed property, the opposite of Duration: the trace starts in Future (`PLAN.md` Track A item 101).
+- **Countdown X** as a printed property, the opposite of Duration: the trace starts in Future, X counting down to Pending; Ice can freeze it, Fire runs it down, Earth pays it off. "delay" stays the verb for Ice making an existing trace resolve later (`PLAN.md` Track A item 101).
 - **Wisdom on the knowledge axis** (`PLAN.md` Track C item 1): came up as a fit for Light's selection, not settled.
 
 ---
@@ -141,7 +141,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 ### Open — decide at the end of the pass, after checking the lower levels
 
-**Who counters.** Ice no longer counters: it freezes traces in Future (change, not destroy; close to a counter: "Target trace gains Delay 1 and Frozen."). Darkness's soft counter pushes a trace into darkness so its controller must fight to keep it ("Destroy target trace unless its controller pays 3", or "The controller of target trace loses control of it; a trace without controller fizzles when it resolves. It gains '3 mana: regain control of this. Activate only if you are its last controller.'"). Three alternatives:
+**Who counters.** Ice no longer counters: it freezes traces in Future (change, not destroy; close to a counter: "Target trace gains Countdown 1 and Frozen."). Darkness's soft counter pushes a trace into darkness so its controller must fight to keep it ("Destroy target trace unless its controller pays 3", or "The controller of target trace loses control of it; a trace without controller fizzles when it resolves. It gains '3 mana: regain control of this. Activate only if you are its last controller.'"). Three alternatives:
 1. **Darkness gets the hard counter** ("Destroy target trace"); the soft counter may go elsewhere.
 2. **Darkness soft, Metal hard:** the blade, a precise cut through one bond.
 3. **Darkness soft, Air hard:** cutting ties — "anything you're tied to can be taken"; Darkness clouds the bond, Air cuts it.
