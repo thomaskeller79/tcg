@@ -50,7 +50,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Put back** (shared with Air): Light plans. *"Draw 3 cards, then put 2 cards from your hand on top of your Library in any order."*
 - **Self-mill** (shared with Fire, Light–Fire's shared ground): for Light it's a view into a possible future that gains from what was milled; Light learns the cards and gains less than Fire. *"Mill 3. Reveal them. Draw a card for each Light card among them."*
 - **Revealing to everyone:** the opponent's hand, the top of a Library, lasting reveals. Truth for all.
-- **Acting on what is revealed:** a revealed card gives Light options, in any section — the mirror of Darkness's hidden hand. Light reveals its own cards on purpose and gains from it. *"This costs 1 less while it's revealed."* *"Reveal the top 3 cards of your Library. They stay revealed. You may cast revealed cards from your Library."* *"Reveal a card from your hand: the next spell you cast this turn costs 1 less."* *"Cast target revealed card from your Discard."* "Revealed" isn't a rules term yet; see Open.
+- **Acting on what is revealed:** Light's cards act on revealed cards, in any section; only a card that says so allows it — the mirror of Darkness's hidden hand. Light reveals its own cards on purpose and gains from it. *"This costs 1 less while it's revealed."* *"Reveal the top 3 cards of your Library. They stay revealed. You may cast revealed cards from your Library."* *"Reveal a card from your hand: the next spell you cast this turn costs 1 less."* *"Cast target revealed card from your Discard."* "Revealed" isn't a rules term yet; see Open.
 
 **Fire — spending the future now.**
 - **Discard then draw:** a blind gamble, throwing the hand into the fire. *"Discard a card, then draw 2 cards."* Wheel: discard the hand, draw that many.
@@ -133,7 +133,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Sharing forced discard and erasing the Discard** between Darkness and Water.
 - **Countdown X** as a printed property, the opposite of Duration: the trace starts in Future, X counting down to Pending; Ice can freeze it, Fire runs it down, Earth pays it off. "delay" stays the verb for Ice making an existing trace resolve later (`PLAN.md` Track A item 101).
 - **Wisdom on the knowledge axis** (`PLAN.md` Track C item 1): came up as a fit for Light's selection, not settled.
-- **"Revealed" as a rules term** for Light's cards: Reveal is a one-time event today (D102), so "while it's revealed" has nothing to read yet.
+- **"Revealed" as a rules term** for Light's cards: `PLAN.md` Track A item 105.
 
 ---
 
