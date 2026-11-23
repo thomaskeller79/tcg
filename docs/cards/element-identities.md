@@ -41,7 +41,7 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 
 **Feel:** "I know exactly what you have. And half your army is already listening to me."
 
-**Deck idea — converting control:** Light plays control by turning threats around, not by countering them (countering is Ice's). Revealing shows what's coming, so every answer is exact; cheap Neutral actors and transcendental guardians absorb the first wave; freeing an injured enemy and recruiting it removes a threat and gains a creature at once — Light's card advantage. In the end the opponent's army has become Light's following. Ice controls by stopping things before they happen, on the Aether; Light by turning them after they arrive, on the board and the control axis. Weak against burst turns that kill the guardians first, and against threats that can't be won over (Structures, Items, creatures under Darkness's full control).
+**Deck idea — converting control:** Light plays control by turning threats around, not by countering or freezing them. Revealing shows what's coming, so every answer is exact; cheap Neutral actors and transcendental guardians absorb the first wave; freeing an injured enemy and recruiting it removes a threat and gains a creature at once — Light's card advantage. In the end the opponent's army has become Light's following. Ice controls by stopping things before they happen, on the Aether; Light by turning them after they arrive, on the board and the control axis. Weak against burst turns that kill the guardians first, and against threats that can't be won over (Structures, Items, creatures under Darkness's full control).
 
 **Scenario idea — the fleeing apprentice** (from the user's Light story): the hero sees their master defeated and flees from the horde that did it; unusually, the hero must reach the next landmark themselves. Fleeing Neutral creatures can be taken under control by the hero's charisma — the trick is finding the moment when enough have joined to break through (waiting longer brings more enemies). Later levels: fewer fleeing creatures, but earlier recruits can be summoned, some with "target injured creature loses its controller"; then an enemy whose creatures make the hero's creatures flee or desert, which the hero wins back (originally Darkness's fear; fleeing has no owner yet); later still, bringing light into the dark (revealing) and playing control by converting threats (see the deck idea above).
 
@@ -55,7 +55,7 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 - **Spreading and escalating:** Fire effects walk from hex to hex over time. A Fire trace sits in Future and returns each turn to reach the next ring. The more Fire catches, the stronger and wider it gets.
 - **Consuming its own things** for bursts: a bonded terrain, a permanent it fells, its own traces, cards from the Library. Long-term value turned into one huge turn.
 - **Scorched ground:** Fire hits an area around a point, not picked targets (Metal is the precise one). Burning ground hurts whatever stands in it, turn after turn, and burned terrain stops producing mana for a while or for good. Fire changes the map, and its own network is the first thing it eats.
-- **Speeding up time:** the mirror of Ice holding traces. Fire makes traces resolve earlier, changes them, and makes lasting effects end sooner by destroying their traces in Past — its own and the opponent's, for the sake of change. It never nullifies a trace before it resolves: that would prevent change. (Ice delays traces in Future, Fire speeds them up; Ice destroys traces before they happen, Fire destroys them after.)
+- **Speeding up time:** the mirror of Ice holding traces. Fire makes traces resolve earlier, changes them, and makes lasting effects end sooner by destroying their traces in Past — its own and the opponent's, for the sake of change. It never nullifies a trace before it resolves: that would prevent change. (Ice delays traces in Future, Fire speeds them up; Ice freezes traces before they happen, Fire destroys them after.)
 - **Now or never:** what Fire gives is only usable this turn, then it's gone — cards drawn that must be played now, chances that burn out.
 - **Pacts:** power now, price later — the mirror of Ice's slow build (pay now, get more later). A creature gains an ability or a boost at once; the drawback waits as a trace in Future and comes due on a fixed turn. Everything is fuel, including your own future.
 - **Musical instruments:** Fire's Item kind. A bonus or ability for everyone in an area, usually costing all of the user's Energy.
@@ -135,7 +135,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 
 **Identity: keeps things unobserved.** Darkness doesn't make the opponent believe something false (deceit is Water's); it makes them observe nothing at all.
 - **Areas of darkness:** covers hexes so nothing inside is observed — a group under it moves as one trace (D171), and what the opponent sees of that is D172: nothing, unless it sees a mover or a destination. Darkness hides a place. Inside, the opponent only has deductions.
-- **Hidden traces:** the opponent observes nothing of a Darkness trace, either directly or because it's cast under a cloud of darkness. Needed to make everything else here work.
+- **Hidden traces:** the opponent observes a Darkness trace but not its content, either directly or because it's cast under a cloud of darkness (a physical trace whose objects nobody observes stays unseen, D172). Needed to make everything else here work.
 - **Hidden marks** (working name): effects Darkness puts on any permanent, whoever controls it, that help or hurt — and that the opponent doesn't even know exist. No false belief, no observation at all. A weaker relative: observing everything an enemy creature observes, without taking control of it. The extreme, hard to model: taking control by secret compulsion, so the creature still looks like the opponent's until it turns.
 - **Breaking knowledge:** makes known cards anonymous again and pushes beliefs from certain back to deduced. It doesn't destroy what the opponent knows; it makes it unreliable.
 - **A hidden army:** gathers many creatures of all sizes and roles under its cloud. The threat is that the opponent can't count it: how big it is, what's in it, where it strikes.
@@ -162,7 +162,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 **Identity: stops time.**
 - **Freezing Units:** drains Energy and stops recharge. The cleanest "stop" in the game, and on its own it kills nothing.
 - **Shatter:** what's frozen becomes fragile and can be destroyed. Ice's own way to kill: first stop it, then break it.
-- **Holding traces:** extends Durations, keeps its own traces from fading, delays spells by holding a trace in Future, or stops one for good before it resolves (a counter). The only Element that makes a temporary effect last.
+- **Holding traces:** extends Durations, keeps its own traces from fading, delays spells by holding a trace in Future, or freezes one there so it stops counting down. Ice doesn't counter; who does is open (`mid-level.md` §The Aether). The only Element that makes a temporary effect last.
 - **Locking values:** a frozen permanent can't change, for better or worse — protects Ice's own investment or freezes an enemy before it grows. Stasis goes further: a permanent is taken out of play, held in the Aether's Future, and comes back exactly as it was.
 - **Slow build:** pay now, and the spell waits in the Aether's Future until it's ready, then arrives bigger than its cost. The mirror of Fire's "now or never": later, but bigger. While it waits the opponent sees it coming and can prepare, and Fire can speed it up before it's ready.
 - **Crystals:** Ice's Item kind. They charge up over several rounds under certain conditions, then release a big, delayed effect.
@@ -175,7 +175,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 
 **Feel:** "Nothing is going to happen this turn. Or the next. I'll decide when it starts again."
 
-**Deck idea — control:** counters threats, freezes what reached the Island anyway, takes over the board and wins with a powerful finisher. To refine: as it stands it's a typical control deck from other games (Magic's blue); it should become clearly different from that.
+**Deck idea — control:** freezes threats in the Aether, freezes what reached the Island anyway, takes over the board and wins with a powerful finisher. To refine: as it stands it's a typical control deck from other games (Magic's blue); it should become clearly different from that.
 
 **To think about:**
 - **Defensive bulwarks:** ice walls that melt after a while, as Ice's take on walls (Earth's in this draft). Part of the open terrain question.

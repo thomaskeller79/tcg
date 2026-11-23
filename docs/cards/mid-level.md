@@ -2,7 +2,7 @@
 
 *Not rules. The mid-level pass of the Element identities (`PLAN.md` Track C item 1): the core mechanics every Element needs, broken down by zone, and which Elements own which concept. The high-level identities are in `element-identities.md`; leftover card ideas in `idea-backlog.md`. Card texts here are prototypes, without costs, to feel out whether the Elements play differently.*
 
-**Status:** Mind agreed with the user; Aether and Island to come · **Date:** 2026-11-19
+**Status:** Mind and Aether agreed with the user; Island to come · **Date:** 2026-11-19
 
 **Guidelines for the pass:**
 - **Concepts, not atoms.** Concepts are built from five basic operations on objects. A combined effect is its own concept only if its parts depend on each other (they act on the same cards, or one part's result feeds the next). Independent parts ("you draw, the opponent discards") make a multi-Element card, not a concept for one Element.
@@ -137,7 +137,131 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 ## The Aether
 
-*In progress.*
+### What the sections mean
+
+**Pending** is the now: traces about to resolve. **Future** holds traces that wait. **Past** holds what resolved, with its lasting effects. A trace reaches Past only by resolving.
+
+**A second battlefield.** The Future should matter as much as the board: every Element gains something from putting traces into it. Two common tools make that possible:
+- **Countdown X** (`PLAN.md` Track A item 101): the trace starts in Future and resolves X later.
+- **Several traces from one card** (item 102): "Afterwards" opens the next trace.
+
+### Basic operations
+
+- **Create.** A trace is created by activating an ability; casting a card is activating its Cast ability, which every Element does. Five dimensions:
+  - where it lands: Pending or Future;
+  - its source: a card in hand, Discard or Library; an own, Neutral or opposing permanent; another trace;
+  - what it is: new, a copy of a trace, or a permanent becoming a trace;
+  - how many: one, or several (item 102);
+  - who controls it.
+
+  Only the combinations that stand out became concepts.
+- **Destroy.** In Pending or Future it's a counter. In Past it ends a lasting effect.
+- **Move.** Between sections (speed up, delay, back from Past to Pending) and within one (swap).
+- **See.** A trace is always observed, except a physical trace whose objects nobody observes (D172). Its content can be hidden or revealed.
+- **Change.** A trace's targets, values, controller, Duration and Countdown, and whether it is frozen.
+
+### Concepts and owners
+
+| Element | Create | Destroy and move | See and change |
+|---|---|---|---|
+| **Light** | Activating a Neutral permanent's ability; flicker; prophecy (tentative) | — | Reveals a trace's content and breaks Pretends on traces; makes a trace Neutral |
+| **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
+| **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs |
+| **Earth** | Spread over several traces (maybe) | Speeds up its own traces by paying; installments; rooted traces | — |
+| **Darkness** | Activating an opponent's permanent's ability; hidden doom | Counter (open, see below) | Hides a trace's content; takes control of a trace |
+| **Ice** | Casting from its own Discard; stasis | Delay; echo | Freeze; longer Duration |
+| **Water** | Copying traces, its own (with Metal) and the opponent's; echoes | — | Redirect |
+| **Air** | Scatter | Swapping traces | Shifting where an area effect lands; formations |
+| **Every Element** | Countdown X; several traces from one card | Can't be countered (Earth strongest) | Formations (Air and Metal strongest) |
+
+**Light — seeing the timeline.**
+- **Activating a Neutral permanent's ability:** Light works with what belongs to no one.
+- **Flicker:** a permanent becomes a trace, passes through Pending and returns, cleansed.
+- **Prophecy** (tentative; narrow, open to something better): a trace that tells what is coming.
+- **Revealing:** shows a trace's true content and breaks Pretends on traces.
+- **Making a trace Neutral:** the payment walk then finds no Champion, so "you draw" fizzles while its effects on targets still happen. A partial counter, the mirror of Light making permanents Neutral.
+
+**Fire — spending the future now.**
+- **Pacts:** power now, price later. *"Target creature gets +3 Power. Afterwards, Countdown 3: fell that creature."*
+- **Destroying traces in Past:** ends lasting effects sooner, its own and the opponent's. Un-summoning a permanent is not a default of it.
+- **Speeding up any trace:** runs a Countdown down.
+- **Shorter Duration.**
+- Fire destroys its own Discard cards as a cost (the Mind), but doesn't recast them; recasting is Ice's.
+
+**Metal — machines in time.**
+- **Copying its own traces** (shared with Water): a machine repeats its work.
+- **Timed machines** (deck candidate): chained stages that build on each other. *"Put a Marsian Soldier into play. Afterwards, Countdown 1: fell a Marsian Soldier; if you do, put a Neptunian Veteran into play. Afterwards, Countdown 1: …"* The wording waits on item 102.
+- **Strengthening a trace's values** (proposed).
+- **Formation pairs:** see Formations below.
+
+**Earth — holding the present.**
+- **Rooted traces:** its traces in Pending are hard to counter, delay or redirect. Every Element has "can't be countered"; Earth is strongest at it.
+- **Installments:** a trace with a Countdown that doesn't count down by itself; Earth pays it off into the present. Honest: the opponent sees what is coming and when it could arrive. *"Summon a 6/6 creature. Countdown 3. This Countdown doesn't count down. It gains '2 mana: remove a Countdown.'"*
+- **Speeding up its own traces by paying.**
+- **Spread over several traces** (maybe): one effect split into parts.
+
+**Darkness — the hidden timeline.**
+- **Activating an opponent's permanent's ability:** using what isn't its own.
+- **Hiding a trace's content:** the trace itself stays observed; what it does isn't.
+- **Taking control of a trace.**
+- **Hidden doom:** a trace in Future whose content nobody but Darkness knows.
+- **Counter:** open, see below.
+
+**Ice — holding time.**
+- **Casting from its own Discard,** with a Countdown (the Mind's recursion).
+- **Delay:** an existing trace resolves later.
+- **Freeze:** a trace in Future stops counting down. Close to a counter, but a change, not a destroy. *"Target trace gains Countdown 1 and Frozen."*
+- **Echo:** a trace in Past returns to Pending and resolves again.
+- **Stasis:** a permanent becomes a trace held in Future, and returns exactly as it was.
+- **Longer Duration:** the only Element that makes temporary effects last.
+- No several-traces style of its own: it owns delay.
+
+**Water — flow.**
+- **Copying traces:** its own (shared with Metal) and the opponent's.
+- **Redirect:** a trace acts on other targets.
+- **Echoes:** a trace that repeats itself, smaller. *"Target creature takes 1 damage, ignoring Armor. Copy this trace with Countdown 1; the copy targets the same creature."*
+
+**Air — the Aether as space.** Fire and Ice see the Aether as a timeline; Air sees a space where it moves things around.
+- **Swapping traces:** in Pending, or by swapping Countdowns.
+- **Shifting where an area effect lands.**
+- **Scatter:** many small traces (weenie candidate).
+- **Formations:** see below.
+
+**Every Element:**
+- **Countdown X** and **several traces from one card:** everyone puts traces into Future, in its own style.
+- **Can't be countered:** a keyword for every Element, Earth strongest.
+- **Formations.**
+
+### Formations
+
+The structure of the Aether matters: which traces wait together, and where. Open to every Element; Air (arranging the timeline) and Metal (parts that work together) are strongest at it. Three kinds:
+- **Pairs:** traces that strengthen each other while both wait.
+- **Position:** a trace's neighbours in the order matter.
+- **Patterns:** a set of Countdowns, up to a win condition ("If you control traces with Countdown 1, 2, 3, 4 and 5, you win the game.").
+
+"Next to" and "between" in Future need a definition (`PLAN.md` Track A item 103).
+
+**Air prototypes:**
+- *Setup:* "Swap the Countdowns of two target traces you control. Draw a card."
+- *Position:* "Deal 1 damage to target creature. If this trace is between two of your traces, deal 3 damage instead."
+- *Pattern:* "Countdown 3. When this resolves, if you control traces in Future with Countdown 1 and Countdown 2, draw 2 cards."
+
+**Metal prototypes** (using the trait property traces already have):
+- *Gear:* "Target creature gets +1 Power. It gets +1 Power more for each other Gear trace you control."
+- *Pair:* "Deal 2 damage to target creature. If you control a Spring trace, deal 4 damage instead." The Spring card names Gear the same way.
+
+**The user's first pair (any Element):** Spell A — "Deal 3 damage to target creature. If a trace of Spell B is in Pending or Future, deal 5 damage instead. Countdown 2." Spell B — "Target creature gets +1 Power. If a trace of Spell A is in Pending or Future, it gets +2 Power instead." Also: "Gain control of target trace that is surrounded by two of your traces."
+
+### Left out
+- **A copy of a card in the Aether:** not a trace; copying cards is the Mind's.
+- **Narrow ways to create traces:** too narrow to become concepts.
+- **Light cleansing traces:** too narrow.
+- **Water seeing in the Aether:** nothing beyond what every Element can do.
+
+### Open
+- **Countdown and Frozen as trace properties:** properties are never added or removed during play (`object-properties.md` §5), so every trace would carry them.
+- **Neutral traces:** rules for a trace without a controller (Light's partial counter, Darkness's soft counter).
+- **Installments:** traces with activated abilities, and a Countdown that doesn't count down.
 
 ### Open — decide at the end of the pass, after checking the lower levels
 
