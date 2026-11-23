@@ -34,7 +34,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 
 | Element | Card advantage and card quality | Against the opponent | Change and see |
 |---|---|---|---|
-| **Light** | Selection; split choice; put back, on top in the chosen order; self-mill that sees the milled cards | — | Reveals to everyone |
+| **Light** | Selection; split choice; put back, on top in the chosen order; self-mill that sees the milled cards | — | Reveals to everyone; the open hand |
 | **Fire** | Discard then draw (rummage, wheel); impulse draw; draw paid with damage; blind self-mill as a sacrifice; its own Discard as fuel | Random discard | e.g. Haste for creatures cast this turn |
 | **Metal** | Tutor for any card; Structures that draw each turn; conjure (with Earth); arranging its own Library | — | — |
 | **Earth** | Conjure (with Metal); copying cards in hand; hand order; hand size; tutor for its big creatures and Structures | — | Strong at improving cards in hand; in the Aether: rooted traces in Pending |
@@ -50,6 +50,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Put back** (shared with Air): Light plans. *"Draw 3 cards, then put 2 cards from your hand on top of your Library in any order."*
 - **Self-mill** (shared with Fire, Light–Fire's shared ground): for Light it's a view into a possible future that gains from what was milled; Light learns the cards and gains less than Fire. *"Mill 3. Reveal them. Draw a card for each Light card among them."*
 - **Revealing to everyone:** the opponent's hand, the top of a Library, lasting reveals. Truth for all.
+- **The open hand:** Light reveals its own cards, and revealed cards get stronger; the mirror of Darkness's hidden hand. *"This costs 1 less while it's revealed."* *"Reveal the top 3 cards of your Library. They stay revealed. You may cast revealed cards from your Library."*
 
 **Fire — spending the future now.**
 - **Discard then draw:** a blind gamble, throwing the hand into the fire. *"Discard a card, then draw 2 cards."* Wheel: discard the hand, draw that many.
@@ -164,7 +165,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 | Element | Create | Destroy and move | See and change |
 |---|---|---|---|
-| **Light** | Activating a Neutral permanent's ability; flicker; prophecy (tentative) | — | Reveals a trace's content and breaks Pretends on traces; makes a trace Neutral |
+| **Light** | Activating a Neutral permanent's ability; flicker; prophecy | — | Reveals a trace's content and breaks Pretends on traces; makes a trace Neutral |
 | **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
 | **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs |
 | **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments); rooted traces | — |
@@ -177,7 +178,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 **Light — seeing the timeline.**
 - **Activating a Neutral permanent's ability:** Light works with what belongs to no one.
 - **Flicker:** a permanent becomes a trace, passes through Pending and returns, cleansed.
-- **Prophecy** (tentative; narrow, open to something better): a trace that tells what is coming.
+- **Prophecy:** an open prediction in Future that pays off if it comes true, so Light plays to make it true. *"If you control a creature with Power 4 or more, draw 2 cards. Countdown 2."*
 - **Revealing:** shows a trace's true content and breaks Pretends on traces.
 - **Making a trace Neutral:** the payment walk then finds no Champion, so "you draw" fizzles while its effects on targets still happen. A partial counter, the mirror of Light making permanents Neutral.
 
