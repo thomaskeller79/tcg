@@ -42,7 +42,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Ice** | Recursion with Countdown; delayed draw | Tax; lock | Reads the opponent's Discard |
 | **Water** | Quick recursion; steal draw | Mill (with Air); junk; erasing the Discard; meddling with the Library (tentative) | Transmute (probably) |
 | **Air** | Draw then discard (loot, filter); put back, on the bottom | Mill (with Water) | Discount |
-| **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove |
+| **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove; Pretend |
 
 **Light — seeing the futures.**
 - **Selection:** sees possible futures and takes the true one. Card quality, and card advantage when it takes more than one. *"Reveal the top 4 cards of your Library. Put 2 into your hand and the rest on the bottom."*
@@ -108,6 +108,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Cycling:** a keyword on any card, a safety valve for a card dead in the current game.
 - **Changing card properties:** each Element its own effects where they fit (Earth strongest).
 - **Prove:** revealing a card of your own as a condition or cost.
+- **Pretend:** secret draws and other hidden card moves ("Draw a card. *Pretend:* no effect."). Pretends belong to no Element; Light breaks them.
 - **Triggered and scaling draw** ("whenever you do X, draw a card", "draw a card for each …"): each Element with its own X.
 
 ### Ratings
@@ -174,7 +175,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 | **Ice** | Casting from its own Discard; stasis | Delay; replay | Freeze; longer Duration |
 | **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | — | Redirect |
 | **Air** | The swarm; several traces from one card (strongest) | Swapping traces | Shifting where an area effect lands; formations; payoffs for its traces in Future |
-| **Every Element** | Countdown X; several traces from one card (Air strongest) | Can't be countered (Earth strongest) | Formations (Air and Metal strongest) |
+| **Every Element** | Countdown X; several traces from one card (Air strongest) | Can't be countered (Earth strongest) | Formations (Air and Metal strongest); Pretend on a trace's content |
 
 **Light — seeing the timeline.**
 - **Activating a Neutral permanent's ability:** Light works with what belongs to no one.
@@ -232,6 +233,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Countdown X** and **several traces from one card:** everyone puts traces into Future, in its own style (Air strongest at several traces).
 - **Can't be countered:** a keyword for every Element, Earth strongest.
 - **Formations.**
+- **Pretend on a trace's content:** the Aether's main bluff — the trace is seen, but what it does may be false (Darkness makes the content unknown instead). Shared by every Element; Light breaks them.
 
 ### Formations
 
@@ -276,3 +278,4 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 - **Light** is strongest at breaking Pretends and Mimics.
 - **Earth** sees in the Root: creatures that see further down, up to "You observe in the Root as if it were the Ground."
+- **Pretend:** whether an Element is strongest at it (Water, which owns deceit through Mimics, is the candidate) or it stays evenly shared.
