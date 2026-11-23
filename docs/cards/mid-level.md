@@ -259,9 +259,8 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Water seeing in the Aether:** nothing beyond what every Element can do.
 
 ### Open
-- **Countdown and Frozen as trace properties:** properties are never added or removed during play (`object-properties.md` §5), so every trace would carry them.
-- **Neutral traces:** rules for a trace without a controller (Light's partial counter, Darkness's soft counter).
-- **Installments:** traces with activated abilities, and a Countdown that doesn't count down.
+- **Countdown** is a property on Card and Trace; what it counts and a Countdown that doesn't count down by itself (Earth's installments): `PLAN.md` Track A item 101.
+- **Frozen** is an ability of the trace; which zone an ability works in, and abilities on traces: Track A item 104.
 
 ### Open — decide at the end of the pass, after checking the lower levels
 
