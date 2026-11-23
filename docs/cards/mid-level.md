@@ -171,7 +171,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 | **Darkness** | Activating an opponent's permanent's ability; hidden doom | Counter (open, see below) | Hides a trace's content; takes control of a trace |
 | **Ice** | Casting from its own Discard; stasis | Delay; replay | Freeze; longer Duration |
 | **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | — | Redirect |
-| **Air** | Scatter | Swapping traces | Shifting where an area effect lands; formations |
+| **Air** | The swarm | Swapping traces | Shifting where an area effect lands; formations |
 | **Every Element** | Countdown X; several traces from one card | Can't be countered (Earth strongest) | Formations (Air and Metal strongest) |
 
 **Light — seeing the timeline.**
@@ -223,7 +223,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 **Air — the Aether as space.** Fire and Ice see the Aether as a timeline; Air sees a space where it moves things around.
 - **Swapping traces:** in Pending, or by swapping Countdowns.
 - **Shifting where an area effect lands.**
-- **Scatter:** many small traces (weenie candidate).
+- **The swarm:** many small, interchangeable traces; payoffs count the traces it controls in Future (visible, answerable), not those created this turn (Storm). Deck idea in `element-identities.md`.
 - **Formations:** see below.
 
 **Every Element:**
