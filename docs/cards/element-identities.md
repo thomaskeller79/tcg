@@ -121,6 +121,8 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 
 **Deck idea — the siege:** bonds extra terrain early, extends its realm into the opponent's, and plays expensive, powerful creatures. To refine: as it stands it's a typical ramp deck from other games (Magic's green); it should become clearly different from that.
 
+**Deck idea — the growing hand** (user, 2026-11-23): Earth's cards grow while held, and the shape of the hand decides how. Growers are the payoff: *"2 mana 2/2/6. At the beginning of your turn, if this is the first card in your hand, you may increase its mana cost by 1; if you do, it gets +1 Power and +2 Health."* Other conditions: the 7th or later card in the hand, coming right after a creature card. Cards that reorder the hand set them up, conjure fills the hand, and ramp pays for what the cards grow into, which is why the plan is Earth's. The weakness comes with it: forced discard (Darkness) and stealing (Water) hurt a deck that holds cards. The opponent sees the hand's size, but not its order or what has grown. To test: many "may" choices each turn get slow (one choice for the whole hand may be better), and whether ramp keeps up with the growing costs. Details in `mid-level.md` §The Mind.
+
 **Weaknesses:** slow, a quick opponent wins before the siege closes; ordinary away from bonded ground; no Sky, flyers go over walls and chasms; slow to turn toward a threat across the map.
 
 **Feel:** "You can come into my land. You just won't like how it feels to stand there."

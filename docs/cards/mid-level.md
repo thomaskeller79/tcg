@@ -167,10 +167,10 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 | **Light** | Activating a Neutral permanent's ability; flicker; prophecy (tentative) | — | Reveals a trace's content and breaks Pretends on traces; makes a trace Neutral |
 | **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
 | **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs |
-| **Earth** | Spread over several traces (maybe) | Speeds up its own traces by paying; installments; rooted traces | — |
+| **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments); rooted traces | — |
 | **Darkness** | Activating an opponent's permanent's ability; hidden doom | Counter (open, see below) | Hides a trace's content; takes control of a trace |
-| **Ice** | Casting from its own Discard; stasis | Delay; echo | Freeze; longer Duration |
-| **Water** | Copying traces, its own (with Metal) and the opponent's; echoes | — | Redirect |
+| **Ice** | Casting from its own Discard; stasis | Delay; replay | Freeze; longer Duration |
+| **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | — | Redirect |
 | **Air** | Scatter | Swapping traces | Shifting where an area effect lands; formations |
 | **Every Element** | Countdown X; several traces from one card | Can't be countered (Earth strongest) | Formations (Air and Metal strongest) |
 
@@ -196,8 +196,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 **Earth — holding the present.**
 - **Rooted traces:** its traces in Pending are hard to counter, delay or redirect. Every Element has "can't be countered"; Earth is strongest at it.
-- **Installments:** a trace with a Countdown that doesn't count down by itself; Earth pays it off into the present. Honest: the opponent sees what is coming and when it could arrive. *"Summon a 6/6 creature. Countdown 3. This Countdown doesn't count down. It gains '2 mana: remove a Countdown.'"*
-- **Speeding up its own traces by paying.**
+- **Paying off its own Countdowns:** Earth pays to bring its own traces from Future into the present sooner. Its strongest form are **installments**: a Countdown that doesn't count down by itself at all. Honest: the opponent sees what is coming and when it could arrive. *"Summon a 6/6 creature. Countdown 3. This Countdown doesn't count down. It gains '2 mana: remove a Countdown.'"*
 - **Spread over several traces** (maybe): one effect split into parts.
 
 **Darkness — the hidden timeline.**
@@ -211,7 +210,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Casting from its own Discard,** with a Countdown (the Mind's recursion).
 - **Delay:** an existing trace resolves later.
 - **Freeze:** a trace in Future stops counting down. Close to a counter, but a change, not a destroy. *"Target trace gains Countdown 1 and Frozen."*
-- **Echo:** a trace in Past returns to Pending and resolves again.
+- **Replay:** a trace in Past returns to Pending and resolves again.
 - **Stasis:** a permanent becomes a trace held in Future, and returns exactly as it was.
 - **Longer Duration:** the only Element that makes temporary effects last.
 - No several-traces style of its own: it owns delay.
@@ -219,7 +218,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 **Water — flow.**
 - **Copying traces:** its own (shared with Metal) and the opponent's.
 - **Redirect:** a trace acts on other targets.
-- **Echoes:** a trace that repeats itself, smaller. *"Target creature takes 1 damage, ignoring Armor. Copy this trace with Countdown 1; the copy targets the same creature."*
+- **Dripping:** a trace that repeats itself, smaller. *"Target creature takes 1 damage, ignoring Armor. Copy this trace with Countdown 1; the copy targets the same creature."* As written, every copy copies itself again, so it drips until the target is gone; a card that should stop says so.
 
 **Air — the Aether as space.** Fire and Ice see the Aether as a timeline; Air sees a space where it moves things around.
 - **Swapping traces:** in Pending, or by swapping Countdowns.
