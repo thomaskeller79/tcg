@@ -7,11 +7,11 @@
 ---
 
 ## The primitive
-> **Speed.** Every card/ability has one of four speeds — **Slow, Quick, Reactive, Instant** (D45) — and legality to play it is a live query against the current contents of **Pending** (the Aether's next-to-resolve section, D38).
+> **Speed.** Every ability has one of four speeds (a card's is its Cast ability's, D142) — **Slow, Quick, Reactive, Instant** (D45) — and legality to play it is a live query against the current contents of **Pending** (the Aether's next-to-resolve section, D38).
 
 | Speed | Playable whenever… | What happens after |
 |---|---|---|
-| **Slow** | it's the controller's main phase, and Pending is empty — or Pending holds only one physical trace of yours whose actions include all of this ability's actions; it then merges into that trace (§Merging physical actions). | Enters Pending, waits its turn, resolves and fades normally. |
+| **Slow** | it's the main phase of the controller of the object holding the ability (D174), and Pending is empty — or Pending holds only one physical trace of yours whose actions include all of this ability's actions; it then merges into that trace (§Merging physical actions). | Enters Pending, waits its turn, resolves and fades normally. |
 | **Quick** | only **Physical Traces** are in Pending — the trace left by Move, Attack, Ascend, Descend, or Defend — including when Pending is empty (D124). | Same as Slow. |
 | **Reactive** | no **Instant Trace** is in Pending. | Same as Slow — a normal Pending entry, respondable by anything whose Speed currently permits it. |
 | **Instant** | no **Instant Trace** is in Pending. | **Blocks all active play until it has resolved**: while it sits in Pending, nothing can be actively put into the Aether (no cast, no activation — **no response window for anyone, not even another Instant**) and `Now` advances automatically. Triggers are still added and resolve normally. |

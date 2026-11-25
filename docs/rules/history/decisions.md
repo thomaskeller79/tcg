@@ -8,6 +8,19 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
+### D174 — Slow's "controller" is the controller of the object holding the ability; a trace's parent comes from that object, not from who activated it
+
+From `PLAN.md` Track C item 1 (the Island pass, Water's Lure), 2026-11-25. Before: Slow said "the controller's main phase" without saying whose; ancestry resolved a trace's parent from whoever "funds/activates" the entity holding the ability, which was unclear when a player may activate an ability of a permanent they don't control.
+
+**Adopted (user):**
+- **Slow:** the main phase of the controller of the object holding the ability. At activation no trace exists yet, so the object is the only thing to check. A card's controller is the Champion whose Mind it is in, so casting is unchanged.
+- **A trace's parent** is found from the entity holding the ability, never from the activating player. A creature's Move activated by an opponent through a card is still a trace of the creature's controller.
+- Speed belongs to abilities: casting a card is activating its Cast ability (D142), so the docs no longer say "every card/ability".
+
+**Test case — Lure (Water, card design):** "Lure target creature to target terrain. (Its controller may not activate its activated abilities. You may use its Move abilities; each must end closer to that terrain. It loses Lure after the third Move, when it's attacked, or at end of its controller's turn.)" The lurer casts it on their own turn and walks the creature in the opponent's main phase.
+
+**Touches:** `interaction-stack.md` §Speed, `economy.md` §Speed, `glossary.md` Speed, `ancestry.md` Trace parent.
+
 ### D173 — Requirements for beliefs about permanents; sight lost makes the terrain unknown and keeps the rest as a Mimic; a condition that reads `?` is false; a contradiction traces back to the first object of the other side; ChooseOne's choice is trace content
 
 `PLAN.md` Track A item 69, discussed 2026-11-14 to 11-18 (partly audio-only), started from D172's gap: an unseen physical trace changes values in no other copy, while D164 rested on "a false belief comes only from a tampered trace". Before: sight lost made the whole location `?` and kept everything else (D152); a contradiction destroyed the belief objects behind the values the instruction read, and what rested on them (D165); ChooseOne's choice reached only the true and the caster's copy (`asymmetric-information.md`).
