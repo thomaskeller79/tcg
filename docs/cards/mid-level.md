@@ -2,7 +2,7 @@
 
 *Not rules. The mid-level pass of the Element identities (`PLAN.md` Track C item 1): the core mechanics every Element needs, broken down by zone, and which Elements own which concept. The high-level identities are in `element-identities.md`; leftover card ideas in `idea-backlog.md`. Card texts here are prototypes, without costs, to feel out whether the Elements play differently.*
 
-**Status:** Mind and Aether agreed with the user; Island to come · **Date:** 2026-11-19
+**Status:** Mind and Aether agreed with the user; Island in progress · **Date:** 2026-11-26
 
 **Guidelines for the pass:**
 - **Concepts, not atoms.** Concepts are built from five basic operations on objects. A combined effect is its own concept only if its parts depend on each other (they act on the same cards, or one part's result feeds the next). Independent parts ("you draw, the opponent discards") make a multi-Element card, not a concept for one Element.
@@ -171,7 +171,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 | **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
 | **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs |
 | **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments); rooted traces | — |
-| **Darkness** | Activating an opponent's permanent's ability; hidden doom | Counter (open, see below) | Hides a trace's content; takes control of a trace |
+| **Darkness** | Hidden doom | Counter (open, see below) | Hides a trace's content; takes control of a trace |
 | **Ice** | Casting from its own Discard; stasis | Delay; replay | Freeze; longer Duration |
 | **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | — | Redirect |
 | **Air** | The swarm; several traces from one card (strongest) | Swapping traces | Shifting where an area effect lands; formations; payoffs for its traces in Future |
@@ -203,7 +203,6 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Spread over several traces** (maybe): one effect split into parts.
 
 **Darkness — the hidden timeline.**
-- **Activating an opponent's permanent's ability:** using what isn't its own.
 - **Hiding a trace's content:** the trace itself stays observed; what it does isn't.
 - **Taking control of a trace.**
 - **Hidden doom:** a trace in Future whose content nobody but Darkness knows.
@@ -274,9 +273,165 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 ---
 
+## The Island
+
+*In progress: create, destroy, move and see so far; change to come.*
+
+### Basic operations
+
+- **Create:** summoning creatures, Structures, Items and Companions; copies; raising the dead. There are no tokens: an ability creates a permanent from a named card ("Create two Wooden Chevaliers").
+- **Destroy:** taking permanents off the board. Damage and −Health are change, but are discussed here because they remove.
+- **Move:** between hexes and between Slices.
+- **See:** which hexes and Slices a Champion observes, and what is true about them.
+- **Change:** values, abilities, control and terrain (to come).
+
+**Gradients** list Elements from most to least efficient; "less efficient", not "weaker" — an Element at the end still has the concept, at a worse rate.
+
+### Create
+
+**Weenies** (small creatures, many at once):
+- Fire (Ground creatures) and Light (Neutral, and small creatures of its own still to find) · Air (flyers) and Metal (a factory: one construct each turn) · Earth (Root creatures, which are powerful and get no steep discount even when small) and Water (special ones, such as Mimics) · Darkness and Ice.
+
+**Fatties:** Earth and Darkness · Ice and Metal · Water and Fire · Light and Air.
+
+**Sky creatures:** Air · Light, Fire and Darkness · Water · Ice · Metal and Earth.
+**Root creatures:** Earth · Metal and Darkness (Metal's mines and tunnels) · Fire, Ice and Water · Light and Air.
+
+**Neutral creatures**, small or big, are Light's.
+
+**Temporary creatures**, by how long they stay:
+- **Fire:** as long as its trace exists; it can burn the trace for a burst.
+- **Air:** for a fixed time.
+- **Water:** they return to the hand.
+- Back to the trace: parked, see §For the Island pass.
+
+**Copies of permanents:** Water (any, the opponent's too) and Metal (its own).
+
+**Raising the dead:** as in the Remnants round (`element-identities.md`, "The dead" per Element).
+
+**Transforming** is always change, never destroy and create, for your own permanents and the opponent's alike. A card may still destroy and then create (a fungify spell).
+
+**Creating for the opponent:** Water; Darkness is also an option.
+
+**Assembly:** Metal; the Remnants round's frame (a construct taking in parts of several Remnants) is one case of it.
+
+**Summoning beyond the realm** (by default a Champion summons onto a bonded terrain in its own realm, D20): every Element, each with its own anchor. First ideas: Air anywhere; Darkness in its areas of darkness; Water on water hexes; Light next to a Unit carrying its banner.
+
+**Structures:** postponed to a Structure brainstorm (`PLAN.md` Track C item 1).
+
+**Items:** each Element already has its kind (`element-identities.md`); Metal is the most efficient.
+
+**Companions:** every Element. They are for Leyline what planeswalkers are for Magic — iconic personalities that show up often, powerful and special, maybe with their own leveling between games (progression, later). Power level is decided case by case.
+
+**Water and ice terrain:** cards that only work there are parasitic (Magic's Waterhome) and probably no fun. Effects that use water without depending on it, such as flooding a terrain, are fine. What counts as water terrain (a property, or any terrain producing Water mana) is decided under change; Water's summoning anchor and its hidden creatures depend on it.
+
+### Destroy
+
+**No unconditional removal.** No Element gets "Destroy target creature", and there are no Wrath-style board wipes. Conditional destroy stays open to any Element when a card needs it (the condition may fit many Elements).
+
+**Damage:**
+- **Single target:** Metal only (lightning). Fire is fast and impatient, not precise.
+- **Areas:** Fire hits an arbitrary area that may spread and grow worse over time. Earth and Air mirror each other exactly: each starts at a point and radiates outward, getting weaker; Earth hits the Ground and the Root, Air the Sky.
+
+**Restricted mass removal:**
+- **Metal:** chain lightning, which needs the creatures to stand in a formation.
+- **Ice** (blizzard freeze), **Darkness** (mass sleep) and **Water** (miasma, poison) only set up.
+- **Light:** mass freeing is an option, not a decision.
+
+**Stopping a creature** (three neighbours):
+- **Earth — turn to stone:** it can't change at all, which protects as much as it stops.
+- **Darkness — sleep:** it can't act.
+- **Ice — freeze:** it can't act; damage shatters it, and it is destroyed.
+
+**Taking control** (always with a drawback):
+- **Light — free:** the creature becomes Neutral (a card may set a condition, such as the creature being damaged).
+- **Air — possession:** temporary.
+- **Water — charm:** bound to a permanent, such as a siren.
+- Darkness gives up domination and keeps sever.
+
+**Other targeted removal:**
+- **Darkness:** assassins (removal through creatures), the asymmetric edict ("Target opponent fells a creature"), sleep.
+- **Water — poison:** *"Target creature gains Poison 1."* Poison X: at the end of each turn, the creature takes X damage, ignoring Armor. It stacks, and the damage can be healed.
+- **Air — strangle:** *"Whenever target creature spends Energy, it takes that much damage."* It works like drain.
+- **Fire — aging:** a one-shot loss of Health: *"Target creature ages: it gets −3 Health."*
+- **Light** kills nothing; freeing is its removal. It gets the symmetric edict ("Each player fells a creature they control"), which its Neutral allies dodge.
+
+| Element | Targeted removal |
+|---|---|
+| Light | free; Blind |
+| Fire | area damage (it can be a single hex); aging |
+| Metal | damage |
+| Earth | turn to stone |
+| Darkness | assassins; sleep; asymmetric edict |
+| Ice | freeze and shatter |
+| Water | poison; charm |
+| Air | strangle; possession; Airbend; bounce |
+
+**Bounce** (back to its controller's hand): Air bounces enemies; Water shares the ground through its own creatures returning to the hand.
+
+**Structures:**
+- **Damage:** Fire (its area burns buildings) and Earth (quakes, strongest). Metal's lightning hits creatures only, for now; Air's storms hit what flies.
+- **Sleep:** Darkness stops Structures with sleep — they come with people who work them (the sleeping-beauty castle). Metal, which can make machines dysfunctional, is the next candidate if this needs extending.
+- Thin on purpose; monitor once we have experience with Structures.
+
+**Items:**
+- **Water — corrode:** the Item is destroyed.
+- **Air — disarm:** the Item falls off and lands on the hex.
+- **Darkness — steal:** the Item moves to one of your creatures.
+- Needs another pass once we have experience with Items.
+
+**Remnants:** decided in the Remnants round. Fire cremates; Air carries them out of reach; Ice keeps them on ice; Earth and Water consume them for their own cards.
+
+**Felling your own as a cost:** Fire uses Remnants and traces (the pyre; burning a temporary creature's trace). Felling living creatures goes to **Metal** (scrapping a construct for parts) and **Earth** (returning a creature to the earth); the flavours differ, so the specifics come with card design.
+
+**Temporary removal:** a permanent becomes a trace in Future with a Countdown and returns when it ends — every permanent is always somewhere in Leyline, so there is no limbo. **Air** (Airbend) uses a short Countdown (0–2, depending on how it is counted); **Ice** (stasis, §The Aether) any length. Whether Ice stays fun to play against is assessed in playtests, not in this pass. Light's flicker is a reset, not removal.
+
+### Move
+
+**Further and faster** (your own creatures; +Energy is change):
+- **One-shot free Moves:** *"Target creature gains '0 Energy: Move. Then destroy this ability.' three times."* Gradient: Fire and Air · Light · Water and Darkness · Metal, Earth and Ice.
+- **Ignoring Move surcharges:** Earth. Flyers aren't bothered by surcharges in the first place.
+- **Granting a Move ability:** whatever fits what is granted — flying fits Air, Subterranean fits Earth.
+- The Move base cost of 1 Energy makes cheaper movement hard to express: `PLAN.md` Track A item 67.
+
+**Teleport** (moving without crossing the hexes between): **Light** in the Ground and the Sky, seen by everyone; **Darkness** in the Root, hidden by the Root itself. Light is the stronger. Air moves the honest way.
+
+**Pushing enemies:** Air (Gust, Blast), then Water (waves).
+
+**Luring:** Water doesn't pull, it makes the enemy walk where Water wants — for example into one poison hit. Modelled by activating the enemy's own Move abilities (D174):
+*"Lure target creature to target terrain. (Its controller may not activate its activated abilities. You may use its Move abilities; each must end closer to that terrain. It loses Lure after the third Move, when it's attacked, or at end of its controller's turn.)"*
+The lurer casts it on their own turn and walks the creature in the opponent's main phase. Strictly better than drain, which is accepted. **A moth to a light** is an unused reading for Light worth coming back to.
+
+**Activating an opponent's permanent's abilities** is open to every Element, except Move abilities (Water's Lure) and Neutral permanents' abilities (Light).
+
+**Between Slices:** only Flying and Subterranean for now; more abilities if we miss them.
+
+**Many at once:** a card option within each Element's own move tools (Water's Current, Air's Blast, Metal's magnetism), with no owner of its own.
+
+**Making entry harder or impossible** (shaping the world so enemies move where you want):
+- **Fire, Earth and Water** shape the terrain: burning ground, mire and Quicksand, flooding. Impossible to enter is the extreme case (one way to model it: a Slice's capacity of 0, which hits both sides).
+- **Metal** steers through Structures (walls, gates), not the soil; a blocking wall needs its own static ability, since Structures don't stop movement by default. **Earth** does both.
+- **Darkness** may get a share if it needs one (moving in the dark is harder), not pushed.
+- **Wall creatures** have no owner; Metal and Earth will likely be strong there.
+- Supports Earth's siege deck (`element-identities.md`): the enemy must cross Earth's land.
+
+**Relocating Structures:** **Air**, typically a short distance (*"Relocate target Structure up to 2 hexes"*). A Structure's parent is the terrain it stands on, so landing on your own bonded terrain makes it yours, and on unbonded terrain Neutral.
+
+**Siege engines** are Items, carried by a creature (equip restricted to strong creatures, or an equip surcharge).
+
+**Magnetism:** Metal pushes and pulls its own Units, bringing them into formation (*"Pull each Unit you control within 3 one hex toward this."*). Reaching enemies that carry Items is a card option.
+
+### See
+
+**Seeing in the Root** (by default a Champion observes a Root hex only through its own permanent in the Root within 1, D67). Two ways:
+- **Night vision — asymmetric:** your own permanents see further in the Root. Earth · Metal and Darkness (the Root gradient). *"This creature observes 2 hexes in the Root instead of 1."*
+- **Bringing light — symmetric:** the place changes for every Champion, the opponent included; anyone with a permanent nearby in the Root sees further there. Light, then Fire. *"In the Root within 1 of this, permanents are observed from 2 hexes instead of 1."*
+- The exact mechanics come with card design.
+
+---
+
 ## For the Island pass
 
 - **Light** is strongest at breaking Pretends and Mimics.
-- **Earth** sees in the Root: creatures that see further down, up to "You observe in the Root as if it were the Ground."
 - **Pretend:** whether an Element is strongest at it (Water, which owns deceit through Mimics, is the candidate) or it stays evenly shared.
 - **Back to the trace (parked, decide later):** a temporary creature that returns to the Aether instead of the hand, and comes back by itself. *"2/3/7. On the Island: Haste; at end of turn, return this to the Aether. In the Aether: Countdown 4."* Unlike Water's back-to-hand creatures it needs no recast, and while away it sits on the Aether battlefield (the opponent can counter, freeze or delay it); each return is a new permanent, so it comes back without its damage. Owner open: **Light** (it owns flicker; the user leans this way, since coming and going is change, which Ice detests) or **Ice** (stasis in Future on a rhythm). Darkness was rejected: it doesn't own Future, and hiding the trace adds nothing when everyone saw the creature leave. Also a test case for `PLAN.md` Track A item 104 (Haste works on the Island, Countdown in the Aether).
