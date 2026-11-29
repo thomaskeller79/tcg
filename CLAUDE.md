@@ -22,5 +22,7 @@ The user wants to train their own vocabulary. Whenever the user uses an outdated
 | color, colors (black, red…) | **Element** (Light, Fire, Metal, Earth, Darkness, Ice, Water, Air) | D51 |
 | sacrifice (a permanent) | **fell** — there is no "sacrifice" | D110 |
 | non-physical trace | **magical** trace — a trace is physical or magical | D172 |
+| belief object | **Pretend group** — a belief is the truth changed by Pretend entries | D173 |
+| a hidden permanent's location as `?` | the permanent is **Hidden** from the observer | D173 |
 
 Add a row whenever a decision settles a term the user used differently before. The current terms live in `docs/rules/glossary.md`.

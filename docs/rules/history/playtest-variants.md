@@ -408,11 +408,11 @@ scenarios that test it are `PLAN.md` Track C item 13.
 ## What a contradiction reveals (D146, D164, D165, D173)
 
 **Current rule (D165, D173):** an observation — the certain properties and the damage a creature takes —
-that contradicts what an observer's copy carried out destroys, for that observer, the belief
-objects behind the false values the instruction read (its checks included), with everything
-resting on them, and traces back through their sources until an object of the other side or a
-value the observer can't observe; each attachment is then deduced again. One Pretend is one belief object. A belief
-that is `?` stays `?`. The first three variants below differ from it only in what is observed.
+that contradicts an observer's view destroys, for that observer, Pretend groups: its Pretend entries
+newest first, skipping those on properties the instruction didn't read (its checks included), one group
+at a time until the observation fits. A destroyed group is revealed whole, its source's trace included
+while that still exists. Hidden is never destroyed; for cards, a `?` stays `?`. The first three variants
+below differ from it only in what is observed.
 
 ### Variant — destroy on read (the base solution) · NOT ADOPTED (playtest)
 A lie goes as soon as an instruction reads a false value, whatever is observed; rule steps never
@@ -514,9 +514,22 @@ value true. No replay, but one too low in that case.
 ### Variant — an area effect shows its caster what it hit (D173) · NOT ADOPTED, possible Element identity
 A spell into a Root the caster can't see ("1 damage to each creature in the Root of h4 and its
 neighbors") would show its caster the damage it dealt and what fell, and so where. Under D173 the
-caster's belief changes nothing for a permanent whose terrain is `?`. As a default it makes every area
+caster's view changes nothing for a permanent Hidden from it. As a default it makes every area
 spell a scouting tool and weakens the Root; as one Element's strength (reducing uncertainty, D173 B5)
 it may be worth a card.
+
+### Variant — the reveal stops at the other Champion's object (S2, D173) · NOT ADOPTED
+D173's first version: the traceback followed sources and stopped, destroying nothing more, at an
+object controlled by another Champion than the one it started from. B secretly turns A's creature Z's
+"gain 3 Health" into no effect; A's Y falls where A expected it to live. A learns Z's true ability, but
+B's trace stays secret: "something changed Z". The adopted rule reveals the whole group, B's trace
+included (S1). The fix if catching one lie reveals too much.
+
+### Variant — a missed deletion keeps the permanent as a ghost (V4a, D173) · NOT ADOPTED
+A permanent deleted while Hidden from an observer stays in that observer's belief, carried by its
+Pretends, until the observer observes its absence. Not needed while a Hidden permanent isn't shown:
+the adopted rule deletes it in every view. The fix if counts over unobserved permanents ("X = the
+number of creatures your opponent controls") come into scope (`PLAN.md` Track D item 106).
 
 ## Observation (D152, D164)
 

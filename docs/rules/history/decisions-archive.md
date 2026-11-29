@@ -4,6 +4,36 @@
 
 ---
 
+### D173 — replacements in D149, D152, D164, D165 (one true state, Pretend entries, Hidden)
+
+*Replaced by D173 (2026-11-29). Moved verbatim.*
+
+**D165 — Belief objects: a contradicted observation destroys a whole lie; damage taken is observed**, from **Adopted:**
+
+- **A belief object** describes one lie for one observer. It is not a game object and can't be referenced. One Pretend creates one per fooled observer — a Mimic creates three (B, Neutral A, Neutral B), identical except for the observer. It is attached to every object that carries the lie (card, trace, permanent); beliefs follow the `source` chain, and once the trace ceases to exist the permanent links to the card (D97).
+- **Believed values are stored,** not recomputed. A false value computed from a lie (the damage dealt by a creature with a false Power, the Life it leaves) is a **derived belief object** that rests on its sources.
+- **A lie is only ever destroyed, never altered.** Destroying a belief object destroys everything that rests on it; how a contradiction reaches the roots is D173's traceback. Afterwards each attachment is deduced again from the true source with what the observer can observe: true where observable, `?` otherwise — a decoy caught in darkness gets location `?`; a card in Discard follows its trace, or its permanent once the trace is gone.
+- **Instructions change believed values.** An instruction that closes the gap (a heal to max in the truth and in the belief) destroys the derived belief object; one that only narrows it keeps it.
+- **Two or more lies on one value:** destroying one replays that value's changes with the remaining lies (D's Life after two bluffing hits and a heal the cap cut short). Exact, never a search over possible causes; designed in `PLAN.md` Track B item 86, which may change the rules.
+- **One Pretend is one belief object,** so what is revealed together is card design: a card that wants its Flying to surface without its face uses two Pretends.
+- **Rule steps never reveal** (AP refresh, Life cap, death check, fading, credit). They run on each observer's believed values, and what they compute rests on the same belief objects.
+
+**D164 — The observation model**, from **Adopted:**
+
+- **Q1, which objects can be observed — one global default, overridable like any rule.** An observer always observes its own objects in Mind and Island and every magical trace in the Aether (physical traces: D172), and every terrain; never the opposing cards in Hand, Library and Discard; opposing permanents on Ground and Sky; in the Root, only in hexes with one of its own permanents in the Root at distance ≤ 1 (D67). Effects override it for a terrain or a permanent; the later one counts. Darkness: "Creatures you control in this location are observed only by you"; an invisible scout: "This permanent is observed only by its controller". Setup is the instruction that shows the starting cards' backs. Replaces D152's observation abilities and D7's full visibility.
+- **Q3, everything else is deduced, your own permanents included.** A false belief comes only from a tampered trace: a trace's content, when it is created or changed, is the only pretendable observation (Mimic included). Each copy carries out every trace as it believes it, on its own values; an instruction has no separate output. Rule steps without a trace (death check, AP refresh, pool reset) also run in each copy on its own values; the game ends on the true state. A value outside the certain list becomes true only when a basic instruction that observes true values runs (investigate; a contradiction, below). Replaces D155's "a change to your own permanent is true in your copy" and D149's damage default: a pretended enemy Attack shows less damage on your own creature.
+
+**D152 — Observation lives on the terrain; sight lost forgets location; a move keeps the opponent's belief**, from **Adopted:**
+
+- **A false location needs no extra object:** Pretend can move the opponent's belief of an unseen creature (out of a dark hex, say); observation only reveals permanents that are really there, so nothing contradicts it until a contradiction (D151).
+
+**D149 — Three copies of every property; the basic instruction sets each copy**, from **Adopted:**
+
+- **Every property exists three times:** the true value, A's belief, B's belief; a belief may also be `?`. True and false are derived (belief equals the true value or not), not stored. Turn, phase and active player have a true value only. (Beliefs for Neutral permanents: open.)
+- **The basic instruction is apply(object, f_true, f_A, f_B)**, one function per copy — keep and `?` included. Rule text on cards maps to it ("gains +1 Power" is (+1, +1, +1)). In the prototype the object is resolved on the true state and used in every copy; a selection evaluated per copy ("the creature with the highest Power" as each player believes) is outside the prototype scope.
+
+---
+
 ### D165 — Belief objects: a contradicted observation destroys a whole lie; damage taken is observed — replaced parts
 
 *Replaced by D173.*
