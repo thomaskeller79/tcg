@@ -66,7 +66,7 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
 
 ## Items, Structures and creatures without an Element
 
-- **Masks:** an idea for Water — a mask is a false form (a Mimic as an Item).
+- **Masks:** moved to `PLAN.md` Track C item 17 (masks as look-alike Items).
 - **Amulets / rings:** permanent passive equipment that grants a lasting ability or bonus while worn.
 - **Totems:** an Item or a Structure, depending on the form.
 - **Statues:** a construct.
