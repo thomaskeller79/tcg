@@ -2,7 +2,7 @@
 
 *The internal structure every card's and ability's rules text is written in. Card text shown to players may use shorter wording ("you may," "kicker," "choose one or more"); every such wording must translate into this form. Kept deliberately compact, so that a card validator or an AI can read and check it.*
 
-**Decisions:** D83, D91, D92, D94, D95, D96, D104, D108, D130, D135, D141, D142, D148, D149, D150, D155, D162, D164, D171, D173 (`history/decisions.md`)
+**Decisions:** D83, D91, D92, D94, D95, D96, D104, D108, D130, D135, D141, D142, D148, D149, D150, D155, D162, D164, D171, D173, D175 (`history/decisions.md`)
 
 ---
 
@@ -34,7 +34,7 @@ Until the game runs end to end, only cards of this restricted shape are legal (D
 - **Rules text** is targets (objects selected at cast, any number) plus a **sequence of instructions** (each a block of basic instructions `verb arg*`), run in card order — one effect with one option, chosen by you, at cast.
 - **Not in scope:** modes, conditions, outputs, repeatable picks, choices at resolution, choosers other than you. A Pretend on a creation shows a different permanent, never none (D155).
 - **A permanent card** has no target but its implicit location.
-- **Abilities** of a permanent (static, triggered, activated) follow the same shape, and function only on the Island (an activated one through its Trace). Abilities that function from Hand, Library or Discard are not in scope, with one exception: **card statics restricting the card's own location target** (D110) — the Slice filter (D32, e.g. Flying: enters in Sky) and restrictions such as "can only target a terrain holding a Remnant you control."
+- **Abilities** (static, triggered, activated) follow the same shape. Cards, permanents, terrains and traces can hold them (D175); in scope are a permanent's or terrain's abilities on the Island (an activated one through its Trace) and a card's Cast ability from the Hand. Other abilities that function from Hand, Library or Discard, and abilities on traces, are not in scope, with one exception: **card statics restricting the card's own location target** (D110) — the Slice filter (D32, e.g. Flying: enters in Sky) and restrictions such as "can only target a terrain holding a Remnant you control."
 - **Cost** is a fixed list: no `X`, no costs on options, no cast condition. Costs that depend on a target (D130, e.g. a terrain's "Move abilities that target this cost 1 more Energy") are in scope.
 
 The procedure stays the full one (C0–C5, D135, `interaction-stack.md`), with C2 Amounts and C3 Choose empty: C1 pays the fixed cost, C4 the costs that depend on targets. The rest of this doc describes the full form; parts outside the scope stay decided, and their open questions are `PLAN.md` Track D.
@@ -76,7 +76,7 @@ A basic instruction can bind an output for later instructions in the same option
 
 ## Conditions
 
-A condition sits on the basic instruction only. A condition on a fact already settled at cast (a variable) collapses into the trace text when that step completes; any other condition is evaluated in its instruction's check, just before the instruction runs; a basic instruction whose condition is false drops out of its instruction (`interaction-stack.md` §Resolution). **A condition that reads the location of a permanent Hidden from an observer is false in that observer's view, and so is one that reads a `?`** (D173, `asymmetric-information.md` §Deduced properties). The same holds for a selection and for a modifier's condition.
+A condition sits on the basic instruction only. A condition on a fact already settled at cast (a variable) collapses into the trace text when that step completes; any other condition is evaluated in its instruction's check, just before the instruction runs; a basic instruction whose condition is false drops out of its instruction (`interaction-stack.md` §Resolution). **A condition that reads the location of a permanent Hidden from an observer is false in that observer's view, and so is one that reads a `?`** (D173, `asymmetric-information.md` §Deduced properties). The same holds for a selection and for a modifier's condition. **An area is a condition** (D175): "creatures within distance 1 of this", "permanents in this terrain"; a static's condition is checked after every instruction, so an area around a permanent moves with it, and it ends with its holder or by its own clause.
 
 ## Instructions (D141)
 

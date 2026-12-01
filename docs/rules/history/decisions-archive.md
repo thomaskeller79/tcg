@@ -4,6 +4,24 @@
 
 ---
 
+### D175 — replacements in D108, D155, D164 (what an observer sees of a trace)
+
+*Replaced by D175 (2026-12-01). Moved verbatim.*
+
+**D164 — The observation model**, from **Adopted:** Targets are trace content:
+
+- A non-targeted effect names nothing: each copy applies it to the permanents it believes in.
+
+**D155 — traces show targets by observation**, from **Adopted:**
+
+- A permanent target is always named (D153), its location shown only to those who observe it.
+
+**D108 — Card groups mirror the permanent groups**, from **Scope addition (D104):**
+
+- a card's abilities function only on the Island (an activated one through its Trace).
+
+---
+
 ### D173 — replacements in D149, D152, D164, D165 (one true state, Pretend entries, Hidden)
 
 *Replaced by D173 (2026-11-29). Moved verbatim.*

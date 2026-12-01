@@ -531,6 +531,28 @@ Pretends, until the observer observes its absence. Not needed while a Hidden per
 the adopted rule deletes it in every view. The fix if counts over unobserved permanents ("X = the
 number of creatures your opponent controls") come into scope (`PLAN.md` Track D item 106).
 
+### Variant — unknown trace parts become known when observed (`PLAN.md` Track A item 99) · NOT ADOPTED (playtest S23)
+A trace carries Pretend entries for the parts an observer doesn't observe (an unknown target, an
+unknown source); the version to start with decides them once, when the trace is created. In this
+variant an unknown part becomes known as soon as the observer observes it: a target that steps out of
+darkness while the trace waits is shown, and the observer can respond to it. A known part never
+becomes unknown again; entries are only removed. Following observation both ways fails: a target
+seen at creation and Hidden later would be forgotten. Test: `PLAN.md` Track B item 26, S23.
+
+### Variant — Defend targets a fight (D175) · NOT ADOPTED
+"Defend against target fight" instead of "target attacking permanent": a fight is a part of the Attack
+trace, observed through the attacked Slice, so a defender can Defend against an attacker it doesn't
+see. The reach check moves to resolution, against the true state; out of reach, the Defend fails and
+its Energy stays spent. Several hidden attackers show as "unknown one, two, three", and the defender
+picks one blindly. The user liked that choice among shadow attackers coming at you; the adopted rule
+(a melee attacker is seen while it attacks) is simpler. Worth revisiting if hidden melee attackers
+should stay hidden in combat.
+
+### Variant — a trace names its hidden actor (H1, D175) · NOT ADOPTED
+The trace's `source` as a certain property: B sees "Z hit Y for 3" without seeing where Z is. A
+Mimic'd sniper's damage could then contradict its face. The adopted rule hides a hidden source:
+decoding an invisible source should be hard.
+
 ## Observation (D152, D164)
 
 **Current rule:** one global observation default, overridden by effects for a terrain or a
