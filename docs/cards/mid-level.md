@@ -437,6 +437,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Ice:** hides that something changed — its effects carry a cheap *Pretend: no effect*, so the board looks unchanged while it isn't. Snowfall that freezes the opponent's view: `PLAN.md` Track D item 109.
 - **Water:** Mimics, strongest (look-alike spirits); strongest at Pretend. Hiding under the surface isn't needed: its biters can look harmless instead.
 - **Air:** the mirage — a real creature and its illusions appear together, and the opponent doesn't know which is real. Fog left out: shared by Air and Water.
+- **Invisible creatures:** Air — they move freely, and air elementals and ghosts are near-invisible. The invisible assassin is a Darkness–Air card: the assassin is Darkness, the invisibility Air.
 - **Every Element:** Pretend; hidden abilities on permanents (Fire and Darkness lead; look at them in card design); Camouflage.
 
 **Camouflage** (keyword, every Element): *"While on a terrain that produces this creature's Element's mana, opponents don't observe it."* It ends when its hex is attacked, when an enemy enters its hex, or when it acts (D118's three cases).
@@ -444,6 +445,8 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 **Decoys** are in the prototype scope: a real permanent with a Mimic face. Only a pretended location is out (`PLAN.md` Track D item 75).
 
 **Revealing:** Light strongest at everything, Fire second through fire and light; each Element can find its own kind of hiding (Metal finds traps). Breaking Mimics is Light's alone.
+
+**Scouts that see through hiding and Mimics** wherever they go, for their controller only (unlike Light's reveals, which everyone sees): Darkness owns the spy; Air is second, with fast scouts that get there.
 
 **Left out:** playing dead (a creature that looks like a Remnant): interesting but narrow, see `idea-backlog.md`. Other Mimic variants are too small to be concepts.
 
