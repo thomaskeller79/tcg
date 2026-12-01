@@ -428,10 +428,27 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Bringing light — symmetric:** the place changes for every Champion, the opponent included; anyone with a permanent nearby in the Root sees further there. Light, then Fire. *"In the Root within 1 of this, permanents are observed from 2 hexes instead of 1."*
 - The exact mechanics come with card design.
 
+**Hiding and deceit.** Hiding: the opponent knows it doesn't know. Deceit: the opponent believes something false (Pretend, Mimic).
+- **Light:** none; it reveals. Whether that makes Light less fun is checked in testing; think about Light again.
+- **Fire:** hidden one-shot abilities, spent once and gone. A Mimic on a creature's Summon trace is an exception (`element-identities.md`). Option: smoke, a short-lived hidden area.
+- **Metal:** traps, hidden on a hex and set off by entering. Option: dummies, constructs that look like Units. Hidden modules: `PLAN.md` Track C item 108.
+- **Earth:** strongest in the Root; runes, possibly hidden. No deceit: Earth is honest.
+- **Darkness:** areas of darkness, hidden traces, hidden marks, a hidden army, uncounted dead; lasting hidden abilities (like its Tomes). No deceit, by identity.
+- **Ice:** hides that something changed — its effects carry a cheap *Pretend: no effect*, so the board looks unchanged while it isn't. Snowfall that freezes the opponent's view: `PLAN.md` Track D item 109.
+- **Water:** Mimics, strongest (look-alike spirits); strongest at Pretend. Hiding under the surface isn't needed: its biters can look harmless instead.
+- **Air:** the mirage — a real creature and its illusions appear together, and the opponent doesn't know which is real. Fog left out: shared by Air and Water.
+- **Every Element:** Pretend; hidden abilities on permanents (Fire and Darkness lead; look at them in card design); Camouflage.
+
+**Camouflage** (keyword, every Element): *"While on a terrain that produces this creature's Element's mana, opponents don't observe it."* It ends when its hex is attacked, when an enemy enters its hex, or when it acts (D118's three cases).
+
+**Decoys** are in the prototype scope: a real permanent with a Mimic face. Only a pretended location is out (`PLAN.md` Track D item 75).
+
+**Revealing:** Light strongest at everything, Fire second through fire and light; each Element can find its own kind of hiding (Metal finds traps). Breaking Mimics is Light's alone.
+
+**Left out:** playing dead (a creature that looks like a Remnant): interesting but narrow, see `idea-backlog.md`. Other Mimic variants are too small to be concepts.
+
 ---
 
 ## For the Island pass
 
-- **Light** is strongest at breaking Pretends and Mimics.
-- **Pretend:** whether an Element is strongest at it (Water, which owns deceit through Mimics, is the candidate) or it stays evenly shared.
 - **Back to the trace (parked, decide later):** a temporary creature that returns to the Aether instead of the hand, and comes back by itself. *"2/3/7. On the Island: Haste; at end of turn, return this to the Aether. In the Aether: Countdown 4."* Unlike Water's back-to-hand creatures it needs no recast, and while away it sits on the Aether battlefield (the opponent can counter, freeze or delay it); each return is a new permanent, so it comes back without its damage. Owner open: **Light** (it owns flicker; the user leans this way, since coming and going is change, which Ice detests) or **Ice** (stasis in Future on a rhythm). Darkness was rejected: it doesn't own Future, and hiding the trace adds nothing when everyone saw the creature leave. Also a test case for `PLAN.md` Track A item 104 (Haste works on the Island, Countdown in the Aether).

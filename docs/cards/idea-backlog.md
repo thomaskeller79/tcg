@@ -66,7 +66,7 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
 
 ## Items, Structures and creatures without an Element
 
-- **Masks:** moved to `PLAN.md` Track C item 17 (masks as look-alike Items).
+- **Masks:** moved to `PLAN.md` Track C item 107 (masks as look-alike Items).
 - **Amulets / rings:** permanent passive equipment that grants a lasting ability or bonus while worn.
 - **Totems:** an Item or a Structure, depending on the form.
 - **Statues:** a construct.
@@ -107,4 +107,5 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
 - **Zones by Element** (old table): Sky — Air, Fire, Light (creatures); Root — Earth, Darkness, Metal (creatures); buildings — Metal, Darkness, Light; cemetery — Darkness, Earth (re-use); inventory — Metal (weapons, armor), Earth (potions); Aether — Water, Ice, Air, Light (?); Companions.
 - **Evergreen candidates:** always deals damage when it defends; invisible (scout).
 - **Doppelgänger:** spawns mimicking another creature on the map (fits Water's Mimics).
+- **Playing dead:** a creature that looks like a Remnant (a Corpse) until it rises. Interesting but narrow; needs the type to be pretendable.
 - **A hidden −2 Power:** a creature gets −2 Power, and this is hidden (fits Darkness's hidden marks).
