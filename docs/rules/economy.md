@@ -42,9 +42,11 @@ This is pillar 5 at its purest: the base rules *are* abilities, so the engine ne
 
 ### Energy cost flavors: `xEn`, `x!En`, `x~En`, `x*En`
 - **`xEn`** — spend exactly `x`. Leftover Energy remains usable (enables multi-action, e.g. a custom `1En` attack that permits hit-and-run or multi-attack).
-- **`x!En`** ("exhaust") — **require `x`, then consume *all* remaining Energy.** The permanent can't act again until its next recharge, including on other players' turns: no defending, no reactive abilities. `x` is paid at C1 with the fixed costs; the rest is consumed at C5, after every surcharge (`interaction-stack.md` §Casting, D158) — so an exhausting Move onto a Sucking Mire needs `x`+1 Energy.
+- **`x!En`** ("exhaust") — **require `x`, then consume *all* remaining Energy; the permanent can't activate abilities until the end of this turn** (as with `~`). With no Energy left it can't act again until its next recharge, including on other players' turns: no defending, no reactive abilities. `x` is paid at C1 with the fixed costs; the rest is consumed at C5, after every surcharge (`interaction-stack.md` §Casting, D158) — so an exhausting Move onto a Sucking Mire needs `x`+1 Energy.
 - **`x~En`** ("done for this turn", D116) — **spend exactly `x`; the permanent can't activate abilities until the end of this turn.** Leftover Energy stays and is usable again from the next turn on — in particular on the opponents' turns, for defending.
-- **`x*En`** ("once per cycle") — **spend exactly `x`; this specific action may be used at most once per own-turn cycle** (from the controller's turn start to its next one), regardless of leftover Energy or Energy gained later.
+- **`x*En`** ("once per turn") — **spend exactly `x`; this specific ability may be used at most once per turn**, regardless of leftover Energy or Energy gained later.
+
+**The marks form an order (D176):** exhaust ≥ commit ≥ once per turn — each restricts at least as much as the next, also when abilities grant or recharge Energy.
 
 **No-multi-attack and no hit-and-run are emergent, not rules:** default attack is `3~En`, so after attacking the creature can do nothing else this turn; a creature printed with `3En: Attack` *could* attack twice, or attack and move away.
 

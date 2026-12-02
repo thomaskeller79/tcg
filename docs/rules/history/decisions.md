@@ -8,6 +8,25 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
+### D176 — The cost marks form an order: exhaust includes commit, once per turn means this turn
+
+From `PLAN.md` Track C item 1 (the Island pass, Energy buffs), 2026-12-03. Before: `x!En` only drained all remaining Energy, with no lock, so a permanent could still activate a `0En` ability after exhausting, and a grant of Energy undid it on the same turn; `x*En` meant once per own-turn cycle (D116), from the controller's turn start to its next one, so it reached into the opponents' turns, where `x~En` does not.
+
+**Adopted (user):**
+- **Exhaust includes commit:** `x!En` needs x, drains all remaining Energy (at C5, D158), **and the permanent can't activate abilities until the end of this turn**, like `x~En`.
+- **Once per turn means this turn:** `x*En` spends exactly x, and that ability can be used at most once **per turn**, regardless of leftover Energy or Energy gained later.
+
+**Why (user):** the three marks should form a clear order: **exhaust ≥ commit ≥ once per turn** (each restricts at least as much as the next), and the order should hold when abilities grant or recharge Energy. With both changes, on the own turn exhaust and commit lock every activation and once per turn locks one; on later turns only Energy is left as a limit, and an exhausted permanent has only what was granted to it, a committed one its leftover plus the grant. A full recharge makes them equal, so the order is "≥", not strict. Without the lock, exhaust was the only mark an Energy grant could undo, which would make every Energy-granting ability a combo risk against every exhausting one. Once per turn changes nothing in play: its only users (the Champion's `5*En: Draw` and `2*En: Bond`, a Companion's Bond) are Slow, so they can't be activated on an opponent's turn anyway.
+
+**Considered:**
+- **E2, keep the marks as they were:** exhaust and commit on separate axes, one about the resource and one about the action count, and every Energy grant guarded card by card against exhausting abilities.
+
+**Replaces** (→ `decisions-archive.md`): D116's "`*` means once per own-turn cycle".
+
+→ `economy.md` (§Energy cost flavors), `glossary.md` (Drain, `!`, `*`), `overview.md`, `champions.md`.
+
+---
+
 ### D175 — What an observer sees of a trace: each part through the object it touches, the rest unknown, decided at creation; a melee attacker is seen while it attacks; Hidden per source; traces can hold abilities
 
 `PLAN.md` Track A item 99 (the hidden ranged attacker, then darkness), discussed 2026-11-30 to 12-01, partly audio-only. Before: a trace's `source` was a certain property, so a trace named its source and every permanent target, hiding only their locations (D155); a non-targeted effect was carried out by each copy on the permanents it believed in (D164); Defend needs to see the attacker, so a hidden attacker was undefendable whatever its range; Hidden was "one instance per observer" without saying what happens when two sources hide one object; the prototype scope said a card's abilities function only on the Island, though casting is activating the card's Cast ability (D142).
@@ -1099,7 +1118,7 @@ Closes item 34. Before: "when a hex is attacked, the defending Champion declares
 
 ---
 
-### D116 — Attack costs `3~AP`, Defend `1~AP`; new cost flavor `~`; Defender keyword; `*` means once per own-turn cycle
+### D116 — Attack costs `3~AP`, Defend `1~AP`; new cost flavor `~`; Defender keyword; `*` means once per own-turn cycle *(replaced parts in `decisions-archive.md`)*
 
 Part of items 25 and 34. Before: Attack `3!AP` (drain all), Defend `0*AP` (free, once per turn by the notation, once per round by D65), and a card could opt in to "this creature can't defend" (D15).
 
@@ -1109,7 +1128,6 @@ Part of items 25 and 34. Before: Attack `3!AP` (drain all), Defend `0*AP` (free,
 - **Defend `1~AP`:** one defence per opponent turn (Neutral A, the other Champion, Neutral B are separate turns) while AP lasts. Every AP held back from your own turn buys one more defence. The limit comes entirely from AP and the lock: no flag, no history-track query (item 34's proposal), no `*`.
 - **Defender keyword:** "this creature has `1AP: Defend`" — any number of defences per turn while AP lasts. The user: multi-defend is the pessimistic-default keyword, and Life is the real cost of defending (each defence takes the attacker's damage).
 - **`!` stays, for powerful abilities:** a strong ability priced with `!` costs the permanent its defence until its next refresh — power balanced against defending (user). This replaces D15's opt-in "this creature can't defend" text: out of AP means can't defend, no separate mechanism.
-- **`*` means once per own-turn cycle** (from the controller's turn start to its next), replacing "once per turn". The user: "once per turn" for Defend was a terminology mismatch, always meant per cycle (D65's "once per round" was the same thing, imprecisely). Draw and Bond, the only other `*` uses, are Slow, so nothing changes for them.
 - Champion and Companion follow the generic default (D49): Attack `3~AP`, `6~AP` while network-bonded; Defend `1~AP`.
 
 **How it was chosen:** six combinations — Attack `3!`/`3~` × Defend `1!`/`1~`/`0*` — played through scenarios with an agreed desired outcome each, rated ✓ / – (preference) / ✗. Full table and scenarios: `playtest-variants.md` §Attack and Defend cost. In short: **S1** (mirror trade, desired a draw) fails every `3!` option without `0*` — D15's original bug. **S2b** (all in, the target survives) splits by style: O1–O4 reward getting into position, O5/O6 (free Defend) reward attacking; both legitimate. **S2c** (step adjacent and wait) shows O1/O2 make whoever attacks first lose — a standoff. **S3** (Neutral bait: an idle creature attacked by a Neutral monster, then by the other Champion) — the user wants one defence per opponent so monsters aren't a tax on defence; only `1~` passes. O4 was the only option without a ✗. **The user then asked for a case where O4 is bad, especially a standoff.** None in the duel; the closest is a **fortress** of Defender-keyword creatures (gang-up, D13, against one-at-a-time attacks). Accepted: unlikely, and worth rewarding on a hex important enough to need attacking. Without the keyword, `1~` breaks fortresses — defenders are locked after one defence per turn. **Known cost:** the `~` lock also stops a defender or attacker from using its own abilities for the rest of that turn (e.g. a pump after defending).

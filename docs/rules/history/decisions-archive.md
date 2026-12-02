@@ -4,6 +4,16 @@
 
 ---
 
+### D176 — replacement in D116 (once per turn)
+
+*Replaced by D176 (2026-12-03). Moved verbatim.*
+
+**D116 — Attack costs `3~AP`, Defend `1~AP`; new cost flavor `~`; Defender keyword; `*` means once per own-turn cycle**, from **Adopted (user's call):**
+
+- **`*` means once per own-turn cycle** (from the controller's turn start to its next), replacing "once per turn". The user: "once per turn" for Defend was a terminology mismatch, always meant per cycle (D65's "once per round" was the same thing, imprecisely). Draw and Bond, the only other `*` uses, are Slow, so nothing changes for them.
+
+---
+
 ### D175 — replacements in D108, D155, D164 (what an observer sees of a trace)
 
 *Replaced by D175 (2026-12-01). Moved verbatim.*

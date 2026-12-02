@@ -53,7 +53,7 @@ The Champion runs the **same two-resource shape as a creature** — there is no 
 
 **Connected and disconnected costs are two printed values (D134).** The connected Move, Attack and Defend costs are values of their own, set at twice the generic defaults; if the generic defaults change, revisit them. A cost modifier (e.g. Sucking Mire's "Move abilities that target this terrain cost 1 more Energy") adds on top of whichever value applies.
 
-**The `*` cost notation.** `x*En` = spend exactly `x`, but this specific action may be used **at most once per own-turn cycle**, regardless of leftover or later-refilled Energy — distinct from `x!En` ("drain all remaining Energy") and `x~En` ("no more abilities this turn"), see `economy.md`. `!` was rejected for Draw/Bond because it drains the *whole* pool, which would make it impossible to draw *and* bond in the same turn — a combo this design wants to keep open.
+**The `*` cost notation.** `x*En` = spend exactly `x`, but this specific action may be used **at most once per turn** (D176), regardless of leftover or later-refilled Energy — distinct from `x!En` ("drain all remaining Energy") and `x~En` ("no more abilities this turn"), see `economy.md`. `!` was rejected for Draw/Bond because it drains the *whole* pool, which would make it impossible to draw *and* bond in the same turn — a combo this design wants to keep open.
 
 **Corollary: a cleaner Beginning phase.** Since Draw is a paid Action-phase choice instead of an automatic step, Beginning phase is left with exactly the two jobs a phase machine should have there — refresh resources (invisible to the players; nothing to decide) and fire beginning-of-turn triggers. See `overview.md` §3.
 
