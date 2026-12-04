@@ -450,8 +450,47 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 **Left out:** playing dead (a creature that looks like a Remnant): interesting but narrow, see `idea-backlog.md`. Other Mimic variants are too small to be concepts.
 
+### Change (in progress)
+
+**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage; Health in progress. Structures can be sources as well as recipients (the Lighthouse below).
+
+**Patterns per Element:** Light buffs allies in an area; Fire is big and never lasting; Metal works through Items (weapons, armor) and constructs; Earth grows from within, always Power and Health together; Darkness feeds on others and weakens enemies; Ice rewards stillness; Water buffs through potions; Air never creates strength, it only moves it.
+
+**Energy:**
+- **Light:** allies in an area gain Energy, only while there; sources are banners, creatures or Structures. *"Engaging Lighthouse. Structure. At the beginning of your turn, choose a Beam starting at this. All allies in that Beam gain 2 Energy this turn."* Ally: `PLAN.md` Track A item 112; the Beam: item 110.
+- **Fire:** a burst of Energy, usually Slow (so on its own turn, without a "during your turn" clause), the payback (drain next turn) optional. Lifts commit. No cost reduction (it overspends), nothing against enemies.
+- **Metal:** lasting Energy only for constructs and Structures (heavy metal doesn't make the living faster). **Conductor:** *"Conductor. (This may pay Energy costs with the Energy of adjacent permanents you control that have Conductor.)"* *"Tesla Coil. Structure. Energy 1. Conductor. 3En: deal 2 damage to target creature within distance 2."* A combo deck: a costly conductor Structure powered by the creatures gathered around it. **Accumulation:** a battery that stores unspent Energy for later.
+- **Earth:** terrain surcharges (mire, Quicksand), its own creatures ignore surcharges (Move), **entangling roots** make an enemy's physical actions cost more. **Gravity:** it debuffs Power and Energy together.
+- **Darkness:** **Tireless X** — recharge X at the beginning of the opposing Champion's turn (not Neutral turns: those happen every round, and Tireless would make players act in all of them). **Sleep** drains all Energy; whether it wakes when attacked or lasts longer is card design.
+- **Ice:** **Chilled X** (working name, `PLAN.md` Track A item 39): Chilled accumulates and falls by 1 at the beginning of its controller's turn; at its recharge the creature keeps 1 drain per Chilled; when Chilled reaches its Energy, it shatters. Joins cold, freezing and shattering into one mechanic; the wording (order with the recharge) still needs work. **Stillness:** rewards for not having moved since your last turn — *"Ice Giant. 4/4/4. +2 Power while it hasn't moved since your last turn."* *"Ice Mage. 2/2/6. 3!En: deal 2 damage to target creature with 3 or less Energy left; 3 instead if Ice Mage hasn't moved this turn."* Chilled sets up the Mage. No saving Energy for a burst: a big release isn't icy.
+- **Water:** the **sting** — drains close by. *"Jellyfish. Creature 1/2/4. 2En: drain 2 of target creature within distance 1."* *"Paralytic Sting. Spell. Drain 2 of target creature within distance 3 of your realm."* Lasting drain through **poison**; **rust** jams. Its own creatures are buffed through potions (Power and Health below).
+- **Air:** lifts commit in general and makes abilities cheaper in general, both priced accordingly (possibly limited to non-combat abilities); moves Energy between creatures.
+- **Short drain:** Darkness all at once (sleep), Ice building up (Chilled), Water close by (sting). **Jamming** (abilities cost more for a while): Earth's roots, Metal's chains, Water's rust.
+- **Cost marks:** they form an order (D176). Effects that impose marks on enemies need another look.
+
+**Power:**
+- **Buffs:** Light in an area; Fire big, until end of turn; Metal weapons; Earth growth with Health, and **charge** — more Power after moving, heavy creatures hit harder at speed (the rhino); Ice stillness; Water potions; Air moves it.
+- **Debuffs:** Darkness weakens, also as an aura of dread around a source — the mirror of Light's area (Light against Darkness: two armies with opposite strategies); Earth's gravity; Water's weakening poison.
+
+**Theft:** Darkness takes and keeps — Health (lifelink, the vampire), Power (the shadow's touch), Energy (the nightmare that feeds on sleepers), Items; thieves are Darkness. Air shares theft its own way: the **swap** exchanges the same value (*"Exchange the Power of target creature and this creature."*); the **swindle** trades two different values unfairly (takes 1 Power, leaves 1 Energy). Neither creates anything.
+
+**Damage and −Health:** damage as in Destroy (Metal single target, Fire area, Earth and Air radiating). Fire's aging, Water's poison. Darkness's areas do both, depending on the card: −Health while inside (a curse) or damage over time (rot).
+
+**Health+ and healing:**
+- **Healers:** Light through magic, healing allies near a source. Water through drinks — potions and springs. Earth through food — slow and nourishing, feeding lasting growth (eating makes a creature bigger); drinks are Water and food is Earth, while plants and animals belong to every Element. Metal through medicine — it heals completely, but the patient has to rest: *"Field Surgeon. Creature 1/3/5. 2En: remove all damage from target creature you control within distance 1. Drain it fully."*
+- **Water's potions** are a general Water ability, open to all kinds of buffs unless one contradicts the Element: Water developed few buffing spells because its potions are among the most potent Items. Examples: *"Healing Draught. Item. Drink (0En, fell this): the creature holding it removes 3 damage."*; *"Healing Spring. Structure. At the beginning of your turn, each creature you control in this hex removes 2 damage."* Earth's food: *"Harvest Bread. Item. Eat (1En, fell this): the creature holding it gets +1 Power and +1 Health, lasting."*
+- **Metal's armor** prevents damage (keyword Armor). Earth's growth, Darkness's lifelink.
+- **Air moves damage** instead of removing it: own to own (triage) and enemy to enemy (gathering spread damage onto one enemy until it falls — a combo with Fire's area damage) are normal; own to enemy, healing and injuring at once, is rare and expensive. To be tried.
+- **Fire:** no Health buffs and no healing — Health is what it burns; adrenaline is Haste. A gap on purpose.
+- **Open:** +Health in Light's area (a creature carried by it falls when it leaves or is pushed out).
+
 ---
 
 ## For the Island pass
 
 - **Back to the trace (parked, decide later):** a temporary creature that returns to the Aether instead of the hand, and comes back by itself. *"2/3/7. On the Island: Haste; at end of turn, return this to the Aether. In the Aether: Countdown 4."* Unlike Water's back-to-hand creatures it needs no recast, and while away it sits on the Aether battlefield (the opponent can counter, freeze or delay it); each return is a new permanent, so it comes back without its damage. Owner open: **Light** (it owns flicker; the user leans this way, since coming and going is change, which Ice detests) or **Ice** (stasis in Future on a rhythm). Darkness was rejected: it doesn't own Future, and hiding the trace adds nothing when everyone saw the creature leave. Also a test case for `PLAN.md` Track A item 104 (Haste works on the Island, Countdown in the Aether).
+- **Jamming machines (open, owner undecided):** making an opponent's machines work badly instead of destroying them — their activated abilities cost more Energy for a while. *"Target Structure's activated abilities cost 1 more Energy until your next turn."* An important concept (user, 2026-12-03). Metal is a candidate (it can make machines dysfunctional, and jamming mirrors its own Conductor circuits); check whether it fits another Element better.
+- **Recharge (open, distribute at the end):** a spell that recharges a creature, so one that already acted can act again — strongest on the opponent's turn. *"Quick. Recharge 2 target creature."* Water was the first candidate but buffs through potions instead; decide whether and where to put it when looking at what every Element got.
+- **Draining walls (open):** a Structure that drains whoever stands next to it or passes it — the Structure form of the terrain surcharge. Metal makes entry harder through Structures, so it is a candidate.
+- **Dazzling (open):** Light's possible share of jamming — a creature blinded by light needs longer to find its target. *"Target creature's abilities cost 1 more Energy until your next turn."* Decide whether Light gets a share, or Earth, Metal and Water cover jamming.
+- **Judgement (open):** Light's damage that hits only those that deserve it — creatures that attacked, hid, or lied (Pretend): Light burns the deceiver. New; check against everything decided so far before giving it to Light.
