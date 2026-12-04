@@ -452,7 +452,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 ### Change (in progress)
 
-**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage; Health in progress. Structures can be sources as well as recipients (the Lighthouse below).
+**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage, Health. Structures can be sources as well as recipients (the Lighthouse below).
 
 **Patterns per Element:** Light buffs allies in an area; Fire is big and never lasting; Metal works through Items (weapons, armor) and constructs; Earth grows from within, always Power and Health together; Darkness feeds on others and weakens enemies; Ice rewards stillness; Water buffs through potions; Air never creates strength, it only moves it.
 
@@ -482,7 +482,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Metal's armor** prevents damage (keyword Armor). Earth's growth, Darkness's lifelink.
 - **Air moves damage** instead of removing it: own to own (triage) and enemy to enemy (gathering spread damage onto one enemy until it falls — a combo with Fire's area damage) are normal; own to enemy, healing and injuring at once, is rare and expensive. To be tried.
 - **Fire:** no Health buffs and no healing — Health is what it burns; adrenaline is Haste. A gap on purpose.
-- **Open:** +Health in Light's area (a creature carried by it falls when it leaves or is pushed out).
+- **Light's area** does both, depending on the card, like Darkness's: +Health while inside (a creature carried by it falls when it leaves or is pushed out) or healing.
 
 ---
 
