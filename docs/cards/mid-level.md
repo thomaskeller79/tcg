@@ -494,3 +494,6 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Draining walls (open):** a Structure that drains whoever stands next to it or passes it — the Structure form of the terrain surcharge. Metal makes entry harder through Structures, so it is a candidate.
 - **Dazzling (open):** Light's possible share of jamming — a creature blinded by light needs longer to find its target. *"Target creature's abilities cost 1 more Energy until your next turn."* Decide whether Light gets a share, or Earth, Metal and Water cover jamming.
 - **Judgement (open):** Light's damage that hits only those that deserve it — creatures that attacked, hid, or lied (Pretend): Light burns the deceiver. New; check against everything decided so far before giving it to Light.
+- **Imposing cost marks on enemies (open):** effects that change how an enemy pays (its next ability becomes commit or exhaust; it can't repeat an ability) — the marks themselves form an order (D176); this lever needs another look.
+- **Blinding, and Light again (open):** blinding acts on sight, not Energy (a blinded creature can't find its target: "can't target beyond distance 1", "can't attack"); back on Light's list. Light also still needs a second look as a whole: it has no hiding.
+- **CH2, granting and removing abilities (open):** too early — it needs a list of keywords first.
