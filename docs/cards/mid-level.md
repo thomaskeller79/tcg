@@ -354,7 +354,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Water — poison:** *"Target creature gains Poison 1."* Poison X: at the end of each turn, the creature takes X damage, ignoring Armor. It stacks, and the damage can be healed.
 - **Air — strangle:** *"Whenever target creature spends Energy, it takes that much damage."* It works like drain.
 - **Fire — aging:** a one-shot loss of Health: *"Target creature ages: it gets −3 Health."*
-- **Light** kills nothing; freeing is its removal. It gets the symmetric edict ("Each player fells a creature they control"), which its Neutral allies dodge.
+- **Light** kills nothing; freeing is its removal. It gets the symmetric edict ("Each player fells a creature they control"), which its Neutral allies dodge. Extension: Light may fell an ally instead, which breaks the symmetry — **re-check** whether it fits the flavor.
 
 | Element | Targeted removal |
 |---|---|
@@ -389,12 +389,12 @@ The structure of the Aether matters: which traces wait together, and where. Open
 ### Move
 
 **Further and faster** (your own creatures; +Energy is change):
-- **One-shot free Moves:** *"Target creature gains '0 Energy: Move. Then destroy this ability.' three times."* Gradient: Fire and Air · Light · Water and Darkness · Metal, Earth and Ice.
+- **One-shot free Moves:** *"Target creature gains '0 Energy: Move. Then destroy this ability.' three times."* Only Fire and Air (the earlier gradient, Fire and Air · Light · Water and Darkness · Metal, Earth and Ice, is benched: teleport does something comparable for Light).
 - **Ignoring Move surcharges:** Earth. Flyers aren't bothered by surcharges in the first place.
 - **Granting a Move ability:** whatever fits what is granted — flying fits Air, Subterranean fits Earth.
 - The Move base cost of 1 Energy makes cheaper movement hard to express: `PLAN.md` Track A item 67.
 
-**Teleport** (moving without crossing the hexes between): **Light** in the Ground and the Sky, seen by everyone; **Darkness** in the Root, hidden by the Root itself. Light is the stronger. Air moves the honest way.
+**Teleport** (moving without crossing the hexes between): **Light** in the Ground and the Sky, seen by everyone, to a terrain next to an ally; **Darkness** in the Root, hidden by the Root itself. Light is the stronger. Air moves the honest way.
 
 **Pushing enemies:** Air (Gust, Blast), then Water (waves).
 
@@ -449,6 +449,11 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 **Scouts that see through hiding and Mimics** wherever they go, for their controller only (unlike Light's reveals, which everyone sees): Darkness owns the spy; Air is second, with fast scouts that get there.
 
 **Left out:** playing dead (a creature that looks like a Remnant): interesting but narrow, see `idea-backlog.md`. Other Mimic variants are too small to be concepts.
+
+### Light's recurring themes
+
+- **Allies:** Light treats allies almost as its own — where another Element's card says "permanent you control", Light's says "allied permanent" (`PLAN.md` Track A item 112). Its Neutral creatures are the strong core.
+- **Closeness to an ally:** Light gains something or can do something near an ally — it summons next to a Unit, teleports next to an ally, and buffs and heals allies in an area around a source. Light shows up not by hiding but by appearing beside its allies.
 
 ### Change (in progress)
 
