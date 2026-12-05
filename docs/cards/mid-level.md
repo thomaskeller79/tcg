@@ -353,13 +353,13 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Darkness:** assassins (removal through creatures), the asymmetric edict ("Target opponent fells a creature"), sleep.
 - **Water — poison:** *"Target creature gains Poison 1."* Poison X: at the end of each turn, the creature takes X damage, ignoring Armor. It stacks, and the damage can be healed.
 - **Air — strangle:** *"Whenever target creature spends Energy, it takes that much damage."* It works like drain.
-- **Fire — aging:** a one-shot loss of Health: *"Target creature ages: it gets −3 Health."*
+- **Fire — aging (questionable, user 2026-12-05):** a one-shot loss of Health: *"Target creature ages: it gets −3 Health."* Fire doesn't need it, and a creature that aged once could age on, which is a slow concept; find it a better home (open list).
 - **Light** kills nothing; freeing is its removal. It gets the symmetric edict ("Each player fells a creature they control"), which its Neutral allies dodge. Extension: Light may fell an ally instead, which breaks the symmetry — **re-check** whether it fits the flavor.
 
 | Element | Targeted removal |
 |---|---|
 | Light | free; Blind |
-| Fire | area damage (it can be a single hex); aging |
+| Fire | area damage (it can be a single hex); aging (questionable) |
 | Metal | damage |
 | Earth | turn to stone |
 | Darkness | assassins; sleep; asymmetric edict |
@@ -479,7 +479,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 **Theft:** Darkness takes and keeps — Health (lifelink, the vampire), Power (the shadow's touch), Energy (the nightmare that feeds on sleepers), Items; thieves are Darkness. Air shares theft its own way: the **swap** exchanges the same value (*"Exchange the Power of target creature and this creature."*); the **swindle** trades two different values unfairly (takes 1 Power, leaves 1 Energy). Neither creates anything.
 
-**Damage and −Health:** damage as in Destroy (Metal single target, Fire area, Earth and Air radiating). Fire's aging, Water's poison. Darkness's areas do both, depending on the card: −Health while inside (a curse) or damage over time (rot).
+**Damage and −Health:** damage as in Destroy (Metal single target, Fire area, Earth and Air radiating). Fire's aging (questionable, see Destroy), Water's poison. Darkness's areas do both, depending on the card: −Health while inside (a curse) or damage over time (rot).
 
 **Health+ and healing:**
 - **Healers:** Light through magic, healing allies near a source. Water through drinks — potions and springs. Earth through food — slow and nourishing, feeding lasting growth (eating makes a creature bigger); drinks are Water and food is Earth, while plants and animals belong to every Element. Metal through medicine — it heals completely, but the patient has to rest: *"Field Surgeon. Creature 1/3/5. 2En: remove all damage from target creature you control within distance 1. Drain it fully."*
@@ -502,3 +502,4 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Imposing cost marks on enemies (open):** effects that change how an enemy pays (its next ability becomes commit or exhaust; it can't repeat an ability) — the marks themselves form an order (D176); this lever needs another look.
 - **Blinding, and Light again (open):** blinding acts on sight, not Energy (a blinded creature can't find its target: "can't target beyond distance 1", "can't attack"); back on Light's list. Light also still needs a second look as a whole, after the other Elements: it has no hiding, and it turned out narrow — close to a weenie deck with the ally twist (user, 2026-12-05). Look for another dimension. Its power hangs on two question marks: how well allies and Neutral creatures play, and how much hidden information there will be to reveal.
 - **CH2, granting and removing abilities (open):** too early — it needs a list of keywords first.
+- **Aging (open, needs a better home):** taken from Fire as questionable — Fire doesn't need it, and aging that goes on is slow, not Fire. Find the Element it fits.
