@@ -456,10 +456,11 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 - **Allies:** Light treats allies almost as its own — where another Element's card says "permanent you control", Light's says "allied permanent" (`PLAN.md` Track A item 112). Its Neutral creatures are the strong core.
 - **Closeness to an ally:** Light gains something or can do something near an ally — it summons next to a Unit, teleports next to an ally, and buffs and heals allies in an area around a source. Light shows up not by hiding but by appearing beside its allies.
+- **The lawgiver** (user, 2026-12-07): Light sets public rules that bind everyone alike and builds its deck so they hurt the opponent more — it looks fair, it isn't. *"Law of Peace. Structure. Creatures can't attack Structures."* *"Curfew. Structure. Abilities cost 1 more Energy during their controller's opponent's turn."* *"Edict of Measure. Structure. Each player can't have more than four creatures."* Every resource and action can be the subject of a law (a law against Hidden permanents turns Light's public stance against Darkness); laws are Structures, so they can be answered. The symmetric edict is the first law of this kind.
 
 ### Change (in progress)
 
-**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage, Health. Structures can be sources as well as recipients (the Lighthouse below).
+**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage, Health. Transforming is done too (below); abilities (CH2), control and terrain are still to come. Structures can be sources as well as recipients (the Lighthouse below).
 
 **Patterns per Element:** Light buffs allies in an area; Fire is big and never lasting; Metal works through Items (weapons, armor) and constructs; Earth grows from within, always Power and Health together; Darkness feeds on others and weakens enemies; Ice rewards stillness; Water buffs through potions; Air never creates strength, it only moves it.
 
@@ -493,6 +494,18 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 **Preservation (Ice):** cold stops every change. A preserved creature can't be transformed and its values can't change — buffs and debuffs alike. *"Preserve. Until your next turn, target creature can't be transformed and its values can't change."* Ice is the counter to transformation and change: it keeps an enemy from being pumped and its own creatures from being shrunk or turned into a frog.
 
+**Transforming** (user, 2026-12-07) — three forms, by what happens to the object:
+- **Transformation:** the object is replaced by another of the same type from a different card. **Water** is the main owner: the harmless form (the witch's brew, *"Target creature becomes a 1/1 Frog."*) and becoming a copy (*"This becomes a copy of target creature within distance 2."*). Not Water's alone: **Fire's** big temporary form (*"Target creature you control becomes a 6/6 Fire Demon until end of turn."*) and **Air's** swap (*"Two target creatures exchange forms until your next turn."*). Water in the Mind and the Aether: open list.
+- **Evolution:** the object turns into another form of the same thing. Every Element, each with its own trigger: Metal by paying, often at a Structure (*"Clockwork Squire. Construct 2/2/2. 4En: this becomes a Clockwork Knight."*), Earth by time, Fire in battle. Creatures and Structures (Watchtower → Fortress); Champions and Companions evolve only between matches.
+- **Shifting** (working name, terminology item): forms that depend on a condition — the werewolf at night, the tide creature on water terrain. Technically evolution; every Element.
+- **Change:** the same object gains a property or ability — the values above, abilities (CH2), Ice's preservation. Structure repair (Health+): **Metal**.
+
+**Type changes** (Island only, in the same three forms):
+- **Man lands:** every Element. **Earth** has spells that turn any bonded terrain into a creature. Terrain isn't a permanent, so a terrain that becomes a creature leaves a hole: `PLAN.md` Track A item 114.
+- **Structure ↔ creature:** **Metal**, through machines with several modes — switching mode is evolution across types (*"Siege Engine. Creature 2/4/3. 2En: this becomes a Structure (Cannon: 3En, deal 3 damage within distance 3). 2En: this becomes a creature again."*). Open to other Elements; whether it's shared depends on the Structure cycles. A generic "animate target Structure" has no owner.
+- **Item ↔ creature:** every Element — the Djinn and its lamp, the dancing sword, the phoenix and its egg.
+- **Left out:** creature → Structure (the statue) is decided with turning to stone (open list); creature → terrain and creature → Companion (knighting) are too narrow; Structure ↔ terrain belongs to terrain (CH5); Remnant → creature is raising the dead (Create).
+
 ---
 
 ## For the Island pass
@@ -504,7 +517,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Dazzling (open):** Light's possible share of jamming — a creature blinded by light needs longer to find its target. *"Target creature's abilities cost 1 more Energy until your next turn."* Decide whether Light gets a share, or Earth, Metal and Water cover jamming.
 - **Judgement (open):** Light's damage that hits only those that deserve it — creatures that attacked, hid, or lied (Pretend): Light burns the deceiver. New; check against everything decided so far before giving it to Light.
 - **Imposing cost marks on enemies (open):** effects that change how an enemy pays (its next ability becomes commit or exhaust; it can't repeat an ability) — the marks themselves form an order (D176); this lever needs another look.
-- **Blinding, and Light again (open):** blinding acts on sight, not Energy (a blinded creature can't find its target: "can't target beyond distance 1", "can't attack"); back on Light's list. Light also still needs a second look as a whole, after the other Elements: it has no hiding, and it turned out narrow — close to a weenie deck with the ally twist (user, 2026-12-05). Look for another dimension. Its power hangs on two question marks: how well allies and Neutral creatures play, and how much hidden information there will be to reveal.
+- **Blinding, and Light again (open):** blinding acts on sight, not Energy (a blinded creature can't find its target: "can't target beyond distance 1", "can't attack"); back on Light's list. Light also still needs a second look as a whole, after the other Elements: it has no hiding, and it turned out narrow — close to a weenie deck with the ally twist (user, 2026-12-05). Look for another dimension. Its power hangs on two question marks: how well allies and Neutral creatures play, and how much hidden information there will be to reveal. Found since (2026-12-07): the lawgiver (§Light's recurring themes). The axis may be public against private rather than truth against lies (user) — Light shares information, but only what it chooses. No Light form of hiding or deceit was found that is wide enough (idealized form, sealed verdict, glare, shadows, out of the sun, refraction, showing strength, oaths, spotlight: all too narrow or too complicated): an accepted gap for now, with its special interaction with Neutrals as the counterweight.
 - **CH2, granting and removing abilities (open):** too early — it needs a list of keywords first.
 - **Aging (open, needs a better home):** taken from Fire as questionable — Fire doesn't need it, and aging that goes on is slow, not Fire. Find the Element it fits.
 - **Mechanics that translate the board (open, bring up before the session ends):** like Earth's charge, using what a hex map offers. Ideas: flanking (Light: more Power when an ally is also next to the target), phalanx (Metal: more Health per adjacent creature of yours), surrounded (Darkness: weaker or can't move with enemies on several sides), high ground (Air: attacking across Slices), deep raid (Fire: stronger the further from its own realm).
