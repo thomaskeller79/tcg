@@ -55,7 +55,7 @@ The Champion runs the **same two-resource shape as a creature** — there is no 
 
 **The `*` cost notation.** `x*En` = spend exactly `x`, but this specific action may be used **at most once per turn** (D176), regardless of leftover or later-refilled Energy — distinct from `x!En` ("drain all remaining Energy") and `x~En` ("no more abilities this turn"), see `economy.md`. `!` was rejected for Draw/Bond because it drains the *whole* pool, which would make it impossible to draw *and* bond in the same turn — a combo this design wants to keep open.
 
-**Corollary: a cleaner Beginning phase.** Since Draw is a paid Action-phase choice instead of an automatic step, Beginning phase is left with exactly the two jobs a phase machine should have there — refresh resources (invisible to the players; nothing to decide) and fire beginning-of-turn triggers. See `overview.md` §3.
+**Corollary: a cleaner Beginning phase.** Since Draw is a paid Action-phase choice instead of an automatic step, Beginning phase is left with exactly the two jobs a phase machine should have there — refresh resources and end last turn's effects (invisible to the players; nothing to decide, D177) and fire start-of-turn triggers. See `overview.md` §3.
 
 **The tension.** There's no hardcoded "pick one of {bond, act, ability}" — it's an open resource-allocation puzzle: `move + fight`, `move ×3`, `move + draw`, `draw + bond`, `bond + move ×2`, `bond + fight`, ability combos, and more, many of which can be the right call depending on the situation.
 - The classic ramp-vs-spend tension **re-emerges on its own**: `Draw (5) + Bond (2)` exactly equals the 7 Energy baseline, so "can't do everything" falls out of the numbers rather than being a hardcoded rule.

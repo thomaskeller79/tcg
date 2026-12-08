@@ -8,6 +8,35 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
+### D177 — A turn is Beginning + Action: expiry moves into the next Beginning; cards say "this turn"; Duration counts the current turn, then player turns
+
+New Track A topic from the user, 2026-12-08: card text keeps naming three moments around a turn change ("at the end of your turn", "until end of turn", "at the beginning of your turn"); can they become one? Before: three phases (D21), End holding end-of-turn triggers and the expiry of "until end of turn" effects; Duration counted the ends of player turns (D144).
+
+**Adopted (user):**
+- **A turn is Beginning + Action; there is no End phase.** **Beginning** starts with one instruction with no order inside: expiry of every effect whose Duration has run out, the deck-out check (D167), mana refresh and Energy recharge. Then start-of-turn triggers, APNAP, with priority while Pending is non-empty (D128). An expiry that fells one Champion while the other is decked out is therefore a draw (D113).
+- **Cards say "this turn"** for the short duration: "gets +3 Power this turn"; the `~`/`!` lock is "can't activate abilities this turn". It is the span from one Beginning to the next — the same span a query ("attacked this turn") and once per turn (D176) read. The one time point cards name is **"at the start of your turn"**.
+- **Duration X ends at the Beginning after X turns have ended: the current turn always counts, later only player turns.** Duration 1 is exactly "this turn", whatever turn it is created in.
+- **The last chance to act** at the end of a turn stays as it is — the active Champion's final pass already opens a response window (D21) — kept for now, to be challenged (`PLAN.md` item 117).
+
+**Why (user):** a simplified temporal structure is worth more than the corner cases it may open, and all short effects end at one moment. No card needs the old gaps. Between two turns there were three possible points: (a) before expiry, (b) between expiry and refresh, (c) after refresh. **c** is needed (a start-of-turn mana add must follow the refresh; a drain on the opponent's creatures at the start of their turn must follow their recharge). **b** is wanted by no card. **a** only gives MTG's last look at this turn's effects (steal until end of turn, then fell it at end of turn), which card text covers with a chained trace ("Afterwards, Countdown 1: fell that creature", item 102). Moving end-of-turn effects to c costs almost nothing: the participant whose turn ends and the one whose turn begins are always different (a Neutral turn sits between Champion turns), so the incoming refresh doesn't touch what the outgoing turn did, and expiry, refresh and recharge give the same result in any order (+3 Energy this turn expiring before or after a full recharge both end undrained at base Energy; a Health bonus expiring can fell, D143, but refresh doesn't touch damage). MTG's reason for a separate cleanup — damage and temporary toughness wear off together — doesn't apply: damage persists (D168).
+
+**Why Duration has two parts** (recorded at the user's request, because it reads complicated): counting every turn, Neutral ones included, shrinks durations — Duration 2 cast on A's turn would end before B's turn; that is why D144 excluded Neutral turns. Counting only player Beginnings (the user's first proposal) stretches "this turn" across the following Neutral turn: a creature that attacked with `3~En` couldn't defend against Neutral A's attacks (breaks D116: defend once per opponent turn), and "+3 Health this turn" would also cover Neutral A's attacks. The current turn always counts so that Duration 1 is exactly "this turn".
+
+**Test cards** (no costs): Dawn Drill (at the start of your turn, a creature gets +2 Energy this turn), Second Wind (Quick, recharge 2), Night Watch (at end of your turn, creatures that didn't attack recharge 1), Ember Reserve (at end of your turn, add 1 mana — lasts through the opponents' turns), Kindling (at the start of your turn, add 1 mana), Long Night (at the end of each opponent's turn, drain their creatures 1), Sluggish Dawn (at the start of each opponent's turn, drain their creatures 1), Overclock (+3 Energy this turn), Endless Fatigue (at the end of each turn, drain each creature 1 — the only one that touches the incoming participant, a Neutral one), a `~` ability. The end-of-turn ones become start-of-turn triggers of the next turn, or chained traces.
+
+**Considered:**
+- **Keep End as its own phase** (points a and b above) — no card needs them.
+- **"Until next turn"** as the wording — reads like MTG's long "until your next turn".
+- **Duration counts every turn**, and **Duration counts player Beginnings** — rejected for the reasons above.
+- **"This turn" separate from Duration** (this turn ends at the next Beginning, Duration X counts player Beginnings) — two simple rules, but breaks D144's one kind of duration.
+- **The deck-out check before expiry** — the Beginning stays one instruction.
+
+**Replaces** (→ `decisions-archive.md`): D21's End phase; D144's "Duration counts the ends of player turns".
+
+→ `overview.md` §3, `economy.md`, `glossary.md` (Turn, Phase, `!`, `~`), `object-properties.md`, `neutral-permanents.md`, `interaction-stack.md`, `champions.md`; terminology table in `CLAUDE.md`. Open: scheduled triggers as Future traces (`PLAN.md` item 116); what Countdown counts (item 101). Engine: Track B item 118.
+
+---
+
 ### D176 — The cost marks form an order: exhaust includes commit, once per turn means this turn
 
 From `PLAN.md` Track C item 1 (the Island pass, Energy buffs), 2026-12-03. Before: `x!En` only drained all remaining Energy, with no lock, so a permanent could still activate a `0En` ability after exhausting, and a grant of Energy undid it on the same turn; `x*En` meant once per own-turn cycle (D116), from the controller's turn start to its next one, so it reached into the opponents' turns, where `x~En` does not.
@@ -725,13 +754,13 @@ Closes part (a3) of `PLAN.md` Track A item 51. Before: "cost (narrowed: what was
 
 → `object-properties.md` (Trace cost).
 
-### D144 — Two kinds of duration; Duration counts the ends of player turns
+### D144 — Two kinds of duration; Duration counts the ends of player turns *(replaced parts in `decisions-archive.md`)*
 
 Closes the duration question raised during `PLAN.md` Track A item 51. Before: D50's "an effect lives as long as its vessel does" next to "until end of turn" effects; Duration counted rounds.
 
 **Adopted (user):**
 - **An effect is permanent, or lives as long as its vessel:** a trace (its `Duration X`; destroying the trace ends it early) or a permanent with a static ability. "Until end of turn" is a short Duration, not a duration kind of its own.
-- **Duration counts the ends of player turns** (Neutral turns don't count): Duration 1 lasts until the end of this turn, 2 until the end of the next player's turn, and so on. The default (5 rounds) becomes about 10, still a placeholder.
+- The default Duration (5 rounds) becomes about 10 turns, still a placeholder. How turns are counted: D177.
 - **±X is a modifier**, counted while its vessel exists (`glossary.md` **Modifier**, pillar 5), which is why ±X must be the exact mirror of −X (D143).
 - **The `~AP` lock (D116) stays** a cost flavor tied to the turn structure: it comes from a cost, not from an effect with a vessel.
 
@@ -1947,8 +1976,8 @@ Resolves the "Structure" opens in D17/`../economy.md`. **Occupancy:** a Structur
 
 ---
 
-### D21 — Turn structure: Beginning / Action / End; per-action response windows
-**Beginning of turn:** mana/AP **refresh** (covers creatures and the Champion alike, D9) — **simultaneously, no state checks**; then the active player puts their beginning-of-turn triggers into the Aether, then the opponent theirs (**APNAP** order → opponent's resolve first, LIFO). **No priority in this phase to start** (simple); active-player *choices* (upkeep costs) still work — only *opponent-reactive* upkeep needs a window, added later as a **data change** (phases are data, D3). *(Card draw is no longer an automatic Beginning-phase step — as of the D9 revision it's the Champion's `5*AP: Draw` action, taken in the Action phase.)* **Action phase:** active player plays spells, spends AP to move/attack/draw/bond/activate, in any order, until they choose to finish; **after every active-player action — including a move and including a deliberate pass — the inactive player gets a response window** (refines D5: windows now open per-action, not only on stack/Combat events; enables movement-triggered traps; kept fast by auto-pass + sorcery-speed defaults). **End of turn:** end-of-turn triggers, APNAP, same as beginning. **Refresh (not bank) resolves D8 open #4.** Remaining tuning: starting hand size, hand cap, mulligan. Deck **legality = format** concern (1v1), not core. → `../overview.md` §3, PLAN §2.
+### D21 — Turn structure: Beginning / Action / End; per-action response windows *(replaced parts in `decisions-archive.md`)*
+**Beginning of turn:** mana/AP **refresh** (covers creatures and the Champion alike, D9) — **simultaneously, no state checks**; then the active player puts their beginning-of-turn triggers into the Aether, then the opponent theirs (**APNAP** order → opponent's resolve first, LIFO). **No priority in this phase to start** (simple); active-player *choices* (upkeep costs) still work — only *opponent-reactive* upkeep needs a window, added later as a **data change** (phases are data, D3). *(Card draw is no longer an automatic Beginning-phase step — as of the D9 revision it's the Champion's `5*AP: Draw` action, taken in the Action phase.)* **Action phase:** active player plays spells, spends AP to move/attack/draw/bond/activate, in any order, until they choose to finish; **after every active-player action — including a move and including a deliberate pass — the inactive player gets a response window** (refines D5: windows now open per-action, not only on stack/Combat events; enables movement-triggered traps; kept fast by auto-pass + sorcery-speed defaults). **Refresh (not bank) resolves D8 open #4.** Remaining tuning: starting hand size, hand cap, mulligan. Deck **legality = format** concern (1v1), not core. → `../overview.md` §3, PLAN §2.
 
 ### D20 — Summoning: onto a bonded terrain in your realm; mana cost on card
 A creature is summoned onto a **bonded terrain cell within the player's realm/mana network** (so the **realm is the deployment zone as well as the economy** — the summoning frontier creeps with the realm). Cost = the card's **mana** (a plain mana-economy play, unrelated to the Champion's own AP, D9), payable multiple times/turn as mana allows. Constraints: a **free slot on the creature's layer** (D4/D12). **Open (rec pessimistic, D14):** **summoning sickness** — a summoned creature **cannot act the turn it enters** by default; "acts immediately" is a positive (haste-like) keyword. → `../overview.md` §4.

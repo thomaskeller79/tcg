@@ -42,8 +42,8 @@ This is pillar 5 at its purest: the base rules *are* abilities, so the engine ne
 
 ### Energy cost flavors: `xEn`, `x!En`, `x~En`, `x*En`
 - **`xEn`** — spend exactly `x`. Leftover Energy remains usable (enables multi-action, e.g. a custom `1En` attack that permits hit-and-run or multi-attack).
-- **`x!En`** ("exhaust") — **require `x`, then consume *all* remaining Energy; the permanent can't activate abilities until the end of this turn** (as with `~`). With no Energy left it can't act again until its next recharge, including on other players' turns: no defending, no reactive abilities. `x` is paid at C1 with the fixed costs; the rest is consumed at C5, after every surcharge (`interaction-stack.md` §Casting, D158) — so an exhausting Move onto a Sucking Mire needs `x`+1 Energy.
-- **`x~En`** ("done for this turn", D116) — **spend exactly `x`; the permanent can't activate abilities until the end of this turn.** Leftover Energy stays and is usable again from the next turn on — in particular on the opponents' turns, for defending.
+- **`x!En`** ("exhaust") — **require `x`, then consume *all* remaining Energy; the permanent can't activate abilities this turn** (as with `~`). With no Energy left it can't act again until its next recharge, including on other players' turns: no defending, no reactive abilities. `x` is paid at C1 with the fixed costs; the rest is consumed at C5, after every surcharge (`interaction-stack.md` §Casting, D158) — so an exhausting Move onto a Sucking Mire needs `x`+1 Energy.
+- **`x~En`** ("done for this turn", D116) — **spend exactly `x`; the permanent can't activate abilities this turn.** Leftover Energy stays and is usable again from the next turn on — in particular on the opponents' turns, for defending.
 - **`x*En`** ("once per turn") — **spend exactly `x`; this specific ability may be used at most once per turn**, regardless of leftover Energy or Energy gained later.
 
 **The marks form an order (D176):** exhaust ≥ commit ≥ once per turn — each restricts at least as much as the next, also when abilities grant or recharge Energy.
@@ -89,7 +89,7 @@ The Champion **has an Energy value and spends it directly**, exactly like a crea
 1. **recharge** — rec refill to max each turn, no carryover.
 2. **Champion base Energy** — the baseline total (proposed: 7, tuning) that funds all of draw/bond/move/attack/ability each turn. See `champions.md`.
 3. **Champion starting Energy at Setup** (D114) — placeholder 4 for both Champions, real number deferred.
-4. **Trace Duration** (D50, D144) — counted in ends of player turns; placeholder about 10, real number deferred.
+4. **Trace Duration** (D50, D144, D177) — ends at the Beginning after X turns have ended, the current turn always counted, later only player turns; placeholder about 10, real number deferred.
 5. **Entry Energy** (D160) — placeholder 2, kept below the Attack cost; set together with the default action costs (`PLAN.md` Track A item 67).
 
 ## Complexity discipline

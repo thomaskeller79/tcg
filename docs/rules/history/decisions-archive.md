@@ -4,6 +4,20 @@
 
 ---
 
+### D177 — replacements in D21 (End phase) and D144 (Duration counting)
+
+*Replaced by D177 (2026-12-08). Moved verbatim.*
+
+**D21 — Turn structure: Beginning / Action / End; per-action response windows**, from the entry:
+
+**End of turn:** end-of-turn triggers, APNAP, same as beginning.
+
+**D144 — Two kinds of duration; Duration counts the ends of player turns**, from **Adopted (user):**
+
+- **Duration counts the ends of player turns** (Neutral turns don't count): Duration 1 lasts until the end of this turn, 2 until the end of the next player's turn, and so on. The default (5 rounds) becomes about 10, still a placeholder.
+
+---
+
 ### D176 — replacement in D116 (once per turn)
 
 *Replaced by D176 (2026-12-03). Moved verbatim.*
