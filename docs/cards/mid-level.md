@@ -344,7 +344,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Ice — freeze:** it can't act; damage shatters it, and it is destroyed.
 
 **Taking control** (always with a drawback):
-- **Light — free:** the creature becomes Neutral (a card may set a condition, such as the creature being damaged).
+- **Light — free:** the creature becomes Neutral and allied with Light's controller (a card may set a condition, such as the creature being damaged). See §Change, Control.
 - **Air — possession:** temporary.
 - **Water — charm:** bound to a permanent, such as a siren.
 - Darkness gives up domination and keeps sever.
@@ -460,7 +460,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 ### Change (in progress)
 
-**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage, Health. Transforming is done too (below); abilities (CH2), control and terrain are still to come. Structures can be sources as well as recipients (the Lighthouse below).
+**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage, Health. Transforming and control are done too (below); abilities (CH2) and terrain are still to come. Structures can be sources as well as recipients (the Lighthouse below).
 
 **Patterns per Element:** Light buffs allies in an area; Fire is big and never lasting; Metal works through Items (weapons, armor) and constructs; Earth grows from within, always Power and Health together; Darkness feeds on others and weakens enemies; Ice rewards stillness; Water buffs through potions; Air never creates strength, it only moves it.
 
@@ -505,6 +505,19 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Structure ↔ creature:** **Metal**, through machines with several modes — switching mode is evolution across types (*"Siege Engine. Creature 2/4/3. 2En: this becomes a Structure (Cannon: 3En, deal 3 damage within distance 3). 2En: this becomes a creature again."*). Open to other Elements; whether it's shared depends on the Structure cycles. A generic "animate target Structure" has no owner.
 - **Item ↔ creature:** every Element — the Djinn and its lamp, the dancing sword, the phoenix and its egg.
 - **Left out:** creature → Structure (the statue) is decided with turning to stone (open list); creature → terrain and creature → Companion (knighting) are too narrow; Structure ↔ terrain belongs to terrain (CH5); Remnant → creature is raising the dead (Create).
+
+**Control** (user, 2026-12-08) — who takes what, across the zones:
+- **Freeing, three ways** (the creature becomes Neutral; the exact behaviors are Neutral agendas, `PLAN.md` Track A item 115):
+  - **Light** frees and wins a friend: allied with Light's controller (item 112).
+  - **Darkness** severs and sows revenge: Aggressive toward its previous controller, for good. It isn't Darkness's ally and leaves Darkness alone — the enemy of my enemy.
+  - **Fire's Frenzy** frees for a moment: Neutral until the end of the next Neutral turn (they always happen, D56), Aggressive toward the closest permanent, whoever it belongs to. *"Frenzy. Target creature becomes Neutral until the end of the next Neutral turn. It is Aggressive toward the closest permanent."* Fire places it so the closest target is the right one, but it can backfire — Fire doesn't pick sides. A neutral creature attacking its old controller needs no special rule (a forced attack, Taunt or Provoke, would).
+- **Taking:**
+  - **Air** possesses (temporary) and **exchanges control** — the swap again, creating nothing: *"Exchange control of target creature you control and target creature within distance 2."*
+  - **Water** charms (control bound to the charmer: *"Siren. As long as this is on the Island, you control target creature within distance 2."*); Lure only steers movement. In the Mind it steals draws, in the Aether it redirects (open: sharpening Water).
+  - **Darkness** takes only what has no will — Items (theft) and traces (the Aether) — never creatures: fear doesn't hold a mind, so it gave up domination.
+- **Restoring:** **Light** returns a permanent to its owner, ending a possession, charm or theft — order restored, like the lawgiver. *"Target permanent returns to its owner's control."*
+- **Nobody takes a creature for good without a drawback:** possession runs out, a charm hangs on the charmer, freed creatures belong to no one.
+- **Earth** gets its share through terrain: a Structure belongs to whoever has bonded the terrain under it (CH5). **Metal** gets nothing (Structures follow the terrain, constructs alone are too narrow); **Ice** gets nothing (keeping control under preservation is too narrow). Giving away stays dropped, as in the Mind.
 
 ---
 
