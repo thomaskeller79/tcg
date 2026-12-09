@@ -275,7 +275,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 ## The Island
 
-*In progress: create, destroy, move and see so far; change to come.*
+*In progress: create, destroy, move, see and change are done, except abilities (CH2).*
 
 ### Basic operations
 
@@ -283,7 +283,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Destroy:** taking permanents off the board. Damage and −Health are change, but are discussed here because they remove.
 - **Move:** between hexes and between Slices.
 - **See:** which hexes and Slices a Champion observes, and what is true about them.
-- **Change:** values, abilities, control and terrain (to come).
+- **Change:** values, abilities (to come), transforming, control and terrain.
 
 **Gradients** list Elements from most to least efficient; "less efficient", not "weaker" — an Element at the end still has the concept, at a worse rate.
 
@@ -323,7 +323,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Companions:** every Element. They are for Leyline what planeswalkers are for Magic — iconic personalities that show up often, powerful and special, maybe with their own leveling between games (progression, later). Power level is decided case by case.
 
-**Water and ice terrain:** cards that only work there are parasitic (Magic's Waterhome) and probably no fun. Effects that use water without depending on it, such as flooding a terrain, are fine. What counts as water terrain (a property, or any terrain producing Water mana) is decided under change; Water's summoning anchor and its hidden creatures depend on it.
+**Water and ice terrain:** cards that only work there are parasitic (Magic's Waterhome) and probably no fun. Effects that use water without depending on it, such as flooding a terrain, are fine. Water terrain is any terrain that can produce Water mana (as Camouflage reads it); Water's summoning anchor and its hidden creatures build on it (open list: Water's package).
 
 ### Destroy
 
@@ -460,7 +460,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 ### Change (in progress)
 
-**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage, Health. Transforming and control are done too (below); abilities (CH2) and terrain are still to come. Structures can be sources as well as recipients (the Lighthouse below).
+**Values** — Power, Health, Energy and Energy costs, for own permanents and against enemies. Done: Energy, Power, damage, Health. Transforming, control and terrain are done too (below); abilities (CH2) are still to come. Structures can be sources as well as recipients (the Lighthouse below).
 
 **Patterns per Element:** Light buffs allies in an area; Fire is big and never lasting; Metal works through Items (weapons, armor) and constructs; Earth grows from within, always Power and Health together; Darkness feeds on others and weakens enemies; Ice rewards stillness; Water buffs through potions; Air never creates strength, it only moves it.
 
@@ -519,6 +519,25 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Nobody takes a creature for good without a drawback:** possession runs out, a charm hangs on the charmer, freed creatures belong to no one.
 - **Earth** gets its share through terrain: a Structure belongs to whoever has bonded the terrain under it (CH5). **Metal** gets nothing (Structures follow the terrain, constructs alone are too narrow); **Ice** gets nothing (keeping control under preservation is too narrow). Giving away stays dropped, as in the Mind.
 
+**Terrain and mana** (user, 2026-12-09):
+- **Burning (Fire):** a scorched terrain produces no mana for a given number of turns, then grows back by itself (the timer running out, not something Fire does). A desert (a terrain kind that produces nothing, or only every other turn) only if we need it.
+- **Earthquakes (Earth):** *"Rift. Exchange target terrain in your realm with an adjacent terrain. Permanents on them move with them."* It reshapes the network — a distant terrain moves into connection, an enemy's path is cut, an enemy standing there is dragged along. Terrain doesn't move today: `PLAN.md` Track A item 116.
+- **Ice** drops the knot: freezing ground that pauses bonds would be mana denial on top of Ice's control. Ice sheets: open list (Ice needs excitement).
+- **Water:** water terrain is any terrain that can produce Water mana; flood, hiding and summoning on water: open list (Water's package).
+- **Obstacles** stay open to every Element (open list). Structure ↔ terrain is dropped. Light, Darkness, Metal and Air have no share in terrain — fine (Air is free of the network).
+
+**Mana generation** — Earth the strongest, not the only one:
+- **More bonds** (an extra bond per turn, bonding further away): **Earth**, its core. Earth wants a large realm and fast mana, so no richer terrain for Earth.
+- **Mana elves:** **Earth** — a creature next to an unbonded terrain bonds itself with it and is part of the network as long as it stands there. **Light's** version is the standard-bearer that plants a banner and claims the land for its lord.
+- **Richer terrain:** **Fire** only, burning out — *"Kindled Ground. Target terrain you control produces 1 additional Fire mana. After it has produced mana three times, it's scorched for 3 turns."*
+- **Rituals:** split. **Air** has the pure spell, more mana than it costs for this turn only — the discount in another form, feeding the swarm (*"Tailwind. Costs 1. Add 3 mana. Spend it only this turn."*). **Fire** pays with something it burns (*"Immolate. Fell a creature you control: add mana equal to its Power."*; *"Discard a card: add 2 Fire mana."*).
+- **Mana Structures:** **Metal**, the machine that produces (*"Generator. Structure. 2!En: add 1 Metal mana."*).
+- **Mana Items:** every Element — the weakest form (*"Mana Crystal. Item. Equipped creature has 5!En: add 1 mana of any Element."*).
+- **The battery** (unused mana stored for later turns): **Ice** — mana frozen now, thawed when needed (*"Frost Cache. Structure. At the start of your turn, you may store any mana left from your last turn here as ice. 1En: release all stored mana."*). The idea backlog's Water Energy Pool had the flavor, but the mechanic is Ice's.
+- **Conversion** (mana of one Element into another): **Water**, which steals cards and needs the other Elements' mana to cast them; flow takes any form. It follows steal draw (open list: sharpening Water).
+- **Discounts:** **Air** (Mind pass).
+- **Darkness** has none. Thought (user): a ritual paid in blood (Health or a felled creature) would give it one, and then every Element would have some mana ability.
+
 ---
 
 ## For the Island pass
@@ -535,8 +554,8 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Aging (open, needs a better home):** taken from Fire as questionable — Fire doesn't need it, and aging that goes on is slow, not Fire. Find the Element it fits.
 - **Mechanics that translate the board (open, bring up before the session ends):** like Earth's charge, using what a hex map offers. Ideas: flanking (Light: more Power when an ally is also next to the target), phalanx (Metal: more Health per adjacent creature of yours), surrounded (Darkness: weaker or can't move with enemies on several sides), high ground (Air: attacking across Slices), deep raid (Fire: stronger the further from its own realm).
 - **Turning to stone in Change (open):** Earth's stopping read as a full drain plus can't be damaged (user, 2026-12-05) — on an enemy it buys time and lets slow creatures catch up; on its own creature it protects. Write it into Change next to sleep and Chilled.
-- **Ice needs excitement (open):** strong, especially with Mind and Aether control, but not flashy (user, 2026-12-05); its one payoff moment so far is the shatter. Ideas: shattering as a chain reaction (a shattering creature damages or chills its neighbours, so Chilled becomes a combo built toward, not just slow attrition); ice sheets on the map that creatures slide on (stillness on the land; touches CH5, terrain).
-- **Sharpening Water (open, bring up with the last topics):** Water is the fullest Element after Metal. Patterns across zones (user, 2026-12-06): poison (Island poison; Mind junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether, not yet the Mind — e.g. a copy of a card from the opponent's hand into yours); stealing (draws, redirect, Lure). A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Proposal (Claude): split stealing — Darkness takes and keeps, Water borrows and uses (Lure, redirect, copying, charm), Air swaps; Water gives away stealing draws and creating for the opponent (to Darkness) and mill (fully to Air); its core stays Mimics, poison, borrowing and flow.
+- **Ice needs excitement (open):** strong, especially with Mind and Aether control, but not flashy (user, 2026-12-05); its one payoff moment so far is the shatter. Ideas: shattering as a chain reaction (a shattering creature damages or chills its neighbours, so Chilled becomes a combo built toward, not just slow attrition); ice sheets on the map that creatures slide on (stillness on the land; touches CH5, terrain). Proposal (Claude, 2026-12-09): *"Ice Sheet. Target terrain is icy for 2 turns. A creature that enters an icy terrain slides on: it moves one more hex in the same direction, without paying, until it reaches a terrain that isn't icy or can't move on."* Ice moves nothing itself, it takes away the ground's grip; combined with Air's pushes and the Island's edge (`PLAN.md` Track A item 113), an enemy slides off the map. "Can't move on" must cover a full hex, the edge and blockers.
+- **Sharpening Water (open, bring up with the last topics):** Water is the fullest Element after Metal. Patterns across zones (user, 2026-12-06): poison (Island poison; Mind junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether, not yet the Mind — e.g. a copy of a card from the opponent's hand into yours); stealing (draws, redirect, Lure). A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Proposal (Claude): split stealing — Darkness takes and keeps, Water borrows and uses (Lure, redirect, copying, charm), Air swaps; Water gives away stealing draws and creating for the opponent (to Darkness) and mill (fully to Air); its core stays Mimics, poison, borrowing and flow. Mana conversion (§Change, Terrain and mana) belongs to whoever steals cards: if steal draw moves to Darkness, conversion moves with it.
 - **Water's transformation in the Mind and the Aether (open, final sweep):** on the Island Water is the main owner of transformation (an object replaced by another of the same type from a different card), though not the only one (Fire, Air). Decide whether it extends to every zone: transmute in the Mind ("probably" so far), and in the Aether a trace becoming a different trace (no owner yet).
 - **Corruption (open, final sweep):** Darkness's spreading curse — the creature stays the same object but gains a trait or Element. *"Vampire Bite. Target creature gains Vampire. (At the start of your turn, a Vampire next to a creature without Vampire deals it 1 damage and gains 1 Health.)"* *"Taint. Target creature becomes Darkness in addition to its other Elements."* (needs a rule for what an Element on a permanent does).
 - **Water's package — flood, hiding and summoning on water (open, decide together):** water terrain is any terrain that can produce Water mana (as Camouflage reads it). A flood makes a terrain water terrain for a while, producing Water mana in addition to its own (not instead: color denial would be mana denial again, which is Fire's burning). Decide it together with hiding under the surface (Water creatures unseen on water terrain until they attack; Camouflage covers it for every Element) and summoning on water terrain (part of the summon-restriction topic, before the final sweep).
