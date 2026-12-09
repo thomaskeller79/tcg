@@ -4,13 +4,9 @@
 
 ---
 
-### D177 — replacements in D21 (End phase) and D144 (Duration counting)
+### D177 — replacement in D144 (Duration counting)
 
 *Replaced by D177 (2026-12-08). Moved verbatim.*
-
-**D21 — Turn structure: Beginning / Action / End; per-action response windows**, from the entry:
-
-**End of turn:** end-of-turn triggers, APNAP, same as beginning.
 
 **D144 — Two kinds of duration; Duration counts the ends of player turns**, from **Adopted (user):**
 

@@ -7,9 +7,9 @@
 | Term | Meaning |
 |---|---|
 | **Match** | One complete game between players, ending when a win condition is met. |
-| **Setup** | *(D76, D114.)* The procedure that turns a Map, terrain decks, decks and Champions into the starting board state. It is Champion A's first Beginning phase: observable, with mulligan decisions, but it opens no priority. Not a move between zones (Champion/Terrain never exist in the Mind to begin with). See `setup.md`. |
-| **Turn** | One participant's sequence of phases (Beginning, Action) — a Champion's or a Neutral seat's; a round is four turns (`overview.md` §3). |
-| **Phase** | An ordered segment of a turn: Beginning, then Action (D21, D177). The phase list is **data**, so cards can add/skip phases. |
+| **Setup** | *(D76, D114.)* The procedure that turns a Map, terrain decks, decks and Champions into the starting board state. It is Champion A's first Refresh and Beginning phases: observable, with mulligan decisions, but it opens no priority. Not a move between zones (Champion/Terrain never exist in the Mind to begin with). See `setup.md`. |
+| **Turn** | One participant's sequence of phases (Refresh, Beginning, Action, End) — a Champion's or a Neutral seat's; a round is four turns (`overview.md` §3). |
+| **Phase** | An ordered segment of a turn: Refresh, Beginning, Action, End (D21, D177). The phase list is **data**, so cards can add/skip phases. |
 | **Board** | The hex grid where the match is played, produced from a **Map** card (D11). A set of hex **cells** keyed by cube/axial coordinate. |
 | **Hex / Cell** | A single tile. Holds **exactly one Terrain, always** (D100) — the hex is only that terrain's position in the Layout, so card text targets the **terrain**, never the hex. Has **three vertical Slices** (D12, D78); move-cost and per-Slice capacity are properties of its terrain, and occupants are derived from their own locations (D101). |
 | **Map** | A **card** (a fourth match component alongside card deck, terrain deck, Champion) defining the board: Layout, start positions, home ground, neutral ground, each hex's Terrain Type, landmarks. Comes in **sizes**; map size = terrain-deck size (D11). See `map.md`. |

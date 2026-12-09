@@ -147,7 +147,7 @@ The defaults, which card text may override:
 - **Gaining a permanent or stealing a card** observes what is certain for your own objects (§Certain properties); the content beliefs carry over. Nothing else moves with it: what the old holder knew stays in its copy.
 - **Durations are certain:** a trace's Duration is the same in every copy, so an effect ends everywhere at once. A pretended Duration is outside the prototype (`PLAN.md` Track D item 83).
 - **A condition that reads the location of a permanent Hidden from the observer is false** (D173), on a basic instruction, in a selection or on a modifier, and so is one that reads a `?`: "+1 Power while in a Forest" is inactive in the view of an observer the permanent is Hidden from, and so is "+1 Power while not in a Forest". Pretends apply to base values and abilities; a value a modifier computes from a condition is computed in the view.
-- **The mana pool (D156).** Every other observer's belief of a pool is one count; the holder's copy holds the counts per kind. A credit raises the count by the terrain's production and flips its drawn flag in every copy; add mana raises it by the believed amount; a cost lowers it by the believed pips; the owner's Beginning phase sets it to 0. Pretended costs and gains reach the other observers' copies, true ones don't; color is never checked.
+- **The mana pool (D156).** Every other observer's belief of a pool is one count; the holder's copy holds the counts per kind. A credit raises the count by the terrain's production and flips its drawn flag in every copy; add mana raises it by the believed amount; a cost lowers it by the believed pips; the owner's Refresh phase sets it to 0. Pretended costs and gains reach the other observers' copies, true ones don't; color is never checked.
 
 A belief is never disjunctive ("either this one or that one"): every update lands on one object per copy.
 
@@ -190,7 +190,7 @@ Typical contradictions:
 
 **A combat is compared once.** Its damage in both directions is one instruction (D13), so the comparison runs after all damage and falls together; a bluff can't surface between attack and return damage. A keyword like First Strike splits the damage into two instructions, each compared on its own.
 
-**Costs.** A cost that changes something an observer sees (felling a visible creature, an unbond, Health paid as damage, D147) shows that change. The reset at the owner's Beginning phase sets the pool to 0 in every copy, so an untested mana bluff is never revealed afterwards.
+**Costs.** A cost that changes something an observer sees (felling a visible creature, an unbond, Health paid as damage, D147) shows that change. The reset at the owner's Refresh phase sets the pool to 0 in every copy, so an untested mana bluff is never revealed afterwards.
 
 ## Representing deception: Pretend, Mimic, ChooseOne (D18, D150)
 **Pretend is the one deception mechanism.** A card states its true effect and, after *Pretend*, what everyone else sees; they believe it. Written out, it names whom it fools — `Pretend [B, nA, nB] …` — by default every observer but its caster: the opponent and both neutral seats (D162), so four casters give four different wrong versions. A card's Pretend is a Pretend entry on its trace's content, granted at cast; the observers it names don't observe the entry itself, only the content it shows them, and each gets its own group (§Pretend groups). For a permanent's own Mimic, the caster is its owner, not its current controller.

@@ -54,7 +54,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 
 **Fire — spending the future now.**
 - **Discard then draw:** a blind gamble, throwing the hand into the fire. *"Discard a card, then draw 2 cards."* Wheel: discard the hand, draw that many.
-- **Impulse draw:** now or never. *"Draw 2 cards. They gain 'Discard this at the start of the next turn.'"*
+- **Impulse draw:** now or never. *"Draw 2 cards. They gain 'Discard this at end of turn.'"*
 - **Paid draw:** the Champion is fuel too. *"Draw 2 cards. You take 2 damage."*
 - **Self-mill:** a sacrifice. Fire doesn't learn the milled cards and gains more than Light.
 - **Its own Discard as fuel:** destroying its own cards in the Discard to gain something.
@@ -351,7 +351,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Other targeted removal:**
 - **Darkness:** assassins (removal through creatures), the asymmetric edict ("Target opponent fells a creature"), sleep.
-- **Water — poison:** *"Target creature gains Poison 1."* Poison X: at the start of each turn, the creature takes X damage, ignoring Armor. It stacks, and the damage can be healed.
+- **Water — poison:** *"Target creature gains Poison 1."* Poison X: at the end of each turn, the creature takes X damage, ignoring Armor. It stacks, and the damage can be healed.
 - **Air — strangle:** *"Whenever target creature spends Energy, it takes that much damage."* It works like drain.
 - **Fire — aging (questionable, user 2026-12-05):** a one-shot loss of Health: *"Target creature ages: it gets −3 Health."* Fire doesn't need it, and a creature that aged once could age on, which is a slow concept; find it a better home (open list).
 - **Light** kills nothing; freeing is its removal. It gets the symmetric edict ("Each player fells a creature they control"), which its Neutral allies dodge. Extension: Light may fell an ally instead, which breaks the symmetry — **re-check** whether it fits the flavor.
@@ -401,7 +401,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 **Air's relocation as power** (user, 2026-12-06): Fire kills; Air displaces, fast and cheap. No special collision rule: displacement turns into damage through what the board already offers — the Island's edge (a creature that falls off is destroyed, `PLAN.md` Track A item 113), terrain that hurts a unit entering it, creatures that strike an enemy entering their location (not mainly Air's), and Air's own fighters, toward which it pushes enemies. **Gathering damage** (see Health+ and healing) is a deck theme: deal a little damage to many creatures, then gather it to fell a few.
 
 **Luring:** Water doesn't pull, it makes the enemy walk where Water wants — for example into one poison hit. Modelled by activating the enemy's own Move abilities (D174):
-*"Lure target creature to target terrain. (Its controller may not activate its activated abilities. You may use its Move abilities; each must end closer to that terrain. It loses Lure after the third Move, when it's attacked, or at the start of the next turn.)"*
+*"Lure target creature to target terrain. (Its controller may not activate its activated abilities. You may use its Move abilities; each must end closer to that terrain. It loses Lure after the third Move, when it's attacked, or at end of its controller's turn.)"*
 The lurer casts it on their own turn and walks the creature in the opponent's main phase. Strictly better than drain, which is accepted. **A moth to a light** is an unused reading for Light worth coming back to.
 
 **Activating an opponent's permanent's abilities** is open to every Element, except Move abilities (Water's Lure) and Neutral permanents' abilities (Light).
@@ -510,7 +510,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Freeing, three ways** (the creature becomes Neutral; the exact behaviors are Neutral agendas, `PLAN.md` Track A item 115):
   - **Light** frees and wins a friend: allied with Light's controller (item 112).
   - **Darkness** severs and sows revenge: Aggressive toward its previous controller, for good. It isn't Darkness's ally and leaves Darkness alone — the enemy of my enemy.
-  - **Fire's Frenzy** frees for a moment: Neutral until the start of the next player's turn, so through the next Neutral turn (they always happen, D56), Aggressive toward the closest permanent, whoever it belongs to. *"Frenzy. Target creature becomes Neutral until the start of the next player's turn. It is Aggressive toward the closest permanent."* Fire places it so the closest target is the right one, but it can backfire — Fire doesn't pick sides. A neutral creature attacking its old controller needs no special rule (a forced attack, Taunt or Provoke, would).
+  - **Fire's Frenzy** frees for a moment: Neutral until the end of the next Neutral turn (they always happen, D56), Aggressive toward the closest permanent, whoever it belongs to. *"Frenzy. Target creature becomes Neutral until the end of the next Neutral turn. It is Aggressive toward the closest permanent."* Fire places it so the closest target is the right one, but it can backfire — Fire doesn't pick sides. A neutral creature attacking its old controller needs no special rule (a forced attack, Taunt or Provoke, would).
 - **Taking:**
   - **Air** possesses (temporary) and **exchanges control** — the swap again, creating nothing: *"Exchange control of target creature you control and target creature within distance 2."*
   - **Water** charms (control bound to the charmer: *"Siren. As long as this is on the Island, you control target creature within distance 2."*); Lure only steers movement. In the Mind it steals draws, in the Aether it redirects (open: sharpening Water).
@@ -542,7 +542,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 ## For the Island pass
 
-- **Back to the trace (parked, decide later):** a temporary creature that returns to the Aether instead of the hand, and comes back by itself. *"2/3/7. On the Island: Haste; at the start of the next turn, return this to the Aether. In the Aether: Countdown 4."* Unlike Water's back-to-hand creatures it needs no recast, and while away it sits on the Aether battlefield (the opponent can counter, freeze or delay it); each return is a new permanent, so it comes back without its damage. Owner open: **Light** (it owns flicker; the user leans this way, since coming and going is change, which Ice detests) or **Ice** (stasis in Future on a rhythm). Darkness was rejected: it doesn't own Future, and hiding the trace adds nothing when everyone saw the creature leave. Also a test case for `PLAN.md` Track A item 104 (Haste works on the Island, Countdown in the Aether).
+- **Back to the trace (parked, decide later):** a temporary creature that returns to the Aether instead of the hand, and comes back by itself. *"2/3/7. On the Island: Haste; at end of turn, return this to the Aether. In the Aether: Countdown 4."* Unlike Water's back-to-hand creatures it needs no recast, and while away it sits on the Aether battlefield (the opponent can counter, freeze or delay it); each return is a new permanent, so it comes back without its damage. Owner open: **Light** (it owns flicker; the user leans this way, since coming and going is change, which Ice detests) or **Ice** (stasis in Future on a rhythm). Darkness was rejected: it doesn't own Future, and hiding the trace adds nothing when everyone saw the creature leave. Also a test case for `PLAN.md` Track A item 104 (Haste works on the Island, Countdown in the Aether).
 - **Jamming machines (open, owner undecided):** making an opponent's machines work badly instead of destroying them — their activated abilities cost more Energy for a while. *"Target Structure's activated abilities cost 1 more Energy until your next turn."* An important concept (user, 2026-12-03). Metal is a candidate (it can make machines dysfunctional, and jamming mirrors its own Conductor circuits); check whether it fits another Element better.
 - **Recharge (open, distribute at the end):** a spell that recharges a creature, so one that already acted can act again — strongest on the opponent's turn. *"Quick. Recharge 2 target creature."* Water was the first candidate but buffs through potions instead; decide whether and where to put it when looking at what every Element got.
 - **Draining walls (open):** a Structure that drains whoever stands next to it or passes it — the Structure form of the terrain surcharge. Metal makes entry harder through Structures, so it is a candidate.

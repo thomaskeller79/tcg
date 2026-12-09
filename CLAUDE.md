@@ -26,7 +26,8 @@ The user wants to train their own vocabulary. Whenever the user uses an outdated
 | a hidden permanent's location as `?` | the permanent is **Hidden** from the observer | D173 |
 | an ability or effect "collapses" (stops) | it **ends** — Collapse is only what a contradiction does to Pretend groups | D173 |
 | Darkness as the name of a concealment keyword | Darkness is an Element; the keyword needs its own name | D175 |
-| until end of turn, until the end of this turn | **this turn** — expiry happens at the start of the next turn's Beginning | D177 |
-| End phase, at the end of (your) turn, end-of-turn trigger | a turn is **Beginning + Action**; there is no End phase | D177 |
+| until end of turn, until the end of this turn | **this turn** — expiry happens in the next turn's Refresh phase | D177 |
+| main phase | **Action** phase | D21 |
+| refresh/recharge as part of the Beginning | its own phase, **Refresh**: a turn is Refresh, Beginning, Action, End | D177 |
 
 Add a row whenever a decision settles a term the user used differently before. The current terms live in `docs/rules/glossary.md`.

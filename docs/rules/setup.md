@@ -10,9 +10,9 @@
 
 Champion and Terrain are printed and collected like any other card, but never occupy Hand/Library/Discard, ever (`object-properties.md` §1) — they are a different kind of game object from Creature/Spell/Structure/Item/Companion despite sharing the word "card" for the deckbuilding-tier concept (a real naming collision, tracked at `PLAN.md` Track A item 39, deliberately not resolved here). Because they never exist in the Mind, their arrival on the Island at Setup is not a Mind→Island transition at all — there is no Card object for them to skip the Aether from. Setup is a distinct, more primitive kind of event: it reads directly from a player's collection and creates permanents and terrains, with no Card or Trace ever created for Champion or Terrain specifically.
 
-## Setup is Champion A's first Beginning phase (D114)
+## Setup is Champion A's first Refresh and Beginning phases (D114)
 
-Setup takes the place of Champion A's turn-1 Beginning phase: Champion A is the active seat, and the procedure below replaces that phase's refresh. **Setup opens no priority** — nobody can cast, activate or respond while it runs, including to the triggers it fires. Players can observe it, and make the mulligan decisions it asks for.
+Setup takes the place of Champion A's turn-1 Refresh and Beginning phases: Champion A is the active seat, and the procedure below replaces the refresh and the start-of-turn triggers. **Setup opens no priority** — nobody can cast, activate or respond while it runs, including to the triggers it fires. Players can observe it, and make the mulligan decisions it asks for.
 
 **Setup-placed permanents enter the Island** under the ordinary rules: they enter with the entry Energy (2, D160) unless they have Haste (`economy.md`), and their "enters the Island" triggers fire as usual, resolving in the trigger step (S9).
 
@@ -30,11 +30,11 @@ Setup takes the place of Champion A's turn-1 Beginning phase: Champion A is the 
 - **S8. Neutral permanents** placed by the Map enter — placement not yet designed (`PLAN.md` §8 item 7).
 - **S9. Trigger step.** Every trigger fired during S1–S8 enters Pending as one batch, in the automatic order of `interaction-stack.md` §Resolution (seats APNAP from Champion A, source ID, printed ability order, event order), and all of them resolve without priority.
 
-Then Champion A's Action phase begins, with the match's first priority window. Champion B's first turn, later in the round, runs its Beginning phase completely normally and recharges fully. Champion A gets no recharge on turn 1, because its first Beginning phase is Setup — this is the first-move-advantage asymmetry between the two Champions.
+Then Champion A's Action phase begins, with the match's first priority window. Champion B's first turn, later in the round, runs its Refresh and Beginning phases completely normally and recharges fully. Champion A gets no recharge on turn 1, because its first Refresh and Beginning phases are Setup — this is the first-move-advantage asymmetry between the two Champions.
 
 ## Invariant vs. mutable
 
-- **Invariant:** Champion and Terrain never exist in the Mind, and their Setup placement is not a move between zones; Setup is Champion A's first Beginning phase and opens no priority; Setup-placed permanents enter the Island under the ordinary rules.
+- **Invariant:** Champion and Terrain never exist in the Mind, and their Setup placement is not a move between zones; Setup is Champion A's first Refresh and Beginning phases and opens no priority; Setup-placed permanents enter the Island under the ordinary rules.
 - **Mutable (map-driven):** home-ground and neutral-ground population rules (algorithm + parameters); Layout; landmarks.
 
 ## Open questions
