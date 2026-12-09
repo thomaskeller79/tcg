@@ -59,3 +59,4 @@ Worklist for `PLAN.md` Track A item 39: every basic term and property, checked o
 | C2 | View, belief, observer, observation, certain / deduced | open | |
 | C3 | Belief object, Pretend, Mimic, face, ghost, decoy, collapse, contradiction | open | |
 | C4 | Creation triple | open | **(issue)** working name |
+| K1 | Shadow (the concealment keyword, Track A item 99) | open | **(issue)** working name (2026-12-02); it can't be Darkness, an Element (D175); also considered Gloom, Shroud, Veil, Nightfall |

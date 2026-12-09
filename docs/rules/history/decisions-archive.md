@@ -4,6 +4,18 @@
 
 ---
 
+### D178 — replacements in D173 and D67 (Root sight)
+
+*Replaced by D178 (2026-12-09). Moved verbatim.*
+
+**D173 — Requirements for beliefs about permanents; …**, from **Adopted:** "**The Root's concealment is a default ability of every terrain:** a permanent in its Root is Hidden from an observer with none of its own permanents in the Root at distance ≤ 1 of it (D67's condition)."
+
+**D67 — Underground visibility belongs to the observer, granted by any permanent they control …:** "**an observer sees a hex's Underground occupants if *any* permanent they control has Underground presence on that hex or on any neighboring hex.**"
+
+**The darkness placeholder** in `asymmetric-information.md` (D175's inputs): "**Darkness:** "Creatures you control in this location are Hidden from every other observer"."
+
+---
+
 ### D177 — replacement in D144 (Duration counting)
 
 *Replaced by D177 (2026-12-08). Moved verbatim.*

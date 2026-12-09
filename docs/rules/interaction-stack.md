@@ -26,7 +26,7 @@
 - **Cost:** each ability pays its own cost when it is activated.
 - **Any time:** merging stays possible whenever your physical trace is alone in Pending — also after a response or a Defend has resolved, so an attacker can join after defenders are known; the defender can answer it in turn.
 
-The active seat acts as often as it likes before passing (D123), so a group of moves or attacks is one trace, one priority window for the opponent, and one instruction at resolution (§Resolution): observers see only the board before and after it, and no trigger, death or observation falls between its parts. A group hidden under an area of darkness that moves with its source therefore moves as one decision.
+The active seat acts as often as it likes before passing (D123), so a group of moves or attacks is one trace, one priority window for the opponent, and one instruction at resolution (§Resolution): observers see only the board before and after it, and no trigger, death or observation falls between its parts. A group hidden under a Shadow that moves with its source therefore moves as one decision.
 
 Pending is the section just ahead of `Now` — `Now` itself is **not a section**, just the moving point dividing Pending from Past. **`Now` advances past whatever's next in Pending when both Champions pass priority in succession** (neither has anything they want to play). The sole exception is an Instant: while one is in Pending, `Now` advances automatically, never waiting for both Champions to pass, until the Instant has resolved. As things resolve they cross `Now` and become past **traces**, which then fade (except Physical Traces, which get zero Past residency at all).
 
