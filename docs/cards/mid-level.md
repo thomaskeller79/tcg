@@ -521,7 +521,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 **Terrain and mana** (user, 2026-12-09):
 - **Burning (Fire):** a scorched terrain produces no mana for a given number of turns, then grows back by itself (the timer running out, not something Fire does). A desert (a terrain kind that produces nothing, or only every other turn) only if we need it.
-- **Earthquakes (Earth):** *"Rift. Exchange target terrain in your realm with an adjacent terrain. Permanents on them move with them."* It reshapes the network — a distant terrain moves into connection, an enemy's path is cut, an enemy standing there is dragged along. Terrain doesn't move today: `PLAN.md` Track A item 116.
+- **Earthquakes (Earth):** *"Rift. Exchange target terrain in your realm with an adjacent terrain. Permanents on them move with them."* It reshapes the network — a distant terrain moves into connection, an enemy's path is cut, an enemy standing there is dragged along. Terrain doesn't move today: `PLAN.md` Track A item 119.
 - **Ice** drops the knot: freezing ground that pauses bonds would be mana denial on top of Ice's control. Ice sheets: open list (Ice needs excitement).
 - **Water:** water terrain is any terrain that can produce Water mana; flood, hiding and summoning on water: open list (Water's package).
 - **Obstacles** stay open to every Element (open list). Structure ↔ terrain is dropped. Light, Darkness, Metal and Air have no share in terrain — fine (Air is free of the network).
