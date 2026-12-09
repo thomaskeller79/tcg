@@ -30,7 +30,7 @@ Light's and Darkness's ways are settled (`PLAN.md` Track C item 1); these are th
 ### Energy
 - **Resource denial** (Air in the notes): taking away the opponent's mana or Energy; close to drain and to Knotting.
 - **Sleep** (Darkness in the notes): a creature has no Energy at all for a round.
-- **Actions cost more** (Earth in the notes), with a penalty if there isn't enough Energy — Quicksand: "Mimic Waste. When a creature enters this, it gets trapped. A trapped creature loses all Move abilities and gains '8 Energy: lose trapped'. At end of turn, destroy all trapped creatures."
+- **Actions cost more** (Earth in the notes), with a penalty if there isn't enough Energy — Quicksand: "Mimic Waste. When a creature enters this, it gets trapped. A trapped creature loses all Move abilities and gains '8 Energy: lose trapped'. At the start of each turn, destroy all trapped creatures."
 
 ### Terrain
 - **Changed terrain**, to consider for each Element: iced, flooded, raised (by Earth: "flyers can be attacked here"), sunken (by Earth: "Ground and Root merge here").
@@ -58,7 +58,7 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
 - **Darkness:** uncounted dead (under the cloud, the opponent doesn't learn whether its attack made something fall); nameless Remnants in darkness; questioning a Remnant to learn what its creature observed; writing a Remnant's ability into a Tome; a nightmare — the Remnant haunts its killer as a hidden mark, leaking or breaking its knowledge; ravens or shades feeding on a Remnant, becoming cheap watchers.
 - **Ice:** "Raise target Corpse; it comes back exactly as it died" — one target, the whole creature, expensive; thawing — pay now, the creature returns a few rounds later (slow build); a raised Ice creature recharges slowly; keeping Remnants on ice, so nobody else can burn or take them.
 - **Water:** a Potion with "as an additional cost, consume a Remnant" — cheap and potent; a dissolving body poisons its hex for a long time; will-o'-the-wisps — a Remnant in water rises as a false light that lures enemies (onto the biters); the drowned — bodies pulled under that rise later as lures, not as an army. From the user's old notes: Water harvests souls as a resource.
-- **Air:** Last Breath keyword — "Last Breath — Move 2: when this creature falls, it may first move up to 2 for free" (variants: push an adjacent enemy, 1 damage within 2); brief ghost — "Target Corpse you own returns as a Spirit: Health 1, high Energy, Flying, its Power; at the end of the next round it fades, leaving a Husk" (the user's favourite for Air); carrying the dead — "Move up to two Remnants up to 3 hexes each", maybe with a card draw. Air is the weakest of the eight so far; worth another look.
+- **Air:** Last Breath keyword — "Last Breath — Move 2: when this creature falls, it may first move up to 2 for free" (variants: push an adjacent enemy, 1 damage within 2); brief ghost — "Target Corpse you own returns as a Spirit: Health 1, high Energy, Flying, its Power; at the start of the round after next it fades, leaving a Husk" (the user's favourite for Air); carrying the dead — "Move up to two Remnants up to 3 hexes each", maybe with a card draw. Air is the weakest of the eight so far; worth another look.
 - **Light:** Neutral spirits from Remnants, with an agenda (avenge their death, reveal who killed them), won over the usual way; releasing — a raised, assembled or transformed creature returns to a Remnant or its parts.
 - **Without an owner:** an army of the dead (zombies, with decay). Not Darkness's (the user: zombies are Magic's black, not Darkness) and not Ice's (one perfect raise); Water's drowned is the closest. Light resurrecting (user's old notes) was dropped: Ice owns bringing a creature back, Light's dead return as Neutral spirits.
 
@@ -76,7 +76,7 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
 
 ## Card ideas by Element
 
-- **Light:** Blind — "Target creature can't attack or defend until end of turn."
+- **Light:** Blind — "Target creature can't attack or defend this turn."
 - **Fire:** Wildfire — "Deal 1 damage to all creatures in target hex. If at least 2 creatures are affected, the fire spreads to all hexes at distance 1. If at least 12 are affected, it spreads to distance 2, and so on."
 - **Earth:**
   - Root mastery: Earth creatures observe 2 hexes in the Root instead of 1, and can create a Sinkhole that exposes the Root beneath a Ground hex.
@@ -85,7 +85,7 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
   - Shadow Assassin — "Invisible: opponents can't observe this creature unless one of their creatures enters its hex. Assassinate: when attacking while hidden, this creature takes no damage."
   - Darkvision — "This creature observes 2 hexes in the Root instead of 1."
 - **Water:**
-  - Lure — "At the beginning of your opponent's turn, move target creature as far as possible toward target hex, paying its normal Energy cost."
+  - Lure — "At the start of your opponent's turn, move target creature as far as possible toward target hex, paying its normal Energy cost."
   - Current — "Move all creatures in target region one hex in the same direction."
   - Pressure — "Remove 3 Energy counters: push all creatures adjacent to this hex 2 hexes away."
   - Hidden Water creatures: a creature only becomes observable when it attacks (or when an enemy happens to enter its hex). This makes "suicide" creatures, weak once found; entering a water hex hides it again, so it's stronger near lots of water. Better, more efficient ones are hidden only on water hexes and become observable after 1–2 rounds on other terrain: they kill faster and more reliably, but are found quickly.
@@ -94,8 +94,8 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
   - Gust — "Push target creature 4 hexes away from this hex."
   - Blast — "Push all opposing creatures in this region 2 hexes away from its center."
   - Evasive — "When this creature defends, you may pay 1 Air mana. If you do, remove it from combat and move it 1 hex."
-  - Airbend — "Remove target creature from the Island. Return it at the beginning of its controller's next turn."
-  - Transmission (Air is part of every hex, so energy, force or effects travel far): Transmit — "Move X Power and Health from this to another creature in a straight line."; "Target creature gains +2 Power until end of turn."
+  - Airbend — "Remove target creature from the Island. Return it at the start of its controller's next turn."
+  - Transmission (Air is part of every hex, so energy, force or effects travel far): Transmit — "Move X Power and Health from this to another creature in a straight line."; "Target creature gains +2 Power this turn."
   - Information: Air carries sound and information — no simple mechanic found that doesn't clash with Light's observation.
   - Equalize (fun, probably too narrow): "Set each opposing creature's Power to the average Power of all opposing creatures, rounded up."
 
