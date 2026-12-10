@@ -315,7 +315,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Assembly:** Metal; the Remnants round's frame (a construct taking in parts of several Remnants) is one case of it.
 
-**Summoning beyond the realm** (by default a Champion summons onto a bonded terrain in its own realm, D20): every Element, each with its own anchor. First ideas: Air anywhere; Darkness in its areas of darkness; Water on water hexes; Light next to a Unit carrying its banner.
+**Summoning beyond the realm** (by default a Champion summons onto a bonded terrain in its own realm, D20): every Element, each with its own anchor. First ideas: Air anywhere; Darkness in its areas of darkness; Water on water hexes; Light next to a Unit carrying its banner. **Metal** (user, 2026-12-10): from its machines — a Structure that launches, safe in the realm with a public range (*"Launch Tower. Structure. You may summon Metal creatures within distance 3 of this."*), and a construct that carries, moving and exposed (*"Steam Carrier. Construct 1/5/3. You may summon Metal creatures next to this."*). A construct creature stays Metal's anywhere (its parent is fixed at creation); only Structures follow the terrain.
 
 **Structures:** postponed to a Structure brainstorm (`PLAN.md` Track C item 1).
 
