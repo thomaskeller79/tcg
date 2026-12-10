@@ -423,6 +423,12 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 **Magnetism:** Metal pushes and pulls its own Units, bringing them into formation (*"Pull each Unit you control within 3 one hex toward this."*). Reaching enemies that carry Items is a card option.
 
+**Changing how movement works** (user, 2026-12-10): abilities that move things or change the rules of movement on part of the board — a general concept every Element may use; not every Element needs one now, and some stay blank.
+- **In use:** Air's push (the most versatile; nothing more for Air for now), Metal's magnetism, Water's Lure, Light's teleport, Ice's slippery ice sheets (open list: Ice needs excitement), Earth's Quicksand and the Rift (`PLAN.md` Track A item 119; not for the prototype).
+- **Fire (to design properly):** burning ground that can't be entered, and whoever stands in it must flee. Hard in the details (a creature surrounded by fire, flyers); open list.
+- **Blank for now:** Earth (beyond Quicksand and the Rift) and Darkness. Considered and not convincing: Earth's gravity well (pulls every Ground creature toward a point) and Darkness's hold (its areas easy to enter, hard to leave). Darkness won't get randomness here.
+- **Unused ideas:** Metal's **rails** (*"Rail. Structure. Constructs moving along connected Rails pay no Energy."* — its theme is full); Water's **currents** (*"River's Pull. Target terrain flows toward target adjacent terrain for 3 turns. At the start of each turn, creatures in it move one hex that way."*); Air's wind (moving with it free, against it double) is close to currents.
+
 ### See
 
 **Seeing in the Root** (by default a Champion observes a Root hex only through its own permanent in the Root within 1, D67). Two ways:
@@ -560,3 +566,4 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Corruption (open, final sweep):** Darkness's spreading curse — the creature stays the same object but gains a trait or Element. *"Vampire Bite. Target creature gains Vampire. (At the start of your turn, a Vampire next to a creature without Vampire deals it 1 damage and gains 1 Health.)"* *"Taint. Target creature becomes Darkness in addition to its other Elements."* (needs a rule for what an Element on a permanent does).
 - **Water's package — flood, hiding and summoning on water (open, decide together):** water terrain is any terrain that can produce Water mana (as Camouflage reads it). A flood makes a terrain water terrain for a while, producing Water mana in addition to its own (not instead: color denial would be mana denial again, which is Fire's burning). Decide it together with hiding under the surface (Water creatures unseen on water terrain until they attack; Camouflage covers it for every Element) and summoning on water terrain (part of the summon-restriction topic, before the final sweep).
 - **Obstacles for every Element (open, brainstorm):** making entry harder or impossible stays open to all Elements, each with its own flavorful obstacles — not only Fire, Earth and Water (§Move).
+- **Fire's burning ground as an obstacle (open, design properly):** Fire still needs a way to change movement. Idea (user, 2026-12-10): burning ground can't be entered (capacity 0 in the Ground, as under obstacles), and whoever stands in it must flee at the start of the next turn. Details are hard — a creature surrounded by fire, flyers, who picks the hex to flee to.
