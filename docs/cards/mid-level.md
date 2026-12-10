@@ -315,7 +315,18 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Assembly:** Metal; the Remnants round's frame (a construct taking in parts of several Remnants) is one case of it.
 
-**Summoning beyond the realm** (by default a Champion summons onto a bonded terrain in its own realm, D20): every Element, each with its own anchor. First ideas: Air anywhere; Darkness in its areas of darkness; Water on water hexes; Light next to a Unit carrying its banner. **Metal** (user, 2026-12-10): from its machines — a Structure that launches, safe in the realm with a public range (*"Launch Tower. Structure. You may summon Metal creatures within distance 3 of this."*), and a construct that carries, moving and exposed (*"Steam Carrier. Construct 1/5/3. You may summon Metal creatures next to this."*). A construct creature stays Metal's anywhere (its parent is fixed at creation); only Structures follow the terrain.
+**Summoning beyond the realm** (by default a Champion summons onto a bonded terrain in its own realm, D20; user, 2026-12-10): widening gives each Element a distinct feel through its own anchor. Every anchor can be seen and answered, so defense stays possible — "anywhere" is too strong. All options stay open; design sorts them out.
+- **Light:** next to an ally (a Unit carrying its banner).
+- **Darkness:** in its areas of darkness.
+- **Water:** on water terrain (open list: Water's package).
+- **Fire:** on burning or scorched terrain — its creatures rise from the fires it set, often in enemy territory.
+- **Earth:** next to its runes. A rune doubles as a hidden trap and a landing spot, carried out by a creature: *"Exhausting Rune. Item. Hidden. If this is unequipped and a creature not controlled by this Item's last controller enters its location, fully drain that creature and destroy this. This Item's last controller may summon Earth creatures within distance 1 of this."* The one hidden anchor, answered by stepping on it. Rules gap: a loose Item has no parent and no usable ability (`ancestry.md`), so runes need a parent while they lie on a hex — Items pass (`PLAN.md` Track C item 107).
+- **Ice:** arriving late — anywhere, but the creature waits as a trace in Future (Countdown about 2) and everyone sees where it will land; or onto any location targeted by one of its own traces in Future, so a held spell becomes a landing spot. Needs work.
+- **Air:** the gap the wind cleared — *"You may summon Air creatures into a hex an enemy creature was pushed out of this turn."* Air arrives exactly where it made room. (Next to its flyers was boring, a weaker Light.)
+- **Remnants** as landing spots: a card option for Darkness (the dead rise) and Earth (fungi grow from them), not an anchor.
+- **Left out:** any location a card in hand could target — the opponent can't know the hand, so it's close to "anywhere".
+- **Narrowing** (design possibility): a strong card may be summoned only in certain places within the realm (a construct next to a factory, a big creature next to the Champion) — a price paid in position, not mana.
+- **Metal:** from its machines — a Structure that launches, safe in the realm with a public range (*"Launch Tower. Structure. You may summon Metal creatures within distance 3 of this."*), and a construct that carries, moving and exposed (*"Steam Carrier. Construct 1/5/3. You may summon Metal creatures next to this."*). A construct creature stays Metal's anywhere (its parent is fixed at creation); only Structures follow the terrain.
 
 **Structures:** postponed to a Structure brainstorm (`PLAN.md` Track C item 1).
 
