@@ -9,7 +9,7 @@
 ## Why this exists
 A digital TCG can do something a physical one fundamentally cannot: **give the two Champions genuinely different, actively-manipulated views of the same board.** This is largely unexploited. We treat it as a core design axis, not a garnish:
 - **Mimic** — a unit appears to the opponent as a different unit (lies about its identity/stats).
-- **Submerged** — units that move "below the surface," invisible to the opponent by default until detected.
+- **The Root** — units that move below the Ground, invisible to the opponent unless one of its actors is near.
 - **Shadow** — a region, fixed or moving with its source, where its controller has vision and others do not.
 - **Bluffs, decoys, hidden deployment, fog** — all as first-class mechanics.
 
@@ -89,7 +89,7 @@ A certain property is true in an observer's copy whenever the observer observes 
 **Observing a permanent identifies its instance,** not only its name; two identical creatures are never confused. No Pretend reaches a certain property, the game record or a Hidden entry. **An observed location can't be pretended** — location decides whether a permanent is observed at all; an illusion uses a decoy, a real permanent with a Mimic face (`PLAN.md` Track D item 75). Terrain Mimic is Track D item 76.
 
 ## The Root Slice is structural hidden space (D12, D78)
-A hex has three vertical Slices, bottom to top (Root / Ground / **Sky**); the **Root Slice is hidden by default** through a default ability of every terrain (D173): **a permanent in this terrain's Root is Hidden from every observer that has no actor in the Root at distance ≤ 1 of it.** An observer's actors are the Champion, Companions, Creatures and Structures it controls; Neutral A's are those associated with Neutral A, likewise B (D178). A card can change or remove it on one terrain like any ability. This makes concealment a *structural* part of the board, not only a card effect: Submerged movement simply *lives* in the Root Slice.
+A hex has three vertical Slices, bottom to top (Root / Ground / **Sky**); the **Root Slice is hidden by default** through a default ability of every terrain (D173): **a permanent in this terrain's Root is Hidden from every observer that has no actor in the Root at distance ≤ 1 of it.** An observer's actors are the Champion, Companions, Creatures and Structures it controls; Neutral A's are those associated with Neutral A, likewise B (D178). A card can change or remove it on one terrain like any ability. This makes concealment a *structural* part of the board, not only a card effect.
 
 **The Subterranean keyword (D42)** bundles this structural concealment together with the ability to be in the Root Slice at all — a Unit without Subterranean can't go there by default, so the concealment and the access gate are one package. A card effect can still put a non-Subterranean unit into the Root Slice, and the same concealment applies — concealment belongs to the *Slice*, not to the keyword.
 
@@ -107,7 +107,7 @@ A hex has three vertical Slices, bottom to top (Root / Ground / **Sky**); the **
 
 ## Concealment effects specify their own breaking (D118)
 
-There is **no base rule** that attacking or entering a hex reveals what is hidden there. The default Root concealment breaks only through its own condition (§The Root Slice) — which in practice breaks it on contact, since a Melee attacker or a mover is in or next to the hex. **Every other concealment effect** (Shadow, Submerged, further Root effects, Mimic) must state on its card or keyword what happens when:
+There is **no base rule** that attacking or entering a hex reveals what is hidden there. The default Root concealment breaks only through its own condition (§The Root Slice) — which in practice breaks it on contact, since a Melee attacker or a mover is in or next to the hex. **Every other concealment effect** (Shadow, further Root effects, Mimic) must state on its card or keyword what happens when:
 
 - **C-a.** its hex is attacked in its Slice group,
 - **C-b.** an enemy enters its hex in its Slice group,
@@ -119,7 +119,7 @@ There is **no base rule** that attacking or entering a hex reveals what is hidde
 | Mechanic | Truth | What the opponent perceives |
 |---|---|---|
 | **Mimic** | A 5/5 dragon | Appears as a common 1/1, until it is revealed or its own collapse applies |
-| **Submerged** | A unit on hex X moving under the surface | No unit visible unless opponent has Detection nearby |
+| **The Root** | A unit on hex X moving below the Ground | No unit visible unless the opponent has an actor in the Root nearby |
 | **Shadow (region)** | Real units maneuvering inside | Units inside are Hidden from the opponent |
 | **Decoy** | A creature still in the dark | Seen walking out on the other side (Pretend on its location) |
 | **Scry/Spy** | Opponent's hidden info | *You* gain knowledge the opponent doesn't know you have |
