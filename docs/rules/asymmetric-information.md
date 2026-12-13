@@ -10,7 +10,7 @@
 A digital TCG can do something a physical one fundamentally cannot: **give the two Champions genuinely different, actively-manipulated views of the same board.** This is largely unexploited. We treat it as a core design axis, not a garnish:
 - **Mimic** — a unit appears to the opponent as a different unit (lies about its identity/stats).
 - **Submerged** — units that move "below the surface," invisible to the opponent by default until detected.
-- **Mist** — a summoned region where one Champion has vision and the other does not.
+- **Shadow** — a region, fixed or moving with its source, where its controller has vision and others do not.
 - **Bluffs, decoys, hidden deployment, fog** — all as first-class mechanics.
 
 ## Requirements for beliefs about permanents (D173)
@@ -107,7 +107,7 @@ A hex has three vertical Slices, bottom to top (Root / Ground / **Sky**); the **
 
 ## Concealment effects specify their own breaking (D118)
 
-There is **no base rule** that attacking or entering a hex reveals what is hidden there. The default Root concealment breaks only through its own condition (§The Root Slice) — which in practice breaks it on contact, since a Melee attacker or a mover is in or next to the hex. **Every other concealment effect** (Mist, Submerged, further Root effects, Mimic) must state on its card or keyword what happens when:
+There is **no base rule** that attacking or entering a hex reveals what is hidden there. The default Root concealment breaks only through its own condition (§The Root Slice) — which in practice breaks it on contact, since a Melee attacker or a mover is in or next to the hex. **Every other concealment effect** (Shadow, Submerged, further Root effects, Mimic) must state on its card or keyword what happens when:
 
 - **C-a.** its hex is attacked in its Slice group,
 - **C-b.** an enemy enters its hex in its Slice group,
@@ -120,7 +120,7 @@ There is **no base rule** that attacking or entering a hex reveals what is hidde
 |---|---|---|
 | **Mimic** | A 5/5 dragon | Appears as a common 1/1, until it is revealed or its own collapse applies |
 | **Submerged** | A unit on hex X moving under the surface | No unit visible unless opponent has Detection nearby |
-| **Mist / Shadow (region)** | Real units maneuvering inside | Units inside are Hidden from the opponent |
+| **Shadow (region)** | Real units maneuvering inside | Units inside are Hidden from the opponent |
 | **Decoy** | A creature still in the dark | Seen walking out on the other side (Pretend on its location) |
 | **Scry/Spy** | Opponent's hidden info | *You* gain knowledge the opponent doesn't know you have |
 
@@ -226,7 +226,7 @@ The honest cast and the +2-Power bluff are **indistinguishable** to the opponent
 
 ## Architectural consequences (real costs, accepted now)
 1. **Networking is server-authoritative and view-redacted.** Clients receive only their own view — never true state. A modified client must be unable to reveal hidden info. (Reinforces the deterministic-core + server-authority design; kills any trust-the-client shortcut.)
-2. **The engine emits per-observer event streams.** One true event → up to N transformed/redacted events, one per observer. "Unit moved into mist" may be a full event to its owner and absent (or a vague signal) to the opponent.
+2. **The engine emits per-observer event streams.** One true event → up to N transformed/redacted events, one per observer. "Unit moved into a Shadow" may be a full event to its owner and absent (or a vague signal) to the opponent.
 3. **AI must handle imperfect information.** Proper play needs belief states over hidden facts — genuinely hard. Prototype AIs may see true state to function, but that is *unfair by construction* for a deception game; the AI's perception must eventually be gated to its own view.
 4. **UI renders a view, never true state.** Two clients, two renderings. Replays are also per-observer (or an omniscient "director" view for post-game review).
 5. **Hotseat caveat.** Shared-screen hotseat conflicts with hidden info (both players see everything). Options: a "pass-the-device / hide screen" step, or degrade hidden-info fidelity in hotseat only. Affects mode ordering (see PLAN §5).

@@ -109,3 +109,7 @@ How each Element uses the dead is in `element-identities.md` (a "The dead" entry
 - **Doppelgänger:** spawns mimicking another creature on the map (fits Water's Mimics).
 - **Playing dead:** a creature that looks like a Remnant (a Corpse) until it rises. Interesting but narrow; needs the type to be pretendable.
 - **A hidden −2 Power:** a creature gets −2 Power, and this is hidden (fits Darkness's hidden marks).
+
+## Possible future keywords
+
+- **Mist** (dropped from the rules' concealments, 2026-12-13; never designed). As a plain concealment it was the same as Shadow (D178). Directions if it comes back: **symmetric fog** — hides from everyone, its controller included (a gamble, not a tool); or **blocks sight lines** — units inside stay visible, but ranged attacks and targeting can't pass through or past it (needs a line-of-sight rule first).

@@ -15,6 +15,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 **Adopted (user):**
 - **Root sight comes from actors:** a permanent in this terrain's Root is Hidden from every observer that has no **actor** (Champion, Companion, Creature, Structure) in the Root at distance ≤ 1 of it. An observer's actors are those it controls; Neutral A's are the actors associated with Neutral A, likewise B. Sight in the Root comes only from the Root: a Ground actor above doesn't see it (a keyword may grant that, Track C item 5).
 - **Shadow** (working name, terminology worklist K1) is the concealment keyword: **Shadow(area, Slice group, sight)**. "Permanents in [Slice group] within [area] are Hidden from every observer other than this ability's controller that has no actor in [Slice group] within distance [sight] of them." It hides everyone's permanents; for its controller the rules are as if it didn't exist. Sight is at least 0, so every observer still sees its own actors (each is at distance 0 from itself). The Slice group is the Root, or Ground and Sky (the default); there is no sight between the two. The area is a named shape (`PLAN.md` item 110): `Shadow(Circle(Goblin Scout #42, 2), Ground+Sky, 0)` covers radius 2 around the Scout and moves with it. Shadow can sit on any permanent or be granted to terrains (D175: controlled by the terrain's controller, ending when that changes).
+- **Mist is dropped** from the concealments: never designed, and as a region only its controller sees into it was Shadow. Kept as a possible future keyword (`docs/cards/idea-backlog.md`: symmetric fog, or blocking sight lines).
 
 **Why:** a Structure counts because an unseen Structure couldn't have its abilities activated, and with actors every observer sees its own actors in the dark (user); a Remnant or a loose Item is a leftover, not a scout. Shadow is asymmetric because a Shadow mage wouldn't cast something they can't see through themselves (user, D175's inputs). One Slice group per Shadow keeps cross-Slice sight out of the question until a card needs it. Every Hidden entry stays an explicit entry from an ability a card could print.
 
@@ -26,7 +27,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 **Replaces** (→ `decisions-archive.md`): D173's Root default ability wording ("none of its own permanents in the Root") and D67's "any of its own permanents".
 
-**Open** (`PLAN.md` Track A item 99): Mist and Submerged; then whether the four share a concept, D118's breaking cases, and where Pretends from unobserved changes come from. The name Shadow (item 39, K1); area types (item 110).
+**Open** (`PLAN.md` Track A item 99): Submerged; then whether the concealments share a concept, D118's breaking cases, and where Pretends from unobserved changes come from. The name Shadow (item 39, K1); area types (item 110).
 
 → `asymmetric-information.md` (§The core model, §The Root Slice, §Example mechanics); `glossary.md` (Hidden, Shadow); `overview.md`; `PLAN.md` Track A items 39, 99, 110, Track B item 100, Track C item 5.
 
