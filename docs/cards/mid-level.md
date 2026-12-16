@@ -44,7 +44,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Air** | Draw then discard (loot, filter); put back, on the bottom | Mill (with Water) | Discount |
 | **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove; Pretend |
 
-**Light — seeing the futures.**
+**Light — seeing the futures.** Darkness has knowledge, Light has wisdom (user, 2026-12-17): Darkness has more cards and knows what others don't; Light knows which card is the right one. That is its tutor, selection, put back and prophecy; wisdom needs no mechanic of its own.
 - **Tutor for any card:** Light sees every possible future and picks the one it needs. Other Elements have restricted tutors (Metal for its parts, Earth for its big creatures and Structures).
 - **Selection:** sees possible futures and takes the true one. Card quality, and card advantage when it takes more than one. *"Reveal the top 4 cards of your Library. Put 2 into your hand and the rest on the bottom."*
 - **Split choice:** open and interactive, the truth decides. *"Reveal the top 5 cards of your Library. An opponent splits them into two piles. Put one pile into your hand and the other into your Discard."*
@@ -134,7 +134,6 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 ### Open
 - **Sharing forced discard and erasing the Discard** between Darkness and Water.
 - **Countdown X** as a printed property, the opposite of Duration: the trace starts in Future, X counting down to Pending; Ice can freeze it, Fire runs it down, Earth pays it off. "delay" stays the verb for Ice making an existing trace resolve later (`PLAN.md` Track A item 101).
-- **Wisdom on the knowledge axis** (`PLAN.md` Track C item 1): came up as a fit for Light's selection, not settled.
 - **"Revealed" as a rules term** for Light's cards: `PLAN.md` Track A item 105.
 
 ---
