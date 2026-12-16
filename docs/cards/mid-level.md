@@ -181,7 +181,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 **Light — seeing the timeline.**
 - **Activating a Neutral permanent's ability:** Light works with what belongs to no one.
 - **Flicker:** a permanent becomes a trace, passes through Pending and returns, cleansed.
-- **Prophecy:** an open prediction in Future that pays off if it comes true, so Light plays to make it true. *"If you control a creature with Power 4 or more, draw 2 cards. Countdown 2."*
+- **Prophecy:** an open prediction in Future that pays off if it comes true, so Light plays to make it true. *"If you have an allied creature with Power 4 or more, draw 2 cards. Countdown 2."*
 - **Vigils:** laws in the Aether. A vigil works while it waits in Future and pays off when it resolves. *"Vigil of Peace. Countdown 4. While this trace is in Future, creatures can't attack Structures. When it resolves, draw 2 cards."* The opponent's dilemma: hurrying the vigil ends the law but gives Light the payoff sooner; destroying it costs a card.
 - **Revealing:** shows a trace's true content and breaks Pretends on traces.
 - **Counter:** the true counter, a judgement on a spell. *"Counter target trace."* Not public by default; an open variant may exist on cards.
@@ -366,11 +366,12 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Water — poison:** *"Target creature gains Poison 1."* Poison X: at the end of each turn, the creature takes X damage, ignoring Armor. It stacks, and the damage can be healed.
 - **Air — strangle:** *"Whenever target creature spends Energy, it takes that much damage."* It works like drain.
 - **Fire — aging (questionable, user 2026-12-05):** a one-shot loss of Health: *"Target creature ages: it gets −3 Health."* Fire doesn't need it, and a creature that aged once could age on, which is a slow concept; find it a better home (open list).
-- **Light** kills nothing; freeing is its removal. It gets the symmetric edict ("Each player fells a creature they control"), which its Neutral allies dodge. Extension: Light may fell an ally instead, which breaks the symmetry — **re-check** whether it fits the flavor.
+- **Light — only the guilty** (user, 2026-12-17): freeing is Light's usual removal; it kills only a creature that earned it, and only after the deed. **Judgement** is its strongest answer to a creature: *"Judgement. Quick. Fell target creature that attacked this turn."* The opponent can avoid it by not attacking, and a creature that wins without attacking is safe. Other cards may judge other deeds: hiding, or lying (Pretend). **Penance** sentences the creature to a duty instead: *"Penance. Quick. Target creature that attacked this turn becomes Neutral and guards the permanent it attacked."* Unlike a freed creature it's no ally, it only does its duty (the Behavior: `PLAN.md` Track A item 115).
+- **Light — the symmetric edict:** *"Each player fells an own or allied creature."* Light can pay with a cheap Neutral ally (§Light's recurring themes, Allies).
 
 | Element | Targeted removal |
 |---|---|
-| Light | free; Blind |
+| Light | free; Judgement; Penance; Blind |
 | Fire | area damage (it can be a single hex); possession; aging (questionable) |
 | Metal | damage |
 | Earth | turn to stone |
@@ -471,9 +472,11 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 
 ### Light's recurring themes
 
-- **Allies:** Light treats allies almost as its own — where another Element's card says "permanent you control", Light's says "allied permanent" (`PLAN.md` Track A item 112). Its Neutral creatures are the strong core.
+- **Allies:** Light profits from having Neutral allies instead of creatures of its own, and its cards are always worded so that they reflect this (user, 2026-12-17). "Ally" covers your own permanents and the Neutral ones friendly to you (`PLAN.md` Track A item 112). Its Neutral creatures are the strong core.
+  - **Benefits, conditions and payments say "ally"** where another Element's card says "you control", so a Neutral ally counts as much as an own creature: *"Allies in this area get +1 Health."* *"Each player fells an own or allied creature."*
+  - **Limits and burdens say "control",** so Neutral allies don't count: *"Each player can't control more than four creatures."*
 - **Closeness to an ally:** Light gains something or can do something near an ally — it summons next to a Unit, teleports next to an ally, and buffs and heals allies in an area around a source. Light shows up not by hiding but by appearing beside its allies. Also in combat (user, 2026-12-13): Light's creatures fight better with an ally close, for example flanking — *"This has +1 Power while attacking a creature that an ally of yours is also next to."*
-- **The lawgiver** (user, 2026-12-07): Light sets public rules that bind everyone alike and builds its deck so they hurt the opponent more — it looks fair, it isn't. *"Law of Peace. Structure. Creatures can't attack Structures."* *"Curfew. Structure. Abilities cost 1 more Energy during their controller's opponent's turn."* *"Edict of Measure. Structure. Each player can't have more than four creatures."* Every resource and action can be the subject of a law (a law against Hidden permanents turns Light's public stance against Darkness); laws are Structures, so they can be answered. The symmetric edict is the first law of this kind.
+- **The lawgiver** (user, 2026-12-07): Light sets public rules that bind everyone alike and builds its deck so they hurt the opponent more — it looks fair, it isn't. *"Law of Peace. Structure. Creatures can't attack Structures."* *"Curfew. Structure. Abilities cost 1 more Energy during their controller's opponent's turn."* *"Edict of Measure. Structure. Each player can't control more than four creatures."* Every resource and action can be the subject of a law (a law against Hidden permanents turns Light's public stance against Darkness); laws are Structures, so they can be answered. The symmetric edict is the first law of this kind.
 
 ### Change (in progress)
 
@@ -567,7 +570,6 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Recharge (open, distribute at the end):** a spell that recharges a creature, so one that already acted can act again — strongest on the opponent's turn. *"Quick. Recharge 2 target creature."* Water was the first candidate but buffs through potions instead; decide whether and where to put it when looking at what every Element got.
 - **Draining walls (open):** a Structure that drains whoever stands next to it or passes it — the Structure form of the terrain surcharge. Metal makes entry harder through Structures, so it is a candidate.
 - **Dazzling (open):** Light's possible share of jamming — a creature blinded by light needs longer to find its target. *"Target creature's abilities cost 1 more Energy until your next turn."* Decide whether Light gets a share, or Earth, Metal and Water cover jamming.
-- **Judgement (open):** Light's damage that hits only those that deserve it — creatures that attacked, hid, or lied (Pretend): Light burns the deceiver. New; check against everything decided so far before giving it to Light.
 - **Imposing cost marks on enemies (open):** effects that change how an enemy pays (its next ability becomes commit or exhaust; it can't repeat an ability) — the marks themselves form an order (D176); this lever needs another look.
 - **Neutral traces (waits on `PLAN.md` Track A item 122; not needed now):** two Light ideas that may become available once the item is resolved. Neutral vigils: laws that belong to nobody, the Aether version of "laws only the opponent obeys". Release: *"Target trace becomes Neutral."*, a soft or partial counter.
 - **Blinding (open):** blinding acts on sight, not Energy (a blinded creature can't find its target: "can't target beyond distance 1", "can't attack"); on Light's list. No wide enough Light form of hiding or deceit was found besides Crowd (§See): idealized form, sealed verdict, glare, shadows, out of the sun, refraction, showing strength, oaths and spotlight were all too narrow or too complicated.
