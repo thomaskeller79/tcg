@@ -40,7 +40,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Earth** | Conjure (with Metal); copying cards in hand; hand order; hand size; tutor for its big creatures and Structures | — | Strong at improving cards in hand; in the Aether: rooted traces in Pending |
 | **Darkness** | Plain draw | Forced discard, you pick | Curse (probably); looks alone and unobserved; hides |
 | **Ice** | Recursion with Countdown; delayed draw | Tax; lock | Reads the opponent's Discard |
-| **Water** | Quick recursion; steal draw | Mill (with Air); junk; erasing the Discard; meddling with the Library (tentative) | Transmute (probably) |
+| **Water** | Quick recursion | Mill (with Air); junk; erasing the Discard; meddling with the Library (tentative) | Transmute (probably) |
 | **Air** | Draw then discard (loot, filter); put back, on the bottom | Mill (with Water) | Discount |
 | **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove; Pretend |
 
@@ -93,7 +93,6 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 
 **Water — flow, poison and forgetting.**
 - **Quick recursion:** no Countdown, it keeps flowing. *"Return target card from your Discard to your hand."*
-- **Steal draw:** moving other things, in the Mind — a card from the opponent's Library or hand into Water's.
 - **Mill** (shared with Air): constant dripping wears the Library down; a milled card is unknown even to its owner.
 - **Junk:** poison in the Library — bad cards created in the opponent's Mind, possibly looking like real cards until drawn.
 - **Erasing the opponent's Discard:** the river Lethe washes away what happened.
@@ -173,9 +172,9 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 | **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
 | **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs; merging traces |
 | **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments, growing installments); rooted traces | — |
-| **Darkness** | Hidden doom; traps | — | Hides a trace's content; takes control of a trace |
+| **Darkness** | Hidden doom; traps | — | Hides a trace's content |
 | **Ice** | Casting from its own Discard; stasis | Delay; replay; the dam | Freeze; longer Duration |
-| **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | The water cycle | Redirect |
+| **Water** | Copying its own traces (with Metal); dripping | The water cycle | — |
 | **Air** | The swarm; several traces from one card (strongest) | Swapping traces | Shifting where an area effect lands; formations; payoffs for its traces in Future |
 | **Every Element** | Countdown X; several traces from one card (Air strongest); traces that work while they wait; activated abilities on traces | Can't be countered (Earth strongest) | Formations (Air and Metal strongest); Pretend on a trace's content |
 
@@ -210,7 +209,6 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 **Darkness — the hidden timeline.**
 - **Hiding a trace's content:** the trace itself stays observed; what it does isn't.
-- **Taking control of a trace.**
 - **Hidden doom:** a trace in Future whose content nobody but Darkness knows.
 - **Traps:** a trace in Future, usually hidden, that waits for a condition. It works only while it's in Future; when triggered, its Countdown becomes 0, so it resolves normally. Some have a fallback effect if they were never triggered by the time their Countdown ends. Since traps, summons into Shadow and hidden doom all wait hidden, the opponent can't tell them apart (`PLAN.md` Track A item 121; triggers on traces in Future: item 104). No trap counters for now; a trap is worse than the true counter, since it waits for its condition. Traps as a concept for every Element: maybe later.
 
@@ -225,8 +223,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - No several-traces style of its own: it owns delay.
 
 **Water — flow.**
-- **Copying traces:** its own (shared with Metal) and the opponent's.
-- **Redirect:** a trace acts on other targets.
+- **Copying its own traces** (shared with Metal).
 - **Dripping:** a trace that repeats itself, smaller. *"Target creature takes 1 damage, ignoring Armor. Copy this trace with Countdown 1; the copy targets the same creature."* As written, every copy copies itself again, so it drips until the target is gone; a card that should stop says so.
 - **The water cycle:** a trace in Past returns to Future and comes again later. Nobody else sends a trace back into Future (Ice's replay sends one to Pending, to resolve at once). Water's Aether is cycles: dripping, copying its own traces, returning — always the same things again.
 
@@ -359,8 +356,9 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Taking control** (always with a drawback):
 - **Light — free:** the creature becomes Neutral and allied with Light's controller (a card may set a condition, such as the creature being damaged). See §Change, Control.
-- **Air — possession:** temporary.
-- **Water — charm:** bound to a permanent, such as a siren.
+- **Fire — possession:** temporary and aimed; Fire borrows the creature for a turn.
+- **Water — charm:** bound to a permanent, such as a siren; exactly how it works is open.
+- **Air — exchange:** a creature for a creature, nothing created.
 - Darkness gives up domination and keeps sever.
 
 **Other targeted removal:**
@@ -373,13 +371,13 @@ The structure of the Aether matters: which traces wait together, and where. Open
 | Element | Targeted removal |
 |---|---|
 | Light | free; Blind |
-| Fire | area damage (it can be a single hex); aging (questionable) |
+| Fire | area damage (it can be a single hex); possession; aging (questionable) |
 | Metal | damage |
 | Earth | turn to stone |
 | Darkness | assassins; sleep; asymmetric edict |
 | Ice | freeze and shatter |
 | Water | poison; charm |
-| Air | strangle; possession; Airbend; bounce |
+| Air | strangle; exchange; Airbend; bounce |
 
 **Bounce** (back to its controller's hand): Air bounces enemies; Water shares the ground through its own creatures returning to the hand.
 
@@ -391,7 +389,6 @@ The structure of the Aether matters: which traces wait together, and where. Open
 **Items:**
 - **Water — corrode:** the Item is destroyed.
 - **Air — disarm:** the Item falls off and lands on the hex.
-- **Darkness — steal:** the Item moves to one of your creatures.
 - Needs another pass once we have experience with Items.
 
 **Remnants:** decided in the Remnants round. Fire cremates; Air carries them out of reach; Ice keeps them on ice; Earth and Water consume them for their own cards.
@@ -500,7 +497,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Buffs:** Light in an area; Fire big, for this turn; Metal weapons; Earth growth with Health, and **charge** — more Power after moving, heavy creatures hit harder at speed (the rhino); Ice stillness; Water potions; Air moves it.
 - **Debuffs:** Darkness weakens, also as an aura of dread around a source — the mirror of Light's area (Light against Darkness: two armies with opposite strategies); Earth's gravity; Water's weakening poison.
 
-**Theft:** Darkness takes and keeps — Health (lifelink, the vampire), Power (the shadow's touch), Energy (the nightmare that feeds on sleepers), Items; thieves are Darkness. Air shares theft its own way: the **swap** exchanges the same value (*"Exchange the Power of target creature and this creature."*); the **swindle** trades two different values unfairly (takes 1 Power, leaves 1 Energy). Neither creates anything.
+**Theft:** Darkness takes and keeps — Health (lifelink, the vampire), Power (the shadow's touch), Energy (the nightmare that feeds on sleepers); thieves are Darkness. Air shares theft its own way: the **swap** exchanges the same value (*"Exchange the Power of target creature and this creature."*); the **swindle** trades two different values unfairly (takes 1 Power, leaves 1 Energy). Neither creates anything.
 
 **Damage and −Health:** damage as in Destroy (Metal single target, Fire area, Earth and Air radiating). Fire's aging (questionable, see Destroy), Water's poison. Darkness's areas do both, depending on the card: −Health while inside (a curse) or damage over time (rot).
 
@@ -532,11 +529,13 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
   - **Darkness** severs and sows revenge: Aggressive toward its previous controller, for good. It isn't Darkness's ally and leaves Darkness alone — the enemy of my enemy.
   - **Fire's Frenzy** frees for a moment: Neutral until the start of its previous controller's next turn, so it runs wild in at least one Neutral turn (they always happen, D56), Aggressive toward the closest permanent, whoever it belongs to. *"Frenzy. Target creature becomes Neutral until the start of its previous controller's next turn. It is Aggressive toward the closest permanent."* Cast on your own creature, it stays Neutral through the opponent's turn and acts in two Neutral turns. Preferred later (user): a chain — "Target creature becomes Neutral. Afterwards, at the end of the next Neutral turn: it returns to its controller." — once items 102 and 116 allow it; destroying the return trace would keep it Neutral. Fire places it so the closest target is the right one, but it can backfire — Fire doesn't pick sides. A neutral creature attacking its old controller needs no special rule (a forced attack, Taunt or Provoke, would).
 - **Taking:**
-  - **Air** possesses (temporary) and **exchanges control** — the swap again, creating nothing: *"Exchange control of target creature you control and target creature within distance 2."*
-  - **Water** charms (control bound to the charmer: *"Siren. As long as this is on the Island, you control target creature within distance 2."*); Lure only steers movement. In the Mind it steals draws, in the Aether it redirects (open: sharpening Water).
-  - **Darkness** takes only what has no will — Items (theft) and traces (the Aether) — never creatures: fear doesn't hold a mind, so it gave up domination.
-- **Restoring:** **Light** returns a permanent to its owner, ending a possession, charm or theft — order restored, like the lawgiver. *"Target permanent returns to its owner's control."*
-- **Nobody takes a creature for good without a drawback:** possession runs out, a charm hangs on the charmer, freed creatures belong to no one.
+  - **Fire** possesses (user, 2026-12-16): it borrows a creature for a turn, aimed — now or never. *"You control target creature this turn. It gains Haste."* It combines with Fire's felling (borrow, attack, then fell it for mana). Frenzy is Fire's wild form of the same: Fire then borrows either aimed or wild.
+  - **Air** **exchanges control** — the swap again, creating nothing: *"Exchange control of target creature you control and target creature within distance 2."*
+  - **Water** charms (control bound to the charmer: *"Siren. As long as this is on the Island, you control target creature within distance 2."*); exactly how the charm works is open. Lure only steers movement.
+  - **Darkness** takes no creatures: fear doesn't hold a mind, so it gave up domination.
+  - Other theft (equipped Items, cards, traces, a true control spell) has no owner yet: §Assign when needed.
+- **Restoring:** **Light** returns a permanent to its owner, ending a charm, an exchange or a theft — order restored, like the lawgiver. *"Target permanent returns to its owner's control."*
+- **Nobody takes a creature for good without a drawback:** possession runs out, a charm hangs on the charmer, an exchange gives one back, freed creatures belong to no one.
 - **Earth** gets its share through terrain: a Structure belongs to whoever has bonded the terrain under it (CH5). **Metal** gets nothing (Structures follow the terrain, constructs alone are too narrow); **Ice** gets nothing (keeping control under preservation is too narrow). Giving away stays dropped, as in the Mind.
 
 **Terrain and mana** (user, 2026-12-09):
@@ -555,7 +554,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Mana Structures:** **Metal**, the machine that produces (*"Generator. Structure. 2!En: add 1 Metal mana."*).
 - **Mana Items:** every Element — the weakest form (*"Mana Crystal. Item. Equipped creature has 5!En: add 1 mana of any Element."*).
 - **The battery** (unused mana stored for later turns): **Ice** — mana frozen now, thawed when needed (*"Frost Cache. Structure. At the start of your turn, you may store any mana left from your last turn here as ice. 1En: release all stored mana."*). The idea backlog's Water Energy Pool had the flavor, but the mechanic is Ice's.
-- **Conversion** (mana of one Element into another): **Water**, which steals cards and needs the other Elements' mana to cast them; flow takes any form. It follows steal draw (open list: sharpening Water).
+- **Conversion** (mana of one Element into another): no owner yet (§Assign when needed).
 - **Discounts:** **Air** (Mind pass).
 - **Darkness** has none. Thought (user): a ritual paid in blood (Health or a felled creature) would give it one, and then every Element would have some mana ability.
 
@@ -577,9 +576,18 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Mechanics that translate the board (options, not adopted):** like Earth's charge, using what a hex map offers. Kept as options; none looked fun enough to adopt right away (user, 2026-12-10). Ideas: flanking (Light, adopted 2026-12-13: §Light's recurring themes), phalanx (Metal: more Health per adjacent creature of yours), surrounded (Darkness: weaker or can't move with enemies on several sides), high ground (Air: attacking across Slices), deep raid (Fire: stronger the further from its own realm).
 - **Turning to stone in Change (open):** Earth's stopping read as a full drain plus can't be damaged (user, 2026-12-05) — on an enemy it buys time and lets slow creatures catch up; on its own creature it protects. Write it into Change next to sleep and Chilled.
 - **Ice needs excitement (open):** strong, especially with Mind and Aether control, but not flashy (user, 2026-12-05); its one payoff moment so far is the shatter. Ideas: shattering as a chain reaction (a shattering creature damages or chills its neighbours, so Chilled becomes a combo built toward, not just slow attrition); ice sheets on the map that creatures slide on (stillness on the land; touches CH5, terrain). Proposal (Claude, 2026-12-09): *"Ice Sheet. Target terrain is icy for 2 turns. A creature that enters an icy terrain slides on: it moves one more hex in the same direction, without paying, until it reaches a terrain that isn't icy or can't move on."* Ice moves nothing itself, it takes away the ground's grip; combined with Air's pushes and the Island's edge (`PLAN.md` Track A item 113), an enemy slides off the map. "Can't move on" must cover a full hex, the edge and blockers.
-- **Sharpening Water (open, bring up with the last topics):** Water is the fullest Element after Metal. Patterns across zones (user, 2026-12-06): poison (Island poison; Mind junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether, not yet the Mind — e.g. a copy of a card from the opponent's hand into yours); stealing (draws, redirect, Lure). A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Proposal (Claude): split stealing — Darkness takes and keeps, Water borrows and uses (Lure, redirect, copying, charm), Air swaps; Water gives away stealing draws and creating for the opponent (to Darkness) and mill (fully to Air); its core stays Mimics, poison, borrowing and flow. Mana conversion (§Change, Terrain and mana) belongs to whoever steals cards: if steal draw moves to Darkness, conversion moves with it.
+- **Sharpening Water (open, bring up with the last topics):** Water is the fullest Element after Metal. Patterns across zones (user, 2026-12-06): poison (Island poison; Mind junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether); Lure. A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Stealing cards, acting on the opponent's traces and conversion left Water (§Assign when needed). Still proposed (Claude): Water gives away creating for the opponent (to Darkness) and mill (fully to Air); its core stays Mimics, poison, borrowing and flow.
 - **Water's transformation in the Mind and the Aether (open, final sweep):** on the Island Water is the main owner of transformation (an object replaced by another of the same type from a different card), though not the only one (Fire, Air). Decide whether it extends to every zone: transmute in the Mind ("probably" so far), and in the Aether a trace becoming a different trace (no owner yet).
 - **Corruption (open, final sweep):** Darkness's spreading curse — the creature stays the same object but gains a trait or Element. *"Vampire Bite. Target creature gains Vampire. (At the start of your turn, a Vampire next to a creature without Vampire deals it 1 damage and gains 1 Health.)"* *"Taint. Target creature becomes Darkness in addition to its other Elements."* (needs a rule for what an Element on a permanent does).
 - **Water's package — flood, hiding and summoning on water (open, decide together):** water terrain is any terrain that can produce Water mana (as Camouflage reads it). A flood makes a terrain water terrain for a while, producing Water mana in addition to its own (not instead: color denial would be mana denial again, which is Fire's burning). Decide it together with hiding under the surface (Water creatures unseen on water terrain until they attack; Camouflage covers it for every Element) and summoning on water terrain (part of the summon-restriction topic, before the final sweep).
 - **Obstacles for every Element (open, brainstorm):** making entry harder or impossible stays open to all Elements, each with its own flavorful obstacles — not only Fire, Earth and Water (§Move).
 - **Fire's burning ground as an obstacle (open, design properly):** Fire still needs a way to change movement. Idea (user, 2026-12-10): burning ground can't be entered (capacity 0 in the Ground, as under obstacles), and whoever stands in it must flee at the start of the next turn. Details are hard — a creature surrounded by fire, flyers, who picks the hex to flee to.
+
+## Assign when needed
+
+Concepts without an owner (user, 2026-12-16). None is part of an Element's core identity; each gets an owner only once an Element needs it.
+- **Stealing an equipped Item:** the Item moves to one of your creatures. An Item that isn't equipped has no controller, and anyone can equip it, so picking one up isn't theft.
+- **Stealing cards:** steal draw (a card from the opponent's Library or hand into yours) and copying a card from the opponent's hand. Light casting the opponent's revealed cards stays Light's (acting on what is revealed).
+- **Acting on the opponent's traces:** taking control of a trace, copying the opponent's traces, redirect (a trace acts on other targets).
+- **Conversion:** mana of one Element into another. Whoever casts the opponent's cards needs it; it probably goes with stealing cards. The user likes it for Light and Darkness.
+- **A true control spell:** *"Gain control of target creature."* Only if the rule that nobody takes a creature for good without a drawback (§Change, Control) is dropped.
