@@ -169,20 +169,21 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 | Element | Create | Destroy and move | See and change |
 |---|---|---|---|
-| **Light** | Activating a Neutral permanent's ability; flicker; prophecy | Counter | Reveals a trace's content and breaks Pretends on traces; making a trace Neutral (idea) |
+| **Light** | Activating a Neutral permanent's ability; flicker; prophecy; vigils | Counter | Reveals a trace's content and breaks Pretends on traces; making a trace Neutral (idea) |
 | **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
-| **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs |
-| **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments); rooted traces | — |
+| **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs; merging traces |
+| **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments, growing installments); rooted traces | — |
 | **Darkness** | Hidden doom; traps | — | Hides a trace's content; takes control of a trace |
-| **Ice** | Casting from its own Discard; stasis | Delay; replay | Freeze; longer Duration |
-| **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | — | Redirect |
+| **Ice** | Casting from its own Discard; stasis | Delay; replay; the dam | Freeze; longer Duration |
+| **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | The water cycle | Redirect |
 | **Air** | The swarm; several traces from one card (strongest) | Swapping traces | Shifting where an area effect lands; formations; payoffs for its traces in Future |
-| **Every Element** | Countdown X; several traces from one card (Air strongest) | Can't be countered (Earth strongest) | Formations (Air and Metal strongest); Pretend on a trace's content |
+| **Every Element** | Countdown X; several traces from one card (Air strongest); traces that work while they wait; activated abilities on traces | Can't be countered (Earth strongest) | Formations (Air and Metal strongest); Pretend on a trace's content |
 
 **Light — seeing the timeline.**
 - **Activating a Neutral permanent's ability:** Light works with what belongs to no one.
 - **Flicker:** a permanent becomes a trace, passes through Pending and returns, cleansed.
 - **Prophecy:** an open prediction in Future that pays off if it comes true, so Light plays to make it true. *"If you control a creature with Power 4 or more, draw 2 cards. Countdown 2."*
+- **Vigils:** laws in the Aether. A vigil works while it waits in Future and pays off when it resolves. *"Vigil of Peace. Countdown 4. While this trace is in Future, creatures can't attack Structures. When it resolves, draw 2 cards."* The opponent's dilemma: hurrying the vigil ends the law but gives Light the payoff sooner; destroying it costs a card.
 - **Revealing:** shows a trace's true content and breaks Pretends on traces.
 - **Counter:** the true counter, a judgement on a spell. *"Counter target trace."* Not public by default; an open variant may exist on cards.
 - **Making a trace Neutral** (idea to work on): the payment walk then finds no Champion, so "you draw" fizzles while its effects on targets still happen. Could become a soft or partial counter, the mirror of Light making permanents Neutral.
@@ -199,10 +200,12 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Timed machines** (deck candidate): chained stages that build on each other. *"Put a Marsian Soldier into play. Afterwards, Countdown 1: fell a Marsian Soldier; if you do, put a Neptunian Veteran into play. Afterwards, Countdown 1: …"* The wording waits on item 102.
 - **Strengthening a trace's values** (proposed).
 - **Formation pairs:** see Formations below.
+- **Merging traces** (user, 2026-12-15): parts assembled into more than their sum. Instead of strengthening each other while both wait, two traces combine into one. *"Spring. Countdown 3. Target creature gets +2 Power. You may combine this with a Gear trace. If combined, it gets +4 Power instead, and you may delay this by 2."* *"Gear. Countdown 2. Deal 2 damage to target creature. You may combine this with a Spring trace. If combined, deal 4 damage instead, and you may delay this by 2."* Needs a rule for what combining does to the two traces, close to `PLAN.md` Track A item 102.
 
 **Earth — holding the present.**
 - **Rooted traces:** its traces in Pending are hard to counter, delay or redirect. Every Element has "can't be countered"; Earth is strongest at it.
 - **Paying off its own Countdowns:** Earth pays to bring its own traces from Future into the present sooner. Its strongest form are **installments**: a Countdown that doesn't count down by itself at all. Honest: the opponent sees what is coming and when it could arrive. *"Summon a 6/6 creature. Countdown 3. This Countdown doesn't count down. It gains '2 mana: remove a Countdown.'"*
+- **Growing installments** (user, 2026-12-15): each turn a choice between growing and arriving. *"Summon a 1/1/6 creature. Countdown 2. This Countdown doesn't count down. At the start of your turn, choose one: the creature gets +X/+X/+0, where X is the Countdown; or remove a Countdown."* Growth is biggest early, and every turn of waiting gives the opponent time to answer.
 - **Spread over several traces** (maybe): one effect split into parts.
 
 **Darkness — the hidden timeline.**
@@ -213,7 +216,8 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 **Ice — holding time.**
 - **Casting from its own Discard,** with a Countdown (the Mind's recursion).
-- **Delay:** an existing trace resolves later.
+- **Delay:** an existing trace resolves later. Not only on spells: a creature can delay too (user's example). *"4!En, 2 mana: Delay target trace you control and target trace you don't control by 2."*
+- **The dam** (user, 2026-12-16): a trace that holds back the traces behind it. *"Countdown 2. This Countdown doesn't count down. If a trace would move past this trace, it doesn't unless its controller pays X."* "Moving past" means its Countdown would drop below this one's; traces already below it aren't held. It holds both players' traces, and Fire's speeding up too. Open: how the dam ends (a Duration, its controller removing Countdowns, or another way), and what X is. "Past" and "between" in Future: `PLAN.md` Track A item 103.
 - **Freeze:** a trace in Future stops counting down. Close to a counter, but a change, not a destroy. *"Target trace gains Countdown 1 and Frozen."*
 - **Replay:** a trace in Past returns to Pending and resolves again.
 - **Stasis:** a permanent becomes a trace held in Future, and returns exactly as it was.
@@ -224,6 +228,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Copying traces:** its own (shared with Metal) and the opponent's.
 - **Redirect:** a trace acts on other targets.
 - **Dripping:** a trace that repeats itself, smaller. *"Target creature takes 1 damage, ignoring Armor. Copy this trace with Countdown 1; the copy targets the same creature."* As written, every copy copies itself again, so it drips until the target is gone; a card that should stop says so.
+- **The water cycle:** a trace in Past returns to Future and comes again later. Nobody else sends a trace back into Future (Ice's replay sends one to Pending, to resolve at once). Water's Aether is cycles: dripping, copying its own traces, returning — always the same things again.
 
 **Air — the Aether as space.** Fire and Ice see the Aether as a timeline; Air sees a space where it moves things around.
 - **Swapping traces:** in Pending, or by swapping Countdowns.
@@ -233,6 +238,8 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 **Every Element:**
 - **Countdown X** and **several traces from one card:** everyone puts traces into Future, in its own style (Air strongest at several traces).
+- **Traces that work while they wait:** an effect that holds while the trace is in Future and ends when it resolves, like "Afterwards" a tool for every Element, so each has a reason to keep traces in Future. Each Element gives it its own flavor (Light's vigils, Darkness's traps). Lasting effects in Past already exist; this is the same before resolving.
+- **Activated abilities on traces:** open to everyone, in every section (Future, Past). The well was an example, first proposed for Water: *"Well. Countdown 4. While this trace is in Future: 1 mana: target creature you control removes 1 damage."* Fire's Past traces use the same thing. Which section an ability works in: `PLAN.md` Track A item 104.
 - **Can't be countered:** a keyword for every Element, Earth strongest.
 - **Formations.**
 - **Pretend on a trace's content:** the Aether's main bluff — the trace is seen, but what it does may be false (Darkness makes the content unknown instead). Shared by every Element; Light breaks them.
