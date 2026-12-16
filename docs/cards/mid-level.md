@@ -185,7 +185,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Vigils:** laws in the Aether. A vigil works while it waits in Future and pays off when it resolves. *"Vigil of Peace. Countdown 4. While this trace is in Future, creatures can't attack Structures. When it resolves, draw 2 cards."* The opponent's dilemma: hurrying the vigil ends the law but gives Light the payoff sooner; destroying it costs a card.
 - **Revealing:** shows a trace's true content and breaks Pretends on traces.
 - **Counter:** the true counter, a judgement on a spell. *"Counter target trace."* Not public by default; an open variant may exist on cards.
-- **Making a trace Neutral** (idea to work on): the payment walk then finds no Champion, so "you draw" fizzles while its effects on targets still happen. Could become a soft or partial counter, the mirror of Light making permanents Neutral.
+- **Making a trace Neutral** (idea, waits on `PLAN.md` Track A item 122): could become a soft or partial counter, the mirror of Light making permanents Neutral. How much it stops depends on whether "you" is replaced at declaration; see the open list.
 
 **Fire — spending the future now.**
 - **Pacts:** power now, price later. *"Target creature gets +3 Power. Afterwards, Countdown 3: fell that creature."*
@@ -569,6 +569,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Dazzling (open):** Light's possible share of jamming — a creature blinded by light needs longer to find its target. *"Target creature's abilities cost 1 more Energy until your next turn."* Decide whether Light gets a share, or Earth, Metal and Water cover jamming.
 - **Judgement (open):** Light's damage that hits only those that deserve it — creatures that attacked, hid, or lied (Pretend): Light burns the deceiver. New; check against everything decided so far before giving it to Light.
 - **Imposing cost marks on enemies (open):** effects that change how an enemy pays (its next ability becomes commit or exhaust; it can't repeat an ability) — the marks themselves form an order (D176); this lever needs another look.
+- **Neutral traces (waits on `PLAN.md` Track A item 122; not needed now):** two Light ideas that may become available once the item is resolved. Neutral vigils: laws that belong to nobody, the Aether version of "laws only the opponent obeys". Release: *"Target trace becomes Neutral."*, a soft or partial counter.
 - **Blinding (open):** blinding acts on sight, not Energy (a blinded creature can't find its target: "can't target beyond distance 1", "can't attack"); on Light's list. No wide enough Light form of hiding or deceit was found besides Crowd (§See): idealized form, sealed verdict, glare, shadows, out of the sun, refraction, showing strength, oaths and spotlight were all too narrow or too complicated.
 - **CH2, granting and removing abilities (open):** too early — it needs a list of keywords first.
 - **Keywords without a home (open):** keywords that came up with no Element yet. Untargetable — *"This can't be the target of your opponents' abilities."* (Magic's hexproof); a name is open (Shroud was a candidate for Shadow). A Light form came up: only while next to an ally (2026-12-13).
