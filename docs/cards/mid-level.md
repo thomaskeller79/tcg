@@ -34,9 +34,9 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 
 | Element | Card advantage and card quality | Against the opponent | Change and see |
 |---|---|---|---|
-| **Light** | Selection; split choice; put back, on top in the chosen order; self-mill that sees the milled cards | — | Reveals to everyone; acting on what is revealed |
+| **Light** | Selection; tutor for any card; split choice; put back, on top in the chosen order; self-mill that sees the milled cards | — | Reveals to everyone; acting on what is revealed |
 | **Fire** | Discard then draw (rummage, wheel); impulse draw; draw paid with damage; blind self-mill as a sacrifice; its own Discard as fuel | Random discard | e.g. Haste for creatures cast this turn |
-| **Metal** | Tutor for any card; Structures that draw each turn; conjure (with Earth); arranging its own Library | — | — |
+| **Metal** | Restricted tutors (e.g. Equipment, parts); Structures that draw each turn; conjure (with Earth); arranging its own Library | — | — |
 | **Earth** | Conjure (with Metal); copying cards in hand; hand order; hand size; tutor for its big creatures and Structures | — | Strong at improving cards in hand; in the Aether: rooted traces in Pending |
 | **Darkness** | Plain draw | Forced discard, you pick | Curse (probably); looks alone and unobserved; hides |
 | **Ice** | Recursion with Countdown; delayed draw | Tax; lock | Reads the opponent's Discard |
@@ -45,6 +45,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove; Pretend |
 
 **Light — seeing the futures.**
+- **Tutor for any card:** Light sees every possible future and picks the one it needs. Other Elements have restricted tutors (Metal for its parts, Earth for its big creatures and Structures).
 - **Selection:** sees possible futures and takes the true one. Card quality, and card advantage when it takes more than one. *"Reveal the top 4 cards of your Library. Put 2 into your hand and the rest on the bottom."*
 - **Split choice:** open and interactive, the truth decides. *"Reveal the top 5 cards of your Library. An opponent splits them into two piles. Put one pile into your hand and the other into your Discard."*
 - **Put back** (shared with Air): Light plans. *"Draw 3 cards, then put 2 cards from your hand on top of your Library in any order."*
@@ -61,7 +62,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Random discard:** Fire burns what it hits, not what it aims at.
 
 **Metal — making and planning.**
-- **Tutor for any card:** no luck, exactly the card the plan needs.
+- **Restricted tutors:** finds the parts the machine needs, such as Equipment; every Element can have tutors restricted to its own kind of card.
 - **Engines:** Structures that draw a card each turn. A creature that draws is triggered draw, which every Element has in its own way.
 - **Conjure** (shared with Earth): making cards. Cheap to get, paid for again when cast — investment.
 - **Arranging its own Library:** setting up the next draws in the order the plan needs.
@@ -72,12 +73,13 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Hand order** and cards that reward it: *"This costs 1 less while it's the first card in your hand."*
 - **Hand size:** holding pays. *"+1 Power for each card in your hand."*
 - **Improving cards in hand:** every Element can, Earth is strongest at it — cards grow while held.
-- **Tutor** (shared with Metal) for its big creatures and Structures: the ramp finds its payoff.
+- **Tutor** for its big creatures and Structures (a restricted tutor; the tutor for any card is Light's): the ramp finds its payoff.
 - **In the Aether:** rooted traces in Pending — hard to counter, delay or redirect.
 
 **Darkness — the hidden hand.**
 - **Plain draw:** a full hand is an army of options nobody can count. *"Draw 3 cards."*
-- **Forced discard, you pick:** making the opponent forget an option.
+- **Forced discard, you pick:** making the opponent forget an option. *"Target opponent reveals their hand. Choose a card from it. They discard it."*
+- Plain draw and forced discard are Darkness's staples in the Mind.
 - **Curse** (probably): the hidden mark, moved to the hand — a hidden drawback on an opponent's card.
 - **Looking alone:** sees the opponent's cards without anyone else learning them, and maybe without them observing that it looked.
 - **Hiding:** makes known cards unknown again.
@@ -167,11 +169,11 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 | Element | Create | Destroy and move | See and change |
 |---|---|---|---|
-| **Light** | Activating a Neutral permanent's ability; flicker; prophecy | — | Reveals a trace's content and breaks Pretends on traces; makes a trace Neutral |
+| **Light** | Activating a Neutral permanent's ability; flicker; prophecy | Counter | Reveals a trace's content and breaks Pretends on traces; making a trace Neutral (idea) |
 | **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
 | **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs |
 | **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments); rooted traces | — |
-| **Darkness** | Hidden doom | Counter (open, see below) | Hides a trace's content; takes control of a trace |
+| **Darkness** | Hidden doom; traps | — | Hides a trace's content; takes control of a trace |
 | **Ice** | Casting from its own Discard; stasis | Delay; replay | Freeze; longer Duration |
 | **Water** | Copying traces, its own (with Metal) and the opponent's; dripping | — | Redirect |
 | **Air** | The swarm; several traces from one card (strongest) | Swapping traces | Shifting where an area effect lands; formations; payoffs for its traces in Future |
@@ -182,7 +184,8 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Flicker:** a permanent becomes a trace, passes through Pending and returns, cleansed.
 - **Prophecy:** an open prediction in Future that pays off if it comes true, so Light plays to make it true. *"If you control a creature with Power 4 or more, draw 2 cards. Countdown 2."*
 - **Revealing:** shows a trace's true content and breaks Pretends on traces.
-- **Making a trace Neutral:** the payment walk then finds no Champion, so "you draw" fizzles while its effects on targets still happen. A partial counter, the mirror of Light making permanents Neutral.
+- **Counter:** the true counter, a judgement on a spell. *"Counter target trace."* Not public by default; an open variant may exist on cards.
+- **Making a trace Neutral** (idea to work on): the payment walk then finds no Champion, so "you draw" fizzles while its effects on targets still happen. Could become a soft or partial counter, the mirror of Light making permanents Neutral.
 
 **Fire — spending the future now.**
 - **Pacts:** power now, price later. *"Target creature gets +3 Power. Afterwards, Countdown 3: fell that creature."*
@@ -206,7 +209,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Hiding a trace's content:** the trace itself stays observed; what it does isn't.
 - **Taking control of a trace.**
 - **Hidden doom:** a trace in Future whose content nobody but Darkness knows.
-- **Counter:** open, see below.
+- **Traps:** a trace in Future, usually hidden, that waits for a condition. It works only while it's in Future; when triggered, its Countdown becomes 0, so it resolves normally. Some have a fallback effect if they were never triggered by the time their Countdown ends. Since traps, summons into Shadow and hidden doom all wait hidden, the opponent can't tell them apart (`PLAN.md` Track A item 121; triggers on traces in Future: item 104). No trap counters for now; a trap is worse than the true counter, since it waits for its condition. Traps as a concept for every Element: maybe later.
 
 **Ice — holding time.**
 - **Casting from its own Discard,** with a Countdown (the Mind's recursion).
@@ -263,13 +266,6 @@ The structure of the Aether matters: which traces wait together, and where. Open
 ### Open
 - **Countdown** is a property on Card and Trace; what it counts and a Countdown that doesn't count down by itself (Earth's installments): `PLAN.md` Track A item 101.
 - **Frozen** is an ability of the trace; which zone an ability works in, and abilities on traces: Track A item 104.
-
-### Open — decide at the end of the pass, after checking the lower levels
-
-**Who counters.** Ice no longer counters: it freezes traces in Future (change, not destroy; close to a counter: "Target trace gains Countdown 1 and Frozen."). Darkness's soft counter pushes a trace into darkness so its controller must fight to keep it ("Destroy target trace unless its controller pays 3", or "The controller of target trace loses control of it; a trace without controller fizzles when it resolves. It gains '3 mana: regain control of this. Activate only if you are its last controller.'"). Three alternatives:
-1. **Darkness gets the hard counter** ("Destroy target trace"); the soft counter may go elsewhere.
-2. **Darkness soft, Metal hard:** the blade, a precise cut through one bond.
-3. **Darkness soft, Air hard:** cutting ties — "anything you're tied to can be taken"; Darkness clouds the bond, Air cuts it.
 
 ---
 
