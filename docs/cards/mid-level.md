@@ -512,7 +512,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 **Preservation (Ice):** cold stops every change. A preserved creature can't be transformed and its values can't change — buffs and debuffs alike. *"Preserve. Until your next turn, target creature can't be transformed and its values can't change."* Ice is the counter to transformation and change: it keeps an enemy from being pumped and its own creatures from being shrunk or turned into a frog.
 
 **Transforming** (user, 2026-12-07) — three forms, by what happens to the object:
-- **Transformation:** the object is replaced by another of the same type from a different card. **Water** is the main owner: the harmless form (the witch's brew, *"Target creature becomes a 1/1 Frog."*) and becoming a copy (*"This becomes a copy of target creature within distance 2."*). Not Water's alone: **Fire's** big temporary form (*"Target creature you control becomes a 6/6 Fire Demon this turn."*) and **Air's** swap (*"Two target creatures exchange forms until your next turn."*). Water in the Mind and the Aether: open list.
+- **Transformation:** the object is replaced by another of the same type from a different card. **Water** is the main owner: the harmless form (the witch's brew, *"Target creature becomes a 1/1 Frog."*) and becoming a copy (*"This becomes a copy of target creature within distance 2."*). Not Water's alone: **Fire's** big temporary form (*"Target creature you control becomes a 6/6 Fire Demon this turn."*) and **Air's** swap (*"Two target creatures exchange forms until your next turn."*). Transformation in the Mind and the Aether: §Assign when needed.
 - **Evolution:** the object turns into another form of the same thing. Every Element, each with its own trigger: Metal by paying, often at a Structure (*"Clockwork Squire. Construct 2/2/2. 4En: this becomes a Clockwork Knight."*), Earth by time, Fire in battle. Creatures and Structures (Watchtower → Fortress); Champions and Companions evolve only between matches.
 - **Shifting** (working name, terminology item): forms that depend on a condition — the werewolf at night, the tide creature on water terrain. Technically evolution; every Element.
 - **Change:** the same object gains a property or ability — the values above, abilities (CH2), Ice's preservation. Structure repair (Health+): **Metal**.
@@ -521,7 +521,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 - **Man lands:** every Element. **Earth** has spells that turn any bonded terrain into a creature. Terrain isn't a permanent, so a terrain that becomes a creature leaves a hole: `PLAN.md` Track A item 114.
 - **Structure ↔ creature:** **Metal**, through machines with several modes — switching mode is evolution across types (*"Siege Engine. Creature 2/4/3. 2En: this becomes a Structure (Cannon: 3En, deal 3 damage within distance 3). 2En: this becomes a creature again."*). Open to other Elements; whether it's shared depends on the Structure cycles. A generic "animate target Structure" has no owner.
 - **Item ↔ creature:** every Element — the Djinn and its lamp, the dancing sword, the phoenix and its egg.
-- **Left out:** creature → Structure (the statue) is decided with turning to stone (open list); creature → terrain and creature → Companion (knighting) are too narrow; Structure ↔ terrain belongs to terrain (CH5); Remnant → creature is raising the dead (Create).
+- **Left out:** creature → Structure (the statue) — Earth's stone keeps the creature a creature (§Stopping a creature); creature → terrain and creature → Companion (knighting) are too narrow; Structure ↔ terrain belongs to terrain (CH5); Remnant → creature is raising the dead (Create).
 
 **Control** (user, 2026-12-08) — who takes what, across the zones:
 - **Freeing, three ways** (the creature becomes Neutral; the exact behaviors are Neutral agendas, `PLAN.md` Track A item 115):
@@ -543,7 +543,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 - **Earthquakes (Earth):** *"Rift. Exchange target terrain in your realm with an adjacent terrain. Permanents on them move with them."* It reshapes the network — a distant terrain moves into connection, an enemy's path is cut, an enemy standing there is dragged along. Terrain doesn't move today: `PLAN.md` Track A item 119.
 - **Ice** drops the knot: freezing ground that pauses bonds would be mana denial on top of Ice's control. Ice sheets: open list (Ice's shatter chain and ice sheets).
 - **Water:** water terrain is any terrain that can produce Water mana; Water summons on it; a flood is an option (open list: Water's flood).
-- **Obstacles** stay open to every Element (open list). Structure ↔ terrain is dropped. Light, Darkness, Metal and Air have no share in terrain — fine (Air is free of the network).
+- **Obstacles** stay open to every Element (§Assign when needed). Structure ↔ terrain is dropped. Light, Darkness, Metal and Air have no share in terrain — fine (Air is free of the network).
 
 **Mana generation** — Earth the strongest, not the only one:
 - **More bonds** (an extra bond per turn, bonding further away): **Earth**, its core. Earth wants a large realm and fast mana, so no richer terrain for Earth.
