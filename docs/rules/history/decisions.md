@@ -19,6 +19,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Submerged is dropped:** it was a leftover name for moving in the Root, which the Root's default ability covers.
 - **The Root and Shadow stay two wordings** (G6): the Root has no controller who sees through it, and a switch on Shadow only to fit the Root would be complexity no card needs.
 - **A concealment ends only by its own condition or a clause on its card** (G7): D118's three cases (its hex attacked, entered, it acts) are no longer a rule every concealment card must state. Acting doesn't remove Hidden (D175); an enemy entering is at distance 0 and sees; a melee attacker sees only if the sight distance reaches it, otherwise it attacks blind.
+- **A missed change is part of Hidden's meaning:** every change to a Hidden object the observer misses becomes a Pretend for that observer, in a new group whose source is the trace that made it. Not a separate engine rule: a card that prints Hidden already says everything (user, 2026-12-02: encode it in the keywords). The other differences already come from Pretend entries (a card's Pretend, a value computed from one, the unknown parts of a trace, D175).
 
 **Why:** a Structure counts because an unseen Structure couldn't have its abilities activated, and with actors every observer sees its own actors in the dark (user); a Remnant or a loose Item is a leftover, not a scout. Shadow is asymmetric because a Shadow mage wouldn't cast something they can't see through themselves (user, D175's inputs). One Slice group per Shadow keeps cross-Slice sight out of the question until a card needs it. Every Hidden entry stays an explicit entry from an ability a card could print.
 
@@ -32,7 +33,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 **Replaces** (→ `decisions-archive.md`): D173's Root default ability wording ("none of its own permanents in the Root"), D67's "any of its own permanents", and D118's three breaking cases every concealment had to state.
 
-**Open** (`PLAN.md` Track A item 99): where Pretends from unobserved changes come from. The name Shadow (item 39, K1); area types (item 110).
+**Open:** the name Shadow (`PLAN.md` item 39, K1); area types (item 110).
 
 → `asymmetric-information.md` (§The core model, §The Root Slice, §Shadow, §Concealment ends, §Example mechanics); `glossary.md` (Hidden, Shadow, Mimic); `overview.md`; `docs/cards/idea-backlog.md`; the Track C rule for concealment cards removed; `PLAN.md` Track A items 39, 99, 110, Track B item 100, Track C item 5.
 
