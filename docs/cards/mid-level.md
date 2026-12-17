@@ -40,7 +40,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Earth** | Conjure (with Metal); copying cards in hand; hand order; hand size; tutor for its big creatures and Structures | — | Strong at improving cards in hand; in the Aether: rooted traces in Pending |
 | **Darkness** | Plain draw | Forced discard, you pick | Curse (probably); looks alone and unobserved; hides |
 | **Ice** | Recursion with Countdown; delayed draw | Tax; lock | Reads the opponent's Discard |
-| **Water** | Quick recursion | Mill (with Air); junk; erasing the Discard; meddling with the Library (tentative) | Transmute (probably) |
+| **Water** | Quick recursion | Mill (with Air); junk; meddling with the Library (tentative) | Transmute (probably) |
 | **Air** | Draw then discard (loot, filter); put back, on the bottom | Mill (with Water) | Discount |
 | **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove; Pretend |
 
@@ -95,7 +95,6 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Quick recursion:** no Countdown, it keeps flowing. *"Return target card from your Discard to your hand."*
 - **Mill** (shared with Air): constant dripping wears the Library down; a milled card is unknown even to its owner.
 - **Junk:** poison in the Library — bad cards created in the opponent's Mind, possibly looking like real cards until drawn.
-- **Erasing the opponent's Discard:** the river Lethe washes away what happened.
 - **Meddling with the opponent's Library** (tentative): putting their best card on the bottom.
 - **Transmute** (probably): a card becomes another card, or changes Element or type.
 
@@ -132,7 +131,6 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Dropped:** stealing tied to conquered land (too specific), donate (too narrow), name purge (destroying every card with a chosen name; too narrow).
 
 ### Open
-- **Sharing forced discard and erasing the Discard** between Darkness and Water.
 - **Countdown X** as a printed property, the opposite of Duration: the trace starts in Future, X counting down to Pending; Ice can freeze it, Fire runs it down, Earth pays it off. "delay" stays the verb for Ice making an existing trace resolve later (`PLAN.md` Track A item 101).
 - **"Revealed" as a rules term** for Light's cards: `PLAN.md` Track A item 105.
 
@@ -592,3 +590,4 @@ Concepts without an owner (user, 2026-12-16). None is part of an Element's core 
 - **A true control spell:** *"Gain control of target creature."* Only if the rule that nobody takes a creature for good without a drawback (§Change, Control) is dropped.
 - **Corruption:** a spreading curse — the creature stays the same object but gains a trait or Element. *"Vampire Bite. Target creature gains Vampire. (At the start of your turn, a Vampire next to a creature without Vampire deals it 1 damage and gains 1 Health.)"* *"Taint. Target creature becomes Darkness in addition to its other Elements."* (needs a rule for what an Element on a permanent does). First thought of for Darkness, which is well equipped without it; not evergreen, maybe a later set mechanic. Notes: a trait needs no new rule; it could be hidden; spreading every turn grows exponentially (like Wildfire), so it spreads by contact or only from the newest member.
 - **Blinding and dazzling:** a creature blinded by light. Blinding acts on sight: *"Blind. Until your next turn, target creature can't target anything beyond distance 1."* (stops ranged creatures, melee barely notices). Dazzling acts on Energy, a share of jamming: *"Target creature's abilities cost 1 more Energy until your next turn."* Both would fit Light, which doesn't need them now.
+- **Erasing the opponent's Discard:** destroying cards in their Discard, forgetting what happened. Used to be assigned to Water (the river Lethe washes away what happened).
