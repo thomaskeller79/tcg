@@ -1,6 +1,6 @@
 # Mid Level — Brainstorm
 
-*Not rules. The mid-level pass of the Element identities (`PLAN.md` Track C item 1): the core mechanics every Element needs, broken down by zone, and which Elements own which concept. The high-level identities are in `element-identities.md`; leftover card ideas in `idea-backlog.md`. Card texts here are prototypes, without costs, to feel out whether the Elements play differently.*
+*Not rules. The mid-level pass of the Element identities: the core mechanics every Element needs, broken down by zone, and which Elements own which concept. The high-level identities are in `element-identities.md`; leftover card ideas in `idea-backlog.md`. Card texts here are prototypes, without costs, to feel out whether the Elements play differently.*
 
 **Status:** Mind and Aether agreed with the user; Island in progress · **Date:** 2026-11-26
 
@@ -323,7 +323,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Narrowing** (design possibility): a strong card may be summoned only in certain places within the realm (a construct next to a factory, a big creature next to the Champion) — a price paid in position, not mana.
 - **Metal:** from its machines — a Structure that launches, safe in the realm with a public range (*"Launch Tower. Structure. You may summon Metal creatures within distance 3 of this."*), and a construct that carries, moving and exposed (*"Steam Carrier. Construct 1/5/3. You may summon Metal creatures next to this."*). A construct creature stays Metal's anywhere (its parent is fixed at creation); only Structures follow the terrain.
 
-**Structures:** postponed to a Structure brainstorm (`PLAN.md` Track C item 1).
+**Structures:** postponed to a Structure brainstorm (`PLAN.md` Track C item 123).
 
 **Items:** each Element already has its kind (`element-identities.md`); Metal is the most efficient.
 
@@ -360,14 +360,13 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Darkness:** assassins (removal through creatures), the asymmetric edict ("Target opponent fells a creature"), sleep.
 - **Water — poison:** *"Target creature gains Poison 1."* Poison X: at the end of each turn, the creature takes X damage, ignoring Armor. It stacks, and the damage can be healed.
 - **Air — strangle:** *"Whenever target creature spends Energy, it takes that much damage."* It works like drain.
-- **Fire — aging (questionable, user 2026-12-05):** a one-shot loss of Health: *"Target creature ages: it gets −3 Health."* Fire doesn't need it, and a creature that aged once could age on, which is a slow concept; find it a better home (open list).
 - **Light — only the guilty** (user, 2026-12-17): freeing is Light's usual removal; it kills only a creature that earned it, and only after the deed. **Judgement** is its strongest answer to a creature: *"Judgement. Quick. Fell target creature that attacked this turn."* The opponent can avoid it by not attacking, and a creature that wins without attacking is safe. Other cards may judge other deeds: hiding, or lying (Pretend). **Penance** sentences the creature to a duty instead: *"Penance. Quick. Target creature that attacked this turn becomes Neutral and guards the permanent it attacked."* Unlike a freed creature it's no ally, it only does its duty (the Behavior: `PLAN.md` Track A item 115).
 - **Light — the symmetric edict:** *"Each player fells an own or allied creature."* Light can pay with a cheap Neutral ally (§Light's recurring themes, Allies).
 
 | Element | Targeted removal |
 |---|---|
 | Light | free; Judgement; Penance |
-| Fire | area damage (it can be a single hex); possession; aging (questionable) |
+| Fire | area damage (it can be a single hex); possession |
 | Metal | damage |
 | Earth | turn to stone |
 | Darkness | assassins; sleep; asymmetric edict |
@@ -435,7 +434,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 
 **Changing how movement works** (user, 2026-12-10): abilities that move things or change the rules of movement on part of the board — a general concept every Element may use; not every Element needs one now, and some stay blank.
 - **In use:** Air's push (the most versatile; nothing more for Air for now), Metal's magnetism, Water's Lure, Light's teleport, Ice's slippery ice sheets (open list: Ice's shatter chain and ice sheets), Earth's Quicksand and the Rift (`PLAN.md` Track A item 119; not for the prototype).
-- **Fire (to design properly):** burning ground that can't be entered, and whoever stands in it must flee. Hard in the details (a creature surrounded by fire, flyers); open list.
+- **Fire:** burning ground that can't be entered, and whoever stands in it must flee (§Assign when needed, obstacles).
 - **Blank for now:** Earth (beyond Quicksand and the Rift) and Darkness. Considered and not convincing: Earth's gravity well (pulls every Ground creature toward a point) and Darkness's hold (its areas easy to enter, hard to leave). Darkness won't get randomness here.
 - **Unused ideas:** Metal's **rails** (*"Rail. Structure. Constructs moving along connected Rails pay no Energy."* — its theme is full); Water's **currents** (*"River's Pull. Target terrain flows toward target adjacent terrain for 3 turns. At the start of each turn, creatures in it move one hex that way."*); Air's wind (moving with it free, against it double) is close to currents.
 
@@ -500,7 +499,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 
 **Theft:** Darkness takes and keeps — Health (lifelink, the vampire), Power (the shadow's touch), Energy (the nightmare that feeds on sleepers); thieves are Darkness. Air shares theft its own way: the **swap** exchanges the same value (*"Exchange the Power of target creature and this creature."*); the **swindle** trades two different values unfairly (takes 1 Power, leaves 1 Energy). Neither creates anything.
 
-**Damage and −Health:** damage as in Destroy (Metal single target, Fire area, Earth and Air radiating). Fire's aging (questionable, see Destroy), Water's poison. Darkness's areas do both, depending on the card: −Health while inside (a curse) or damage over time (rot).
+**Damage and −Health:** damage as in Destroy (Metal single target, Fire area, Earth and Air radiating). Water's poison. Aging has no owner (§Assign when needed). Darkness's Shadow does both, depending on the card: −Health while inside (a curse) or damage over time (rot).
 
 **Health+ and healing:**
 - **Healers:** Light through magic, healing allies near a source. Water through drinks — potions and springs. Earth through food — slow and nourishing, feeding lasting growth (eating makes a creature bigger); drinks are Water and food is Earth, while plants and animals belong to every Element. Metal through medicine — it heals completely, but the patient has to rest: *"Field Surgeon. Creature 1/3/5. 2En: remove all damage from target creature you control within distance 1. Drain it fully."*
@@ -563,20 +562,11 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 ## For the Island pass
 
 - **Back to the trace (parked, decide later):** a temporary creature that returns to the Aether instead of the hand, and comes back by itself. *"2/3/7. On the Island: Haste; at end of turn, return this to the Aether. In the Aether: Countdown 4."* Unlike Water's back-to-hand creatures it needs no recast, and while away it sits on the Aether battlefield (the opponent can counter, freeze or delay it); each return is a new permanent, so it comes back without its damage. Owner open: **Light** (it owns flicker; the user leans this way, since coming and going is change, which Ice detests) or **Ice** (stasis in Future on a rhythm). Darkness was rejected: it doesn't own Future, and hiding the trace adds nothing when everyone saw the creature leave. Also a test case for `PLAN.md` Track A item 104 (Haste works on the Island, Countdown in the Aether).
-- **Jamming machines (open, owner undecided):** making an opponent's machines work badly instead of destroying them — their activated abilities cost more Energy for a while. *"Target Structure's activated abilities cost 1 more Energy until your next turn."* An important concept (user, 2026-12-03). Metal is a candidate (it can make machines dysfunctional, and jamming mirrors its own Conductor circuits); check whether it fits another Element better.
-- **Recharge (open, distribute at the end):** a spell that recharges a creature, so one that already acted can act again — strongest on the opponent's turn. *"Quick. Recharge 2 target creature."* Water was the first candidate but buffs through potions instead; decide whether and where to put it when looking at what every Element got.
-- **Draining walls (open):** a Structure that drains whoever stands next to it or passes it — the Structure form of the terrain surcharge. Metal makes entry harder through Structures, so it is a candidate.
-- **Imposing cost marks on enemies (open):** effects that change how an enemy pays (its next ability becomes commit or exhaust; it can't repeat an ability) — the marks themselves form an order (D176); this lever needs another look.
 - **Neutral traces (waits on `PLAN.md` Track A item 122; not needed now):** two Light ideas that may become available once the item is resolved. Neutral vigils: laws that belong to nobody, the Aether version of "laws only the opponent obeys". Release: *"Target trace becomes Neutral."*, a soft or partial counter.
-- **CH2, granting and removing abilities (open):** too early — it needs a list of keywords first.
-- **Keywords without a home (open):** keywords that came up with no Element yet. Untargetable — *"This can't be the target of your opponents' abilities."* (Magic's hexproof); a name is open (Shroud was a candidate for Shadow). A Light form came up: only while next to an ally (2026-12-13).
-- **Aging (open, needs a better home):** taken from Fire as questionable — Fire doesn't need it, and aging that goes on is slow, not Fire. Find the Element it fits.
 - **Mechanics that translate the board (options, not adopted):** like Earth's charge, using what a hex map offers. Kept as options; none looked fun enough to adopt right away (user, 2026-12-10). Ideas: flanking (Light, adopted 2026-12-13: §Light's recurring themes), phalanx (Metal: more Health per adjacent creature of yours), surrounded (Darkness: weaker or can't move with enemies on several sides), high ground (Air: attacking across Slices), deep raid (Fire: stronger the further from its own realm).
 - **Ice's shatter chain and ice sheets (ideas):** shattering as a chain reaction (a shattering creature damages or chills its neighbours, so Chilled becomes a combo built toward, not just slow attrition); ice sheets on the map that creatures slide on (stillness on the land; touches CH5, terrain). Proposal (Claude, 2026-12-09): *"Ice Sheet. Target terrain is icy for 2 turns. A creature that enters an icy terrain slides on: it moves one more hex in the same direction, without paying, until it reaches a terrain that isn't icy or can't move on."* Ice moves nothing itself, it takes away the ground's grip; combined with Air's pushes and the Island's edge (`PLAN.md` Track A item 113), an enemy slides off the map. "Can't move on" must cover a full hex, the edge and blockers.
 - **Sharpening Water (ideas):** patterns across zones (user, 2026-12-06): poison (Island poison; Mind soft junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether); Lure. A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Stealing cards, acting on the opponent's traces, conversion, erasing the Discard and transformation in the Mind and the Aether left Water (§Assign when needed). Water keeps soft junk and mill (user, 2026-12-17); mill is Water's alone (Air's Mind lets go of its own cards).
 - **Water's flood (option, user 2026-12-17):** Water summons on water terrain (§Summoning beyond the realm); water terrain is any terrain that can produce Water mana (as Camouflage reads it). Unlike every other anchor, Water's is on the map from the start and needs no setup, so Water's creatures stand in its own part of the map from the first turn; playtests show whether that is enough. If it isn't, a flood that does something of its own — the current: *"Flood 2. (Target terrain is water terrain for 2 turns. At the start of each turn, each creature there without Water moves 1 hex in a direction you choose now.)"* A flood adds Water mana to the terrain's own (not instead: color denial would be mana denial again, which is Fire's burning). Hiding on water needs nothing of Water's own: Camouflage covers it for every Element.
-- **Obstacles for every Element (open, brainstorm):** making entry harder or impossible stays open to all Elements, each with its own flavorful obstacles — not only Fire, Earth and Water (§Move).
-- **Fire's burning ground as an obstacle (open, design properly):** Fire still needs a way to change movement. Idea (user, 2026-12-10): burning ground can't be entered (capacity 0 in the Ground, as under obstacles), and whoever stands in it must flee at the start of the next turn. Details are hard — a creature surrounded by fire, flyers, who picks the hex to flee to.
 
 ## Assign when needed
 
@@ -592,3 +582,11 @@ Concepts without an owner (user, 2026-12-16). None is part of an Element's core 
 - **Erasing the opponent's Discard:** destroying cards in their Discard, forgetting what happened. Used to be assigned to Water (the river Lethe washes away what happened).
 - **Harmful junk:** junk cards that really hurt, by doing something bad while hidden or in the hand. Water's junk is soft junk (§The Mind); harmful junk would be another Element's (Darkness looks natural).
 - **Transformation in the Mind and the Aether:** transmute in the Mind (a card becomes another card, or changes Element or type) and a trace becoming a different trace in the Aether. Water owns transformation on the Island (an object replaced by another of the same type from a different card), shared with Fire and Air; transmute used to be marked as probably Water's.
+- **Jamming machines:** making an opponent's machines work badly instead of destroying them — their activated abilities cost more Energy for a while. *"Target Structure's activated abilities cost 1 more Energy until your next turn."* An important concept (user, 2026-12-03). Metal is a candidate (it can make machines dysfunctional, and jamming mirrors its own Conductor circuits).
+- **Recharge:** a spell that recharges a creature, so one that already acted can act again — strongest on the opponent's turn. *"Quick. Recharge 2 target creature."* Water was the first candidate but buffs through potions instead.
+- **Draining walls:** a Structure that drains whoever stands next to it or passes it — the Structure form of the terrain surcharge. Metal makes entry harder through Structures, so it is a candidate.
+- **Imposing cost marks on enemies:** effects that change how an enemy pays (its next ability becomes commit or exhaust; it can't repeat an ability) — the marks themselves form an order (D176).
+- **Granting and removing abilities (CH2):** it isn't clear yet which abilities the game will have; needs a list of keywords first (`PLAN.md` Track A item 39).
+- **Untargetable:** *"This can't be the target of your opponents' abilities."* (Magic's hexproof); a name is open (Shroud was a candidate for Shadow). A Light form came up: only while next to an ally (2026-12-13).
+- **Aging:** a one-shot loss of Health, *"Target creature ages: it gets −3 Health."* Taken from Fire as questionable — Fire doesn't need it, and aging that goes on is slow, not Fire.
+- **Obstacles for every Element:** making entry harder or impossible, each Element with its own flavorful obstacles (§Move). Earth has its own (mire, Quicksand, walls). Fire's burning ground (user, 2026-12-10): it can't be entered (capacity 0 in the Ground), and whoever stands in it must flee at the start of the next turn. Details are hard — a creature surrounded by fire, flyers, who picks the hex to flee to.

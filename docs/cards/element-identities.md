@@ -1,8 +1,8 @@
 # Element Identities — Brainstorm
 
-*Not rules. The high-level identities of the eight Elements (`PLAN.md` Track C item 1): started as Claude's take, then worked through with the user pair by pair against the user's earlier notes. What was left over from those notes (card ideas, mid-level material) is in `idea-backlog.md`; the mid-level pass is in `mid-level.md`. Still open in item 1: the rest of the mid-level pass and Structures as horizontal cycles.*
+*Not rules. The high-level identities of the eight Elements: started as Claude's take, then worked through with the user pair by pair against the user's earlier notes. What was left over from those notes (card ideas, mid-level material) is in `idea-backlog.md`; the mid-level pass is in `mid-level.md`. Still open in item 1: the rest of the mid-level pass and Structures as horizontal cycles.*
 
-**Structures:** no Structure kind per Element. Structures come in Element-spanning cycles (a shrine, a school, a workshop or barracks… for each Element), and each Element's member works its own way along its axis. Details in `PLAN.md` Track C item 1.
+**Structures:** no Structure kind per Element. Structures come in Element-spanning cycles (a shrine, a school, a workshop or barracks… for each Element), and each Element's member works its own way along its axis. Details in `PLAN.md` Track C item 123.
 
 **Status:** High level agreed with the user · **Date:** 2026-11-10
 
@@ -31,7 +31,7 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 - **Leading:** banners lead the host, laws set rules for everyone, and Light judges: it has the true counter (`mid-level.md` §The Aether). Judging is part of leading: a creature that attacked can be felled (Judgement) or sentenced to a duty (Penance), always after the deed.
 - **Acting on what is revealed:** Light's cards act on revealed cards, its own or the opponent's, in any section (cast one from the Library or Discard, pay less, grow stronger); only a card that says so allows it, there is no general permission. Light reveals its own cards on purpose. The mirror of Darkness's hidden hand.
 - **Revealing:** turns deduced values into certain ones, anywhere — on the board, in the Root, cards, traces: reveals the Root, collapses Pretends and Mimics, shows a trace's true content, and makes a card that went anonymous after an unseen draw known again.
-- **Winning creatures over:** Light convinces with the truth. It recruits Neutral creatures, frees enemies from their controller so they turn Neutral (a card may set a condition, such as the creature being damaged), and wins back deserters (Darkness only severs). On the control axis (`PLAN.md` Track C item 1) Light moves creatures up by any number of steps as far as neutral ally, but reaches "you control it" only from neutral ally: every creature Light controls was an ally first. Jumping an indifferent or hostile creature straight to your control skips the convincing — that's compulsion, not Light. Allies are Light's strength: they fight for it without draining its resources, are predictable, and show its growing following on the board; taking the last step is a separate, deliberate choice.
+- **Winning creatures over:** Light convinces with the truth. It recruits Neutral creatures, frees enemies from their controller so they turn Neutral (a card may set a condition, such as the creature being damaged), and wins back deserters (Darkness only severs). On the control axis (`idea-backlog.md` §The control axis) Light moves creatures up by any number of steps as far as neutral ally, but reaches "you control it" only from neutral ally: every creature Light controls was an ally first. Jumping an indifferent or hostile creature straight to your control skips the convincing — that's compulsion, not Light. Allies are Light's strength: they fight for it without draining its resources, are predictable, and show its growing following on the board; taking the last step is a separate, deliberate choice.
 - **Neutral actors:** Light has a general advantage with Neutral permanents. It creates Neutral actors whose Behavior favours Light — powerful early and cheap, since the opponent knows what they'll do — and existing Neutrals lean toward it (e.g. they don't attack Light creatures). Usable often because it isn't broken, unlike taking control.
 - **Restoring the true self:** cleanses a creature back to its printed stats, or flickers it, which also sends it back as what it really is.
 - **Banners:** Light's Item kind. Clearly visible to everyone, a banner affects all Units in an area around it that follow it. Unlike Fire's musical instruments it needs no Energy, and its effect lasts as long as its conditions hold.
@@ -115,9 +115,6 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 **Deck picture (suggestion, 2026-12-14):** Metal is deep enough; not every direction is listed. Starter — *equipment midrange*: solid creatures carrying weapons and armor, winning with fewer but better-equipped fighters. Larger directions: *the rollerblade dwarfs* (above) and *the construct factory* (`PLAN.md` Track C item 108).
 
 **Scenario idea — the Metal campaign** (from the user's Metal story): it starts with a standard deck of creatures and a few typical Metal spells. Against opponents with better creatures one-on-one, ever better armoury spells become necessary (maybe made better by Hero abilities, so a spell levels up — another way to individualise Heroes). Then opponents with mass removal arrive and the starting deck trades badly, so buildings come in: slower, but they win on card advantage. As pressure on the buildings grows, the hero discovers electricity and starts using removal and removal buildings to hold out until the card advantage wins. Last comes an opponent whose onslaught never lets up and who is very hard to beat in their own realm, so a combo must do it: a modest electric tower (short range, lots of damage, ideally an X spell) whose range other cards keep extending (e.g. a creature: "when this enters, target long-range weapon you control in your realm gains 1 distance") until the enemy Hero is in reach — and the combo must be protected on the board against the onslaught.
-
-**To think about:**
-- **Bridging the bond network:** Metal Structures keep a path working where it would otherwise be broken (the opposite of Knotting). Unclear when it would matter, since a bond can only extend the network anyway.
 
 ## Earth
 
@@ -215,8 +212,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **Larger direction — control:** Ice doesn't counter, it delays traces (the dam taxes the opponent's); it doesn't kill right away, it slows creatures and shatters them later. It lets the opponent act, then makes them slow and brittle — not Magic's blue, which says "no".
 
 **To think about:**
-- **The hero** (not thought through yet): one creature made very strong (Magic calls this Voltron): buff it, then preserve it, so buffs stay and debuffs can't land; a wight brings it back as it was. It needs protection (untargetable, `mid-level.md` open list: keywords without a home; "encased in ice" fits). Ice has no growth, so it may be a two-Element deck (Metal's equipment or Earth's growth builds, Ice keeps).
-- **Defensive bulwarks:** ice walls that melt after a while, as Ice's take on walls (Earth's in this draft). Part of the open terrain question.
+- **The hero** (not thought through yet): one creature made very strong (Magic calls this Voltron): buff it, then preserve it, so buffs stay and debuffs can't land; a wight brings it back as it was. It needs protection (untargetable, `mid-level.md` §Assign when needed; "encased in ice" fits). Ice has no growth, so it may be a two-Element deck (Metal's equipment or Earth's growth builds, Ice keeps).
 
 ## Water
 

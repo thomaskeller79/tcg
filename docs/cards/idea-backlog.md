@@ -1,6 +1,6 @@
 # Idea Backlog
 
-*Not rules, not decided. Card ideas and mid-level material from the user's early notes, left over after the Element identities were worked out (`element-identities.md`, `PLAN.md` Track C item 1) — translated to English and current terms (Energy, Health, Power, Root, fell, Island). An Element named next to an idea is what the notes suggested, not an assignment. Use it when designing the mid level and the first cards; delete entries as they're used or rejected.*
+*Not rules, not decided. Card ideas and mid-level material from the user's early notes, left over after the Element identities were worked out (`element-identities.md`) — translated to English and current terms (Energy, Health, Power, Root, fell, Island). An Element named next to an idea is what the notes suggested, not an assignment. Use it when designing the mid level and the first cards; delete entries as they're used or rejected.*
 
 **Status:** Backlog · **Date:** 2026-11-10
 
@@ -8,7 +8,7 @@
 
 ## Mid-level mechanics
 
-Core mechanics every Element needs in its own way (`PLAN.md` Track C item 1).
+Core mechanics every Element needs in its own way.
 
 ### Cantrips
 - For Items (Metal: "When you cast this Item, draw a card.") and for Structures (Earth, the same with Structures). The rest of card draw and the opponent's hand is placed in `mid-level.md` §The Mind.
@@ -20,7 +20,7 @@ Core mechanics every Element needs in its own way (`PLAN.md` Track C item 1).
 - **Open question — who does mass removal?** Earth fits spot removal with "destroy" (it returns to the earth), but not mass removal. Damage splits into Fire (mass: everything in an area or on one terrain) and Metal (one target); can destroy be split the same way? If it should be a neighbour of Earth, it would have to be Darkness.
 
 ### The control axis
-Light's and Darkness's ways are settled (`PLAN.md` Track C item 1); these are the notes' card texts:
+"Take control" is not one effect but a move along five states (2026-11-10): you ↔ neutral ally ↔ neutral ↔ neutral enemy ↔ opponent. The neutral states are Neutral with a Behavior positive toward you, indifferent, or negative toward you; an effect's cost sets how many states it jumps. Each Element's current way: `mid-level.md` §Change, Control. The notes' card texts:
 - **Dominate:** "Gain control of target opposing creature." **Convert:** the same, as Light's conviction (direct control is open).
 - **Sever:** "Target creature becomes Neutral. It becomes Aggressive toward its previous controller."
 - **Claim / Recruit:** "Gain control of target Neutral creature."
