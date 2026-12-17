@@ -37,7 +37,7 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 - **Banners:** Light's Item kind. Clearly visible to everyone, a banner affects all Units in an area around it that follow it. Unlike Fire's musical instruments it needs no Energy, and its effect lasts as long as its conditions hold.
 - **The dead return as Neutral spirits** with a will and an agenda of their own: avenging their death, naming their killer. Light doesn't resurrect; it wins a spirit over like any Neutral, ally first. Air's spirits are the Champion's; Light's are their own. Light also answers what was made from the dead: a raised, assembled or transformed creature isn't its true self, so Light releases it (a raised creature goes back to a Remnant, a construct falls apart into its parts).
 
-**Creatures: guardians and leaders.** Few, and they stand in front of the Neutral and won-over creatures that make up most of Light's army. Defending is their job, often with Defender. Transcendental: at the start of its controller's turn, all damage is removed from it — they take hits on the opponent's turn and are whole again on yours. Medium Health (enough to hold one turn), low to medium Power, medium Energy, mostly spent defending. Some fly (Air is the neighbour).
+**Creatures: a host, guardians and leaders.** In the banner host, many small creatures; in the free host, Neutral allies and freed enemies take their place, and a few guardians stand in front of them. Defending is the guardians' job, often with Defender. Transcendental: at the start of its controller's turn, all damage is removed from it — they take hits on the opponent's turn and are whole again on yours. Medium Health (enough to hold one turn), low to medium Power, medium Energy, mostly spent defending. Some fly (Air is the neighbour).
 
 **Weaknesses:** burst — a focused attack or Fire's area damage in one turn kills a guardian outright, while slow attrition does nothing until it outpaces the reset; predictable (its Neutral allies' Behavior is known, and its creatures are what they appear to be); poor in the Root.
 
@@ -49,7 +49,7 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 
 **Deck idea — the open hand** (user, 2026-11-23): Light announces its plan, then proves it right. It reveals its own cards, and revealed cards get stronger (*"This costs 1 less while it's revealed."*; *"Reveal the top 3 cards of your Library. They stay revealed. You may cast revealed cards from your Library."*); it puts open prophecies into Future that pay off if they come true (*"If you have an allied creature with Power 4 or more, draw 2 cards. Countdown 2."*), and its selection and revealing make them accurate. The opponent sees everything and must break the prophecy or stop the revealed threats: Light wins by being right, not by hiding — the mirror of Darkness's hidden hand. Details in `mid-level.md`.
 
-**Deck picture (suggestion, 2026-12-13):** how Light's decks start and grow. The creature paragraph above still says "few guardians"; that is aligned in the final write-up of the mid-level pass.
+**Deck picture (suggestion, 2026-12-13):** how Light's decks start and grow.
 - **Starter — the banner host:** weenie, leaning midrange. Many small creatures, summoned next to allies, so the army grows out of where it already stands. Banners and Structures such as the Lighthouse give allies in their area Energy, Health or healing, and flanking rewards fighting side by side. Every bonus says "ally", so Neutral allies fit in from the start. The opponent must break the banner or the formation. Weak against area damage and against what breaks formations (Air's push, Water's Lure).
 - **Smaller variations:** *the lawgiver* — laws on top of the host (Law of Peace protects the banner Structures, Curfew taxes the opponent's turn); *the field hospital* — fewer banners, more healing, a slower host that wins by attrition; *the crowd* — Crowd hides what joins the host and which member a buff changed.
 - **Larger direction — the free host:** cheap Neutral allies and freed enemies take the place of Light's own creatures, so removal and building the army become one act. Since Light's cards count allies like own creatures and its limits don't count them, Neutral allies become better than own creatures. It leads to the combo deck, laws only the opponent obeys (above).
@@ -88,9 +88,6 @@ Each opposite pair argues about one thing, and each axis is something Leyline al
 - **Open — power level:** Fire has no damage aimed straight at the Champion. Its reach is the push, Burning where the Champion stands, forcing it to move, and scorching its mana. Whether that's enough is a playtest question (Champion Energy, the cost of moving, how wide and fast the fire spreads).
 
 The look-alike elementals moved to Water, which owns deceit (a starter deck should show what its Element is strongest at). Fire keeps its own disguise as a card-level example: a Mimic on a creature's Summon trace, so it wears off when the trace fades, and burning that trace for a burst gives the disguise up.
-
-**To think about:**
-- **Burning the opponent's terrain:** scorching enemy ground, not just its own. Part of the open question of how terrain transformation should work at all.
 
 ## Metal
 
@@ -141,7 +138,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 
 **How a game goes:** a slow siege. Each turn the front moves a few hexes, the enemy realm shrinks, and in the end the Champion stands alone on a small island of its own land — and something breaks out of the ground beside it.
 
-**Deck idea — the siege:** bonds extra terrain early, extends its realm into the opponent's, and plays expensive, powerful creatures. To refine: as it stands it's a typical ramp deck from other games (Magic's green); it should become clearly different from that. One way (2026-11-26): map shaping — Earth makes moving harder (mire, Quicksand, walls), so the enemy must cross Earth's land, where Earth is strong and its strikes start.
+**Deck idea — the siege:** bonds extra terrain early, extends its realm into the opponent's, and plays expensive, powerful creatures. Different from Magic's green through map shaping (2026-11-26): Earth makes moving harder (mire, Quicksand, walls), so the enemy must cross Earth's land, where Earth is strong and its strikes start.
 
 **Deck idea — the growing hand** (user, 2026-11-23): Earth's cards grow while held, and the shape of the hand decides how. Growers are the payoff; growing may be free, or have a price like this one: *"2 mana 2/2/6. At the start of your turn, if this is the first card in your hand, you may increase its mana cost by 1; if you do, it gets +1 Power and +2 Health."* Other conditions: the 7th or later card in the hand, coming right after a creature card. Cards that reorder the hand set them up, conjure fills the hand, and ramp pays for what the cards grow into, which is why the plan is Earth's. The weakness comes with it: forced discard (Darkness) and stealing (Water) hurt a deck that holds cards. The opponent sees the hand's size, but not its order or what has grown. To test: many "may" choices each turn get slow (one choice for the whole hand may be better), and whether ramp keeps up with the growing costs. Details in `mid-level.md` §The Mind.
 
@@ -154,7 +151,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 **Feel:** "You can come into my land. You just won't like how it feels to stand there."
 
 **To think about:**
-- **Changing what a terrain is:** turning terrain into another kind, healing scorched ground, earthquakes shifting hexes. Part of the open terrain question.
+- **Changing what a terrain is:** turning terrain into another kind, healing scorched ground, earthquakes shifting hexes (the Rift, `PLAN.md` Track A item 119). Part of the open terrain question.
 ## Darkness
 
 *Between Earth and Ice; opposite Light.*
@@ -162,7 +159,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 **Philosophy: until it's seen, it can be anything.** Not evil in itself, though at home in the frightening: an army nobody can count. It values possibility and privacy: what isn't known can't be held against you. Light wants every question answered; Darkness wants every question kept open.
 
 **Identity: keeps things unobserved.** Darkness doesn't make the opponent believe something false (deceit is Water's); it makes them observe nothing at all.
-- **Areas of darkness:** covers hexes so nothing inside is observed — a group under it moves as one trace (D171), and what the opponent sees of that is D172: nothing, unless it sees a mover or a destination. Darkness hides a place. Inside, the opponent only has deductions.
+- **Shadow:** covers hexes so nothing inside is observed — a group under it moves as one trace (D171), and what the opponent sees of that is D172: nothing, unless it sees a mover or a destination. Darkness hides a place. Inside, the opponent only has deductions.
 - **Hidden traces:** the opponent observes a Darkness trace but not its content, either directly or because it's cast under a cloud of darkness (a physical trace whose objects nobody observes stays unseen, D172). Needed to make everything else here work.
 - **Hidden marks** (working name): effects Darkness puts on any permanent, whoever controls it, that help or hurt — and that the opponent doesn't even know exist. No false belief, no observation at all. A weaker relative: observing everything an enemy creature observes, without taking control of it.
 - **Breaking knowledge:** makes known cards anonymous again and pushes beliefs from certain back to deduced. It doesn't destroy what the opponent knows; it makes it unreliable.
@@ -171,7 +168,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 - **Tomes:** Darkness's Item kind. A reusable machine that grants abilities: whoever reads it learns what it holds — knowledge comes from books. What a creature learned can stay hidden, so a plain soldier suddenly knows something. Balanced the usual ways (the reading costs Energy or mana, limited uses), a pact is not needed. (Sigils, marks on a creature that grant abilities, were considered and don't fit: knowledge leaves no visible marks. Maybe for another Element.)
 - **The dead: secrets and spies.** Bodies lie where it's dark. Under the cloud the opponent doesn't learn what fell, or whether anything did, and Remnants in darkness can't be told apart. The dead still know things: Darkness questions them or writes what they could do into a Tome. A Remnant can haunt its killer as a nightmare (a hidden mark that leaks or breaks the killer's knowledge), or feed carrion birds and shades that become the army's watchers. Not zombies: an army of the dead isn't Darkness's.
 
-**Creatures: an army of specialists.** Plain soldiers in different sizes, plus roles: unseen hunters (stronger while unobserved, the strike force), cloud carriers (take an area of darkness with them as they move, the backbone), watchers (scouts, invisible or seeing through enemy eyes), mark planters (put hidden marks on what they touch). Stats vary by role.
+**Creatures: an army of specialists.** Plain soldiers in different sizes, plus roles: unseen hunters (stronger while unobserved, the strike force), cloud carriers (take a Shadow with them as they move, the backbone), watchers (scouts, invisible or seeing through enemy eyes), mark planters (put hidden marks on what they touch). Stats vary by role.
 
 **Weaknesses:** clear the cloud or kill its carriers and the army stands exposed — Light reveals, Air clears space; once observed it's an ordinary army the opponent can finally count; hidden marks do nothing until they matter.
 
@@ -179,7 +176,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 
 **Feel:** "You think you know what's in that cloud. Do you want to bet your Champion on it?"
 
-**Deck idea — the army under the cloud:** cloud carriers at the core, moving an area of darkness across the board with the army inside it — soldiers, hunters, watchers and mark planters the opponent can't count or tell apart until they strike.
+**Deck idea — the army under the cloud:** cloud carriers at the core, moving a Shadow across the board with the army inside it — soldiers, hunters, watchers and mark planters the opponent can't count or tell apart until they strike.
 
 **Deck picture (user, 2026-12-16):** how Darkness's decks start and grow.
 - **Starter — the Shadow army (above):** midrange. Cloud carriers move Shadow across the board with the army inside it, and hunters strike while unobserved. The opponent must clear the Shadow, kill its carriers, or guess.
@@ -255,9 +252,7 @@ The look-alike elementals moved to Water, which owns deceit (a starter deck shou
 **Scenario idea — the delta** (from the user's Water story): the hero lives in a river delta (merfolk or naga) whose river yields ever less food. Part 1: a much stronger Water people upriver takes more and more fish; the hero wants revenge but their tribe is too weak, so they seek allies among the delta's other tribes, each joining once the hero does a task for it — e.g. a single scenario where the hero may only have spells in their deck and must defeat one creature. Everything happens in water-rich land, so Water creatures' drawbacks away from water don't matter yet. Part 2: with allies (Companions?) won, the war upriver begins; the first non-water terrain limits movement, but a big river still links the key places, and the hero must use poison creatures well to beat stronger enemies. It turns out that people only gathers food for a still mightier, non-water empire that kidnapped the princess (?). Part 3, the finale: most terrain is no longer water; it may open with defending against an attack, then turn to the offensive.
 
 **To think about:**
-- **Hidden under the surface:** Water Units unseen on water hexes until they attack, which would make the lure-and-poison ambush work. Physical hiding in terrain, like Earth's in the Root. Camouflage covers hiding in terrain for every Element (`mid-level.md` §Water's flood).
 - **Tied to water:** Water Units strong in and near water, slow or weak away from it.
-- **Accumulation:** building up resources over turns (pools, ramp) and releasing them later.
 
 Abilities tied to the terrain a Unit stands on (bonuses or transforming terrain) still need to prove they're fun and work; Magic's experience with such mechanics suggests it isn't simple.
 

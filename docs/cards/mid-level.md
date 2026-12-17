@@ -88,7 +88,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 - **Recursion with Countdown:** what was played comes back, slowly and once. *"Choose 2 permanent cards in your Discard that aren't the source of a permanent on the Island. They gain 'Mana cost: cast this from your Discard, then destroy this.' and 'Countdown 4.'"*
 - **Delayed draw:** later, but more. *"Draw 3 cards. Countdown 4."*
 - **Lock:** freezing thoughts — a card can't be cast for a while.
-- **Tax:** the opponent's cards cost more. With counter and lock, Ice risks being no fun to play against; handled in card design (e.g. tax mostly from permanents the opponent can remove), not by taking tools away.
+- **Tax:** the opponent's cards cost more. With lock and delay, Ice risks being no fun to play against; handled in card design (e.g. tax mostly from permanents the opponent can remove), not by taking tools away.
 - **Reading the opponent's Discard:** their hidden past.
 
 **Water — flow, poison and forgetting.**
@@ -312,7 +312,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Summoning beyond the realm** (by default a Champion summons onto a bonded terrain in its own realm, D20; user, 2026-12-10): widening gives each Element a distinct feel through its own anchor. Every anchor can be seen and answered, so defense stays possible — "anywhere" is too strong. All options stay open; design sorts them out.
 - **Light:** next to an ally (a Unit carrying its banner).
-- **Darkness:** in its areas of darkness.
+- **Darkness:** in its Shadow.
 - **Water:** on water terrain — already on the map from the start (open list: Water's flood).
 - **Fire:** on burning or scorched terrain — its creatures rise from the fires it set, often in enemy territory.
 - **Earth:** next to its runes. A rune doubles as a hidden trap and a landing spot, carried out by a creature: *"Exhausting Rune. Item. Hidden. If this is unequipped and a creature not controlled by this Item's last controller enters its location, fully drain that creature and destroy this. This Item's last controller may summon Earth creatures within distance 1 of this."* The one hidden anchor, answered by stepping on it. Rules gap: a loose Item has no parent and no usable ability (`ancestry.md`), so runes need a parent while they lie on a hex — Items pass (`PLAN.md` Track C item 107).
@@ -347,7 +347,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 **Stopping a creature** (three neighbours):
 - **Earth — turn to stone** (user, 2026-12-17): it can't be damaged and can't act, which protects as much as it stops — on an enemy it buys time and lets slow creatures catch up; on its own creature it protects. *"As long as this is in Past, target creature can't be damaged and its Energy becomes 0."* It ends when the trace fades from Past. A stoned creature that gains Chilled shatters (Chilled 1 is at least Energy 0).
 - **Darkness — sleep:** it can't act.
-- **Ice — freeze:** it can't act; damage shatters it, and it is destroyed.
+- **Ice — Chilled:** slows it every turn, and shatters it once Chilled reaches its Energy (Chilled X, below).
 
 **Taking control:**
 - **Light — free:** the creature becomes Neutral and allied with Light's controller (a card may set a condition, such as the creature being damaged). See §Change, Control.
@@ -451,7 +451,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 - **Fire:** hidden one-shot abilities, spent once and gone. A Mimic on a creature's Summon trace is an exception (`element-identities.md`). Option: smoke, a short-lived hidden area.
 - **Metal:** traps, hidden on a hex and set off by entering. Option: dummies, constructs that look like Units. Hidden modules: `PLAN.md` Track C item 108.
 - **Earth:** strongest in the Root; runes, possibly hidden. No deceit: Earth is honest.
-- **Darkness:** areas of darkness, hidden traces, hidden marks, a hidden army, uncounted dead; lasting hidden abilities (like its Tomes). No deceit, by identity.
+- **Darkness:** Shadow, hidden traces, hidden marks, a hidden army, uncounted dead; lasting hidden abilities (like its Tomes). No deceit, by identity.
 - **Ice:** hides that something changed — its effects carry a cheap *Pretend: no effect*, so the board looks unchanged while it isn't. Snowfall that freezes the opponent's view: `PLAN.md` Track D item 109.
 - **Water:** Mimics, strongest (look-alike spirits); strongest at Pretend. Hiding under the surface isn't needed: its biters can look harmless instead.
 - **Air:** the mirage — a real creature and its illusions appear together, and the opponent doesn't know which is real. Fog left out: shared by Air and Water.
