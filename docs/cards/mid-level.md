@@ -40,7 +40,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Earth** | Conjure (with Metal); copying cards in hand; hand order; hand size; tutor for its big creatures and Structures | — | Strong at improving cards in hand; in the Aether: rooted traces in Pending |
 | **Darkness** | Plain draw | Forced discard, you pick | Curse (probably); looks alone and unobserved; hides |
 | **Ice** | Recursion with Countdown; delayed draw | Tax; lock | Reads the opponent's Discard |
-| **Water** | Quick recursion | Mill (with Air); junk; meddling with the Library (tentative) | — |
+| **Water** | Quick recursion | Mill (with Air); soft junk; meddling with the Library (tentative) | — |
 | **Air** | Draw then discard (loot, filter); put back, on the bottom | Mill (with Water) | Discount |
 | **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove; Pretend |
 
@@ -94,7 +94,7 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 **Water — flow, poison and forgetting.**
 - **Quick recursion:** no Countdown, it keeps flowing. *"Return target card from your Discard to your hand."*
 - **Mill** (shared with Air): constant dripping wears the Library down; a milled card is unknown even to its owner.
-- **Junk:** poison in the Library — bad cards created in the opponent's Mind, possibly looking like real cards until drawn.
+- **Soft junk:** poison in the Library — useless cards created in the opponent's Mind, possibly looking like real cards until drawn. They hurt only by being dead cards: one doesn't matter, many do. A weaker forced discard: instead of losing a card, the opponent draws a useless one (user, 2026-12-17).
 - **Meddling with the opponent's Library** (tentative): putting their best card on the bottom.
 
 **Air — letting go.**
@@ -314,7 +314,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 **Summoning beyond the realm** (by default a Champion summons onto a bonded terrain in its own realm, D20; user, 2026-12-10): widening gives each Element a distinct feel through its own anchor. Every anchor can be seen and answered, so defense stays possible — "anywhere" is too strong. All options stay open; design sorts them out.
 - **Light:** next to an ally (a Unit carrying its banner).
 - **Darkness:** in its areas of darkness.
-- **Water:** on water terrain (open list: Water's package).
+- **Water:** on water terrain — already on the map from the start (open list: Water's flood).
 - **Fire:** on burning or scorched terrain — its creatures rise from the fires it set, often in enemy territory.
 - **Earth:** next to its runes. A rune doubles as a hidden trap and a landing spot, carried out by a creature: *"Exhausting Rune. Item. Hidden. If this is unequipped and a creature not controlled by this Item's last controller enters its location, fully drain that creature and destroy this. This Item's last controller may summon Earth creatures within distance 1 of this."* The one hidden anchor, answered by stepping on it. Rules gap: a loose Item has no parent and no usable ability (`ancestry.md`), so runes need a parent while they lie on a hex — Items pass (`PLAN.md` Track C item 107).
 - **Ice:** arriving late — anywhere, but the creature waits as a trace in Future (Countdown about 2) and everyone sees where it will land; or onto any location targeted by one of its own traces in Future, so a held spell becomes a landing spot. Needs work.
@@ -330,7 +330,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Companions:** every Element. They are for Leyline what planeswalkers are for Magic — iconic personalities that show up often, powerful and special, maybe with their own leveling between games (progression, later). Power level is decided case by case.
 
-**Water and ice terrain:** cards that only work there are parasitic (Magic's Waterhome) and probably no fun. Effects that use water without depending on it, such as flooding a terrain, are fine. Water terrain is any terrain that can produce Water mana (as Camouflage reads it); Water's summoning anchor and its hidden creatures build on it (open list: Water's package).
+**Water and ice terrain:** cards that only work there are parasitic (Magic's Waterhome) and probably no fun. Effects that use water without depending on it, such as flooding a terrain, are fine. Water terrain is any terrain that can produce Water mana (as Camouflage reads it); Water's summoning anchor builds on it, and so would a flood (open list: Water's flood).
 
 ### Destroy
 
@@ -353,7 +353,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 **Taking control** (always with a drawback):
 - **Light — free:** the creature becomes Neutral and allied with Light's controller (a card may set a condition, such as the creature being damaged). See §Change, Control.
 - **Fire — possession:** temporary and aimed; Fire borrows the creature for a turn.
-- **Water — charm:** bound to a permanent, such as a siren; exactly how it works is open.
+- **Water — lure:** the creature becomes Neutral and walks where Water wants, then returns (§Move, Luring).
 - **Air — exchange:** a creature for a creature, nothing created.
 - Darkness gives up domination and keeps sever.
 
@@ -373,7 +373,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 | Earth | turn to stone |
 | Darkness | assassins; sleep; asymmetric edict |
 | Ice | freeze and shatter |
-| Water | poison; charm |
+| Water | poison; lure |
 | Air | strangle; exchange; Airbend; bounce |
 
 **Bounce** (back to its controller's hand): Air bounces enemies; Water shares the ground through its own creatures returning to the hand.
@@ -408,11 +408,14 @@ The structure of the Aether matters: which traces wait together, and where. Open
 
 **Air's relocation as power** (user, 2026-12-06): Fire kills; Air displaces, fast and cheap. No special collision rule: displacement turns into damage through what the board already offers — the Island's edge (a creature that falls off is destroyed, `PLAN.md` Track A item 113), terrain that hurts a unit entering it, creatures that strike an enemy entering their location (not mainly Air's), and Air's own fighters, toward which it pushes enemies. **Gathering damage** (see Health+ and healing) is a deck theme: deal a little damage to many creatures, then gather it to fell a few.
 
-**Luring:** Water doesn't pull, it makes the enemy walk where Water wants — for example into one poison hit. Modelled by activating the enemy's own Move abilities (D174):
+**Luring** (user, 2026-12-17): Water doesn't pull, it makes the enemy walk where Water wants — for example into one poison hit. The creature becomes Neutral with a Behavior that walks it there, so nobody has to steer it:
+*"Lure target creature to target terrain. (It becomes Neutral and moves toward that terrain. When it gets there, it's drained and returns to its controller. It also returns at the end of its controller's next turn.)"*
+It arrives drained, so it does nothing on the turn it comes back. The Behavior needs an exact definition, including whether it only moves or also fights on the way (`PLAN.md` Track A item 115). A lured creature isn't an ally: ally would be a Behavior of its own (item 112).
+**Fallback,** if the Neutral version doesn't work — the same Lure by activating the enemy's own Move abilities (D174):
 *"Lure target creature to target terrain. (Its controller may not activate its activated abilities. You may use its Move abilities; each must end closer to that terrain. It loses Lure after the third Move, when it's attacked, or at end of its controller's turn.)"*
-The lurer casts it on their own turn and walks the creature in the opponent's main phase. Strictly better than drain, which is accepted. **A moth to a light** is an unused reading for Light worth coming back to.
+The lurer casts it on their own turn and walks the creature in the opponent's Action phase. Strictly better than drain, which is accepted. **A moth to a light** is an unused reading for Light worth coming back to.
 
-**Activating an opponent's permanent's abilities** is open to every Element, except Move abilities (Water's Lure) and Neutral permanents' abilities (Light).
+**Activating an opponent's permanent's abilities** is open to every Element, except Move abilities (Water's Lure, in its fallback form) and Neutral permanents' abilities (Light).
 
 **Between Slices:** only Flying and Subterranean for now; more abilities if we miss them.
 
@@ -530,11 +533,11 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Taking:**
   - **Fire** possesses (user, 2026-12-16): it borrows a creature for a turn, aimed — now or never. *"You control target creature this turn. It gains Haste."* It combines with Fire's felling (borrow, attack, then fell it for mana). Frenzy is Fire's wild form of the same: Fire then borrows either aimed or wild.
   - **Air** **exchanges control** — the swap again, creating nothing: *"Exchange control of target creature you control and target creature within distance 2."*
-  - **Water** charms (control bound to the charmer: *"Siren. As long as this is on the Island, you control target creature within distance 2."*); exactly how the charm works is open. Lure only steers movement.
+  - **Water** lures (§Move, Luring): the creature becomes Neutral and walks to the terrain Water chose, then returns to its controller. Water takes no control.
   - **Darkness** takes no creatures: fear doesn't hold a mind, so it gave up domination.
   - Other theft (equipped Items, cards, traces, a true control spell) has no owner yet: §Assign when needed.
-- **Restoring:** **Light** returns a permanent to its owner, ending a charm, an exchange or a theft — order restored, like the lawgiver. *"Target permanent returns to its owner's control."*
-- **Nobody takes a creature for good without a drawback:** possession runs out, a charm hangs on the charmer, an exchange gives one back, freed creatures belong to no one.
+- **Restoring:** **Light** returns a permanent to its owner, ending a lure, an exchange or a theft — order restored, like the lawgiver. *"Target permanent returns to its owner's control."*
+- **Nobody takes a creature for good without a drawback:** possession runs out, a lure ends on arrival or after a turn, an exchange gives one back, freed creatures belong to no one.
 - **Earth** gets its share through terrain: a Structure belongs to whoever has bonded the terrain under it (CH5). **Metal** gets nothing (Structures follow the terrain, constructs alone are too narrow); **Ice** gets nothing (keeping control under preservation is too narrow). Giving away stays dropped, as in the Mind.
 
 **Terrain and mana** (user, 2026-12-09):
@@ -542,7 +545,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Wildfire (Fire, evergreen; user 2026-12-14):** Fire's fire walks across the map as a front. *Burning X* is a keyword on a terrain: each Unit there is dealt 1 damage at the beginning of its controller's turn; once per round X drops by 1, and at Burning 1 the keyword goes and the terrain is scorched. These triggers need no choice, so they happen whoever controls the terrain. *Spreading* is the caster's trace in Future, which comes back each turn and picks the next terrain: an ability granted to the terrain would be the terrain's controller's (D174), who would steer the fire away. Only the head spreads, so the fire is a front with a cooling tail, not a blaze that doubles each turn. *"Wildfire. Target terrain gains Burning 3. Afterwards, Countdown 1: a terrain next to the last one this burned gains Burning 3. Repeat twice."* The fire stops by itself: the trace has a fixed number of steps, and each terrain burns out and then grows back; the opponent can stop the front early by answering the trace. A trace that walks is one way to spread fire, not the only one (user, 2026-12-14); another is a lasting trace in Past whose ability spreads it for mana — *"4 mana: Target terrain gains Burning 3. 2 mana: Target terrain next to a terrain with Burning gains Burning 3. Activate only while this trace is in Past."* (traces' activated abilities: `PLAN.md` Track A item 104). The scorched ground behind the front is Fire's: it summons there (§Create) and the opponent's mana stops there (above). Details open.
 - **Earthquakes (Earth):** *"Rift. Exchange target terrain in your realm with an adjacent terrain. Permanents on them move with them."* It reshapes the network — a distant terrain moves into connection, an enemy's path is cut, an enemy standing there is dragged along. Terrain doesn't move today: `PLAN.md` Track A item 119.
 - **Ice** drops the knot: freezing ground that pauses bonds would be mana denial on top of Ice's control. Ice sheets: open list (Ice's shatter chain and ice sheets).
-- **Water:** water terrain is any terrain that can produce Water mana; flood, hiding and summoning on water: open list (Water's package).
+- **Water:** water terrain is any terrain that can produce Water mana; Water summons on it; a flood is an option (open list: Water's flood).
 - **Obstacles** stay open to every Element (open list). Structure ↔ terrain is dropped. Light, Darkness, Metal and Air have no share in terrain — fine (Air is free of the network).
 
 **Mana generation** — Earth the strongest, not the only one:
@@ -573,8 +576,8 @@ The lurer casts it on their own turn and walks the creature in the opponent's ma
 - **Mechanics that translate the board (options, not adopted):** like Earth's charge, using what a hex map offers. Kept as options; none looked fun enough to adopt right away (user, 2026-12-10). Ideas: flanking (Light, adopted 2026-12-13: §Light's recurring themes), phalanx (Metal: more Health per adjacent creature of yours), surrounded (Darkness: weaker or can't move with enemies on several sides), high ground (Air: attacking across Slices), deep raid (Fire: stronger the further from its own realm).
 - **Turning to stone in Change (open):** Earth's stopping read as a full drain plus can't be damaged (user, 2026-12-05) — on an enemy it buys time and lets slow creatures catch up; on its own creature it protects. Write it into Change next to sleep and Chilled.
 - **Ice's shatter chain and ice sheets (ideas):** shattering as a chain reaction (a shattering creature damages or chills its neighbours, so Chilled becomes a combo built toward, not just slow attrition); ice sheets on the map that creatures slide on (stillness on the land; touches CH5, terrain). Proposal (Claude, 2026-12-09): *"Ice Sheet. Target terrain is icy for 2 turns. A creature that enters an icy terrain slides on: it moves one more hex in the same direction, without paying, until it reaches a terrain that isn't icy or can't move on."* Ice moves nothing itself, it takes away the ground's grip; combined with Air's pushes and the Island's edge (`PLAN.md` Track A item 113), an enemy slides off the map. "Can't move on" must cover a full hex, the edge and blockers.
-- **Sharpening Water (open, bring up with the last topics):** Water is the fullest Element after Metal. Patterns across zones (user, 2026-12-06): poison (Island poison; Mind junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether); Lure. A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Stealing cards, acting on the opponent's traces and conversion left Water (§Assign when needed). Still proposed (Claude): Water gives away creating for the opponent (to Darkness) and mill (fully to Air); its core stays Mimics, poison, borrowing and flow.
-- **Water's package — flood, hiding and summoning on water (open, decide together):** water terrain is any terrain that can produce Water mana (as Camouflage reads it). A flood makes a terrain water terrain for a while, producing Water mana in addition to its own (not instead: color denial would be mana denial again, which is Fire's burning). Decide it together with hiding under the surface (Water creatures unseen on water terrain until they attack; Camouflage covers it for every Element) and summoning on water terrain (part of the summon-restriction topic, before the final sweep).
+- **Sharpening Water (ideas):** patterns across zones (user, 2026-12-06): poison (Island poison; Mind soft junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether); Lure. A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Stealing cards, acting on the opponent's traces, conversion, erasing the Discard and transformation in the Mind and the Aether left Water (§Assign when needed). Water keeps soft junk and mill (user, 2026-12-17); whether Air keeps its share of mill is checked with Air.
+- **Water's flood (option, user 2026-12-17):** Water summons on water terrain (§Summoning beyond the realm); water terrain is any terrain that can produce Water mana (as Camouflage reads it). Unlike every other anchor, Water's is on the map from the start and needs no setup, so Water's creatures stand in its own part of the map from the first turn; playtests show whether that is enough. If it isn't, a flood that does something of its own — the current: *"Flood 2. (Target terrain is water terrain for 2 turns. At the start of each turn, each creature there without Water moves 1 hex in a direction you choose now.)"* A flood adds Water mana to the terrain's own (not instead: color denial would be mana denial again, which is Fire's burning). Hiding on water needs nothing of Water's own: Camouflage covers it for every Element.
 - **Obstacles for every Element (open, brainstorm):** making entry harder or impossible stays open to all Elements, each with its own flavorful obstacles — not only Fire, Earth and Water (§Move).
 - **Fire's burning ground as an obstacle (open, design properly):** Fire still needs a way to change movement. Idea (user, 2026-12-10): burning ground can't be entered (capacity 0 in the Ground, as under obstacles), and whoever stands in it must flee at the start of the next turn. Details are hard — a creature surrounded by fire, flyers, who picks the hex to flee to.
 
@@ -589,4 +592,5 @@ Concepts without an owner (user, 2026-12-16). None is part of an Element's core 
 - **Corruption:** a spreading curse — the creature stays the same object but gains a trait or Element. *"Vampire Bite. Target creature gains Vampire. (At the start of your turn, a Vampire next to a creature without Vampire deals it 1 damage and gains 1 Health.)"* *"Taint. Target creature becomes Darkness in addition to its other Elements."* (needs a rule for what an Element on a permanent does). First thought of for Darkness, which is well equipped without it; not evergreen, maybe a later set mechanic. Notes: a trait needs no new rule; it could be hidden; spreading every turn grows exponentially (like Wildfire), so it spreads by contact or only from the newest member.
 - **Blinding and dazzling:** a creature blinded by light. Blinding acts on sight: *"Blind. Until your next turn, target creature can't target anything beyond distance 1."* (stops ranged creatures, melee barely notices). Dazzling acts on Energy, a share of jamming: *"Target creature's abilities cost 1 more Energy until your next turn."* Both would fit Light, which doesn't need them now.
 - **Erasing the opponent's Discard:** destroying cards in their Discard, forgetting what happened. Used to be assigned to Water (the river Lethe washes away what happened).
+- **Harmful junk:** junk cards that really hurt, by doing something bad while hidden or in the hand. Water's junk is soft junk (§The Mind); harmful junk would be another Element's (Darkness looks natural).
 - **Transformation in the Mind and the Aether:** transmute in the Mind (a card becomes another card, or changes Element or type) and a trace becoming a different trace in the Aether. Water owns transformation on the Island (an object replaced by another of the same type from a different card), shared with Fire and Air; transmute used to be marked as probably Water's.
