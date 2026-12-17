@@ -350,7 +350,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Darkness — sleep:** it can't act.
 - **Ice — freeze:** it can't act; damage shatters it, and it is destroyed.
 
-**Taking control** (always with a drawback):
+**Taking control:**
 - **Light — free:** the creature becomes Neutral and allied with Light's controller (a card may set a condition, such as the creature being damaged). See §Change, Control.
 - **Fire — possession:** temporary and aimed; Fire borrows the creature for a turn.
 - **Water — lure:** the creature becomes Neutral and walks where Water wants, then returns (§Move, Luring).
@@ -535,9 +535,8 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
   - **Air** **exchanges control** — the swap again, creating nothing: *"Exchange control of target creature you control and target creature within distance 2."*
   - **Water** lures (§Move, Luring): the creature becomes Neutral and walks to the terrain Water chose, then returns to its controller. Water takes no control.
   - **Darkness** takes no creatures: fear doesn't hold a mind, so it gave up domination.
-  - Other theft (equipped Items, cards, traces, a true control spell) has no owner yet: §Assign when needed.
+  - Other theft (equipped Items, cards, traces, control magic) has no owner yet: §Assign when needed.
 - **Restoring:** **Light** returns a permanent to its owner, ending a lure, an exchange or a theft — order restored, like the lawgiver. *"Target permanent returns to its owner's control."*
-- **Nobody takes a creature for good without a drawback:** possession runs out, a lure ends on arrival or after a turn, an exchange gives one back, freed creatures belong to no one.
 - **Earth** gets its share through terrain: a Structure belongs to whoever has bonded the terrain under it (CH5). **Metal** gets nothing (Structures follow the terrain, constructs alone are too narrow); **Ice** gets nothing (keeping control under preservation is too narrow). Giving away stays dropped, as in the Mind.
 
 **Terrain and mana** (user, 2026-12-09):
@@ -588,7 +587,7 @@ Concepts without an owner (user, 2026-12-16). None is part of an Element's core 
 - **Stealing cards:** steal draw (a card from the opponent's Library or hand into yours) and copying a card from the opponent's hand. Light casting the opponent's revealed cards stays Light's (acting on what is revealed).
 - **Acting on the opponent's traces:** taking control of a trace, copying the opponent's traces, redirect (a trace acts on other targets).
 - **Conversion:** mana of one Element into another. Whoever casts the opponent's cards needs it; it probably goes with stealing cards. The user likes it for Light and Darkness.
-- **A true control spell:** *"Gain control of target creature."* Only if the rule that nobody takes a creature for good without a drawback (§Change, Control) is dropped.
+- **Control magic:** *"Gain control of target creature."* Taking a creature for good, with no drawback. Chosen not to use for now (user, 2026-12-17).
 - **Corruption:** a spreading curse — the creature stays the same object but gains a trait or Element. *"Vampire Bite. Target creature gains Vampire. (At the start of your turn, a Vampire next to a creature without Vampire deals it 1 damage and gains 1 Health.)"* *"Taint. Target creature becomes Darkness in addition to its other Elements."* (needs a rule for what an Element on a permanent does). First thought of for Darkness, which is well equipped without it; not evergreen, maybe a later set mechanic. Notes: a trait needs no new rule; it could be hidden; spreading every turn grows exponentially (like Wildfire), so it spreads by contact or only from the newest member.
 - **Blinding and dazzling:** a creature blinded by light. Blinding acts on sight: *"Blind. Until your next turn, target creature can't target anything beyond distance 1."* (stops ranged creatures, melee barely notices). Dazzling acts on Energy, a share of jamming: *"Target creature's abilities cost 1 more Energy until your next turn."* Both would fit Light, which doesn't need them now.
 - **Erasing the opponent's Discard:** destroying cards in their Discard, forgetting what happened. Used to be assigned to Water (the river Lethe washes away what happened).
