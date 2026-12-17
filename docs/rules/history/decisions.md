@@ -8,15 +8,17 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
-### D178 — Root sight comes from actors; Shadow, the concealment keyword: Shadow(area, Slice group, sight)
+### D178 — Root sight comes from actors; Shadow, the concealment keyword: Shadow(area, Slice group, sight); Mist and Submerged dropped; a concealment ends only by its own condition or clause
 
-`PLAN.md` Track A item 99 (the four concealments, designed one by one), 2026-12-02 to 12-09, partly audio-only. Before: the Root's default ability hid a permanent from an observer with none of "its own permanents" in the Root at distance ≤ 1 — undefined for Neutral observers, and it counted Remnants and Items (a Remnant belongs to the terrain's bonder); the darkness keyword was a placeholder ("Creatures you control in this location are Hidden from every other observer") with the user's inputs from D175.
+`PLAN.md` Track A item 99 (the four concealments, designed one by one), 2026-12-02 to 12-17, partly audio-only. Before: the Root's default ability hid a permanent from an observer with none of "its own permanents" in the Root at distance ≤ 1 — undefined for Neutral observers, and it counted Remnants and Items (a Remnant belongs to the terrain's bonder); the darkness keyword was a placeholder ("Creatures you control in this location are Hidden from every other observer") with the user's inputs from D175.
 
 **Adopted (user):**
 - **Root sight comes from actors:** a permanent in this terrain's Root is Hidden from every observer that has no **actor** (Champion, Companion, Creature, Structure) in the Root at distance ≤ 1 of it. An observer's actors are those it controls; Neutral A's are the actors associated with Neutral A, likewise B. Sight in the Root comes only from the Root: a Ground actor above doesn't see it (a keyword may grant that, Track C item 5).
 - **Shadow** (working name, terminology worklist K1) is the concealment keyword: **Shadow(area, Slice group, sight)**. "Permanents in [Slice group] within [area] are Hidden from every observer other than this ability's controller that has no actor in [Slice group] within distance [sight] of them." It hides everyone's permanents; for its controller the rules are as if it didn't exist. Sight is at least 0, so every observer still sees its own actors (each is at distance 0 from itself). The Slice group is the Root, or Ground and Sky (the default); there is no sight between the two. The area is a named shape (`PLAN.md` item 110): `Shadow(Circle(Goblin Scout #42, 2), Ground+Sky, 0)` covers radius 2 around the Scout and moves with it. Shadow can sit on any permanent or be granted to terrains (D175: controlled by the terrain's controller, ending when that changes).
 - **Mist is dropped** from the concealments: never designed, and as a region only its controller sees into it was Shadow. Kept as a possible future keyword (`docs/cards/idea-backlog.md`: symmetric fog, or blocking sight lines).
 - **Submerged is dropped:** it was a leftover name for moving in the Root, which the Root's default ability covers.
+- **The Root and Shadow stay two wordings** (G6): the Root has no controller who sees through it, and a switch on Shadow only to fit the Root would be complexity no card needs.
+- **A concealment ends only by its own condition or a clause on its card** (G7): D118's three cases (its hex attacked, entered, it acts) are no longer a rule every concealment card must state. Acting doesn't remove Hidden (D175); an enemy entering is at distance 0 and sees; a melee attacker sees only if the sight distance reaches it, otherwise it attacks blind.
 
 **Why:** a Structure counts because an unseen Structure couldn't have its abilities activated, and with actors every observer sees its own actors in the dark (user); a Remnant or a loose Item is a leftover, not a scout. Shadow is asymmetric because a Shadow mage wouldn't cast something they can't see through themselves (user, D175's inputs). One Slice group per Shadow keeps cross-Slice sight out of the question until a card needs it. Every Hidden entry stays an explicit entry from an ability a card could print.
 
@@ -25,12 +27,14 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Shadow hides only its controller's permanents** — the user chose every permanent.
 - **Sight from any Slice** (a flyer above a dark Ground hex sees in at distance 0) — avoided by tying each Shadow to one Slice group.
 - **Names** Gloom, Shroud, Veil, Nightfall (Shroud and Veil read like Mist; Nightfall doesn't fit a creature carrying it).
+- **One keyword for both** (G6-b): Shadow with a switch for whether its controller sees through, the Root as `Shadow(this terrain, Root, 1)` without it.
+- **Keeping D118's three cases** as a Track C rule — the sight distance and the card's clauses already say what ends a concealment.
 
-**Replaces** (→ `decisions-archive.md`): D173's Root default ability wording ("none of its own permanents in the Root") and D67's "any of its own permanents".
+**Replaces** (→ `decisions-archive.md`): D173's Root default ability wording ("none of its own permanents in the Root"), D67's "any of its own permanents", and D118's three breaking cases every concealment had to state.
 
-**Open** (`PLAN.md` Track A item 99): whether the Root and Shadow share a concept, D118's breaking cases, and where Pretends from unobserved changes come from. The name Shadow (item 39, K1); area types (item 110).
+**Open** (`PLAN.md` Track A item 99): where Pretends from unobserved changes come from. The name Shadow (item 39, K1); area types (item 110).
 
-→ `asymmetric-information.md` (§The core model, §The Root Slice, §Example mechanics); `glossary.md` (Hidden, Shadow); `overview.md`; `PLAN.md` Track A items 39, 99, 110, Track B item 100, Track C item 5.
+→ `asymmetric-information.md` (§The core model, §The Root Slice, §Shadow, §Concealment ends, §Example mechanics); `glossary.md` (Hidden, Shadow, Mimic); `overview.md`; `docs/cards/idea-backlog.md`; the Track C rule for concealment cards removed; `PLAN.md` Track A items 39, 99, 110, Track B item 100, Track C item 5.
 
 ---
 
@@ -1142,13 +1146,13 @@ Closes item 25. Before: "Melee = adjacent", which left attacks within a hex unst
 
 ---
 
-### D118 — The attacker stays put; no base rule reveals on contact — each concealment effect specifies what breaks it
+### D118 — The attacker stays put; no base rule reveals on contact — each concealment effect specifies what breaks it *(replaced parts in `decisions-archive.md`)*
 
 **Advancing after combat.** The user proposed that an attacker that leaves no defender alive may or must enter the attacked hex. Claude's problems with it: "no defender survived" isn't "the Slice is empty" (non-defending creatures may remain, and D86's entry rule forbids entering then); Ranged attackers would jump N hexes; the attacker is locked by `3~AP`, so the advance would have to be part of the Attack's resolution; "must" can drag an attacker from a safe hex into the enemy's reach; and "may" is a free move — a generous default against D14. **Adopted (user):** the attacker stays; advancing is a keyword's job — **Pursue** parked as an idea in `docs/cards/card-ideas.md`.
 
 **Revealing on contact.** The user proposed: attacking a hex in Root reveals hidden Root occupants there; attacking in Ground or Sky reveals hidden Ground and Sky occupants (Sky defends Ground, D115); the same for entering a hex. Claude: for default Root concealment this is mostly D67 already (a Melee attacker or mover is next to the hex); should "revealed" also strip a Mimic face (a full Reveal, D102)? Claude proposed lifting only the concealment, since a Mimic collapses by its own rules when it acts. The user agreed on Mimic and concluded that this can't be one general rule: **every concealment effect must specify it itself.** There can be further Root concealment beyond the default, so D67 is just the default's own specification.
 
-**Adopted:** no base rule reveals on attack or entry. Default Root concealment keeps D67 as its specification. Every other concealment effect must state what happens when (C-a) its hex is attacked in its Slice group, (C-b) an enemy enters its hex in its Slice group, (C-c) the concealed creature acts itself — a Track C rule for every concealment card. The Slice groups (Root; Ground + Sky) and "the concealment breaks" are the recommended default for C-a/C-b; breaking concealment doesn't lift a Mimic face and is one-time, like Reveal (D102).
+**Adopted:** no base rule reveals on attack or entry. Default Root concealment keeps D67 as its specification. The three cases every other concealment had to state, and their recommended default: replaced by D178 (a concealment ends only by its own condition or clause).
 
 → `interaction-stack.md` §Combat integration, `asymmetric-information.md` §Concealment effects, `docs/cards/card-ideas.md`, `PLAN.md` Track C.
 

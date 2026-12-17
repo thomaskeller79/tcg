@@ -4,13 +4,15 @@
 
 ---
 
-### D178 — replacements in D173 and D67 (Root sight)
+### D178 — replacements in D173, D67 and D118 (Root sight, breaking concealment)
 
-*Replaced by D178 (2026-12-09). Moved verbatim.*
+*Replaced by D178 (2026-12-09 to 12-17). Moved verbatim.*
 
 **D173 — Requirements for beliefs about permanents; …**, from **Adopted:** "**The Root's concealment is a default ability of every terrain:** a permanent in its Root is Hidden from an observer with none of its own permanents in the Root at distance ≤ 1 of it (D67's condition)."
 
 **D67 — Underground visibility belongs to the observer, granted by any permanent they control …:** "**an observer sees a hex's Underground occupants if *any* permanent they control has Underground presence on that hex or on any neighboring hex.**"
+
+**D118 — The attacker stays put; no base rule reveals on contact — each concealment effect specifies what breaks it**, from **Adopted:** "Every other concealment effect must state what happens when (C-a) its hex is attacked in its Slice group, (C-b) an enemy enters its hex in its Slice group, (C-c) the concealed creature acts itself — a Track C rule for every concealment card. The Slice groups (Root; Ground + Sky) and "the concealment breaks" are the recommended default for C-a/C-b; breaking concealment doesn't lift a Mimic face and is one-time, like Reveal (D102)."
 
 **The darkness placeholder** in `asymmetric-information.md` (D175's inputs): "**Darkness:** "Creatures you control in this location are Hidden from every other observer"."
 

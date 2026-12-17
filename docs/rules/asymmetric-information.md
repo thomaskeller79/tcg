@@ -105,15 +105,9 @@ A hex has three vertical Slices, bottom to top (Root / Ground / **Sky**); the **
 - **The area** is a named shape (`PLAN.md` item 110): `Shadow(Circle(Goblin Scout #42, 2), Ground+Sky, 0)` covers radius 2 around the Scout and moves with it.
 - **Where it sits:** on any permanent, or granted to terrains — then controlled by the terrain's controller, and it ends when that changes (D175).
 
-## Concealment effects specify their own breaking (D118)
+## Concealment ends only by its own condition or clause (D178)
 
-There is **no base rule** that attacking or entering a hex reveals what is hidden there. The default Root concealment breaks only through its own condition (§The Root Slice) — which in practice breaks it on contact, since a Melee attacker or a mover is in or next to the hex. **Every other concealment effect** (Shadow, further Root effects, Mimic) must state on its card or keyword what happens when:
-
-- **C-a.** its hex is attacked in its Slice group,
-- **C-b.** an enemy enters its hex in its Slice group,
-- **C-c.** the concealed creature acts itself (attacks, defends, uses an ability).
-
-**Slice groups:** Root alone; Ground and Sky together (Sky defends Ground, D115). Recommended default for C-a/C-b, which a card follows unless it says otherwise: the concealment breaks — attacking or entering Root reveals Root occupants, attacking or entering Ground or Sky reveals Ground and Sky occupants. Breaking concealment lifts only the concealment, not a Mimic face (a Mimic collapses by its own rules, e.g. when it acts), and like Reveal (D102) it is a one-time event.
+There is **no base rule** that attacking, entering or acting reveals what is hidden. A Hidden entry ends only when its own condition turns false or a clause on its card ends it (D175). Contact is handled by the sight conditions: in the Root and in a Shadow, an enemy actor that enters the hex is at distance 0 and sees (with sight 0 or more), and a melee attacker next to it sees only if the sight distance reaches it — otherwise it attacks blind. A card that wants more says so ("Loses Hidden when it attacks."). A Mimic face collapses by its own rules (D131).
 
 ## Example mechanics (seed — flesh out later)
 | Mechanic | Truth | What the opponent perceives |
