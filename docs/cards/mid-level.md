@@ -40,8 +40,8 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 | **Earth** | Conjure (with Metal); copying cards in hand; hand order; hand size; tutor for its big creatures and Structures | — | Strong at improving cards in hand; in the Aether: rooted traces in Pending |
 | **Darkness** | Plain draw | Forced discard, you pick | Curse (probably); looks alone and unobserved; hides |
 | **Ice** | Recursion with Countdown; delayed draw | Tax; lock | Reads the opponent's Discard |
-| **Water** | Quick recursion | Mill (with Air); soft junk; meddling with the Library (tentative) | — |
-| **Air** | Draw then discard (loot, filter); put back, on the bottom | Mill (with Water) | Discount |
+| **Water** | Quick recursion | Mill; soft junk; meddling with the Library (tentative) | — |
+| **Air** | Draw then discard (loot, filter); put back, on the bottom | — | Discount |
 | **Every Element** | Cycling | — | Changing card properties, each with its own effects; prove; Pretend |
 
 **Light — seeing the futures.** Darkness has knowledge, Light has wisdom (user, 2026-12-17): Darkness has more cards and knows what others don't; Light knows which card is the right one. That is its tutor, selection, put back and prophecy; wisdom needs no mechanic of its own.
@@ -93,14 +93,13 @@ Five operations on cards: **create, destroy, move, see, change.** The Mind's six
 
 **Water — flow, poison and forgetting.**
 - **Quick recursion:** no Countdown, it keeps flowing. *"Return target card from your Discard to your hand."*
-- **Mill** (shared with Air): constant dripping wears the Library down; a milled card is unknown even to its owner.
+- **Mill:** constant dripping wears the Library down; a milled card is unknown even to its owner.
 - **Soft junk:** poison in the Library — useless cards created in the opponent's Mind, possibly looking like real cards until drawn. They hurt only by being dead cards: one doesn't matter, many do. A weaker forced discard: instead of losing a card, the opponent draws a useless one (user, 2026-12-17).
 - **Meddling with the opponent's Library** (tentative): putting their best card on the bottom.
 
 **Air — letting go.**
 - **Draw then discard** (loot, filter): sees more, lets go of what doesn't fit. *"Draw 2 cards, then discard a card."*
 - **Put back** (shared with Light), on the bottom: doesn't keep what doesn't fit. *"Draw 3 cards, then put 2 cards from your hand on the bottom of your Library."*
-- **Mill** (shared with Water): blowing the top of the opponent's Library away.
 - **Discount:** Air holds little terrain and so has little mana; Earth ramps to more, Air needs less. Possibly a general theme for Air.
 
 **Every Element:**
@@ -575,7 +574,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 - **Mechanics that translate the board (options, not adopted):** like Earth's charge, using what a hex map offers. Kept as options; none looked fun enough to adopt right away (user, 2026-12-10). Ideas: flanking (Light, adopted 2026-12-13: §Light's recurring themes), phalanx (Metal: more Health per adjacent creature of yours), surrounded (Darkness: weaker or can't move with enemies on several sides), high ground (Air: attacking across Slices), deep raid (Fire: stronger the further from its own realm).
 - **Turning to stone in Change (open):** Earth's stopping read as a full drain plus can't be damaged (user, 2026-12-05) — on an enemy it buys time and lets slow creatures catch up; on its own creature it protects. Write it into Change next to sleep and Chilled.
 - **Ice's shatter chain and ice sheets (ideas):** shattering as a chain reaction (a shattering creature damages or chills its neighbours, so Chilled becomes a combo built toward, not just slow attrition); ice sheets on the map that creatures slide on (stillness on the land; touches CH5, terrain). Proposal (Claude, 2026-12-09): *"Ice Sheet. Target terrain is icy for 2 turns. A creature that enters an icy terrain slides on: it moves one more hex in the same direction, without paying, until it reaches a terrain that isn't icy or can't move on."* Ice moves nothing itself, it takes away the ground's grip; combined with Air's pushes and the Island's edge (`PLAN.md` Track A item 113), an enemy slides off the map. "Can't move on" must cover a full hex, the edge and blockers.
-- **Sharpening Water (ideas):** patterns across zones (user, 2026-12-06): poison (Island poison; Mind soft junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether); Lure. A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Stealing cards, acting on the opponent's traces, conversion, erasing the Discard and transformation in the Mind and the Aether left Water (§Assign when needed). Water keeps soft junk and mill (user, 2026-12-17); whether Air keeps its share of mill is checked with Air.
+- **Sharpening Water (ideas):** patterns across zones (user, 2026-12-06): poison (Island poison; Mind soft junk and meddling; possibly the Aether — a trace that hurts its controller while it sits there, next to dripping); copying (Island and Aether); Lure. A Mimic for spells: look-alike cards that all read "Draw a card" with a Countdown of about 4, each hiding its own main effect (like the masks, `PLAN.md` Track C item 107). Stealing cards, acting on the opponent's traces, conversion, erasing the Discard and transformation in the Mind and the Aether left Water (§Assign when needed). Water keeps soft junk and mill (user, 2026-12-17); mill is Water's alone (Air's Mind lets go of its own cards).
 - **Water's flood (option, user 2026-12-17):** Water summons on water terrain (§Summoning beyond the realm); water terrain is any terrain that can produce Water mana (as Camouflage reads it). Unlike every other anchor, Water's is on the map from the start and needs no setup, so Water's creatures stand in its own part of the map from the first turn; playtests show whether that is enough. If it isn't, a flood that does something of its own — the current: *"Flood 2. (Target terrain is water terrain for 2 turns. At the start of each turn, each creature there without Water moves 1 hex in a direction you choose now.)"* A flood adds Water mana to the terrain's own (not instead: color denial would be mana denial again, which is Fire's burning). Hiding on water needs nothing of Water's own: Camouflage covers it for every Element.
 - **Obstacles for every Element (open, brainstorm):** making entry harder or impossible stays open to all Elements, each with its own flavorful obstacles — not only Fire, Earth and Water (§Move).
 - **Fire's burning ground as an obstacle (open, design properly):** Fire still needs a way to change movement. Idea (user, 2026-12-10): burning ground can't be entered (capacity 0 in the Ground, as under obstacles), and whoever stands in it must flee at the start of the next turn. Details are hard — a creature surrounded by fire, flyers, who picks the hex to flee to.
