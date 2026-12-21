@@ -637,3 +637,75 @@ as part of destroying a belief object.
 ### Variant — one trace per "then" part · NOT ADOPTED (idea, user)
 From the user's early notes (filed 2026-11-08): after a card is cast, each part of its text
 separated by "then" goes into the Aether as its own trace. Not discussed further.
+
+
+## Ordering ongoing effects (`PLAN.md` Track A item 125)
+
+**Current rule (D144):** an effect is permanent or lives as long as its vessel, a trace or a
+permanent with a static ability; no order between ongoing effects is defined. **Working
+hypothesis (item 125, not decided):** every ongoing effect has a trace, a permanent's trace lasts
+as long as the permanent, and effects apply from left to right in the Aether. Test scenarios used
+to compare the first options: S1 undo a resolved +3 Power with one card; S2 one answer undoes a
+spell's +1 on five creatures; S3 destroying a Banner ends its bonus; S4 removing printed and
+granted First Strike; S5 Ice, Fire and Light reach a −2 Power curse; S6 a permanent +1 can be
+removed later (nice, not required).
+
+### Variant — timed effects with their own expiry · OPEN (playtest)
+"Gets +3 Power this turn" ends in the next Refresh whatever happens to its trace (the user's
+first reading: in most games the tie to a trace isn't implied, and it should be stated). Can't be
+dispelled after it resolves; Ice and Fire can't touch it. Kept as a playtest question against tied
+effects ("As long as this is in Past, …"), which need no cleanup trace and stay reachable.
+
+### Variant — abilities only · NOT ADOPTED
+Every effect is written onto the permanent as an ability, temporary ones with their own expiry;
+"destroy target ability" reaches printed and granted ones alike. Fails S2 (nothing ties one
+spell's effects together) and S5 (out of the Aether's reach).
+
+### Variant — granted abilities keep their trace as source · NOT ADOPTED
+Written on the permanent, with the trace as `source`: destroy the ability for one permanent, the
+trace for all. Met all of S1–S6, but gave every effect two handles; replaced by the split
+between added (part of the object) and granted (lasts while the granting object exists).
+
+### Variant — gains as timestamped entries · NOT ADOPTED
+Each one-time change kept as an entry in time order (like Pretend entries, D173), so a gained +1
+could be removed later. Dropped: a one-time write is the object's single truth.
+
+### Variant — timestamps plus a dependency rule (L1) · FALLBACK
+Time order, except that an effect which changes whether another effect exists, what it applies
+to, or what its condition reads is applied first; in a loop, time order decides; each effect
+applies once (MTG's rule 613.8 inside a layer, a worklist). In the Aether form "leftmost" replaces
+"oldest" (I5-b). The fallback if pure left to right feels wrong, e.g. Sky Banner ("Allies with
+Flying get +1 Power") left of Wind Shrine ("Allies have Flying") gives a flyer no bonus.
+
+### Variant — timestamps only (L2) · NOT ADOPTED
+Gets dependencies wrong: a later ongoing control change leaves a Banner's new ally without its
+bonus; a later "Banner has no abilities" leaves the bonus in place; "creatures with Power 3 or
+more get +1" ignores an earlier-applied bonus.
+
+### Variant — conditions read stored values (L3) · NOT ADOPTED
+Order-free, but a creature showing Power 3 counts as 2 for a condition; the user wants every
+condition to read the current value.
+
+### Variant — ongoing conditions don't read Power, Health or Energy (L4) · NOT ADOPTED
+A design rule; conditions on numbers only on triggers and one-time effects.
+
+### Variant — two tiers, Hearthstone style (L5) · NOT ADOPTED
+Stored entries first in time order, then effects of permanents in timestamp order. Permanents'
+effects always beat stored sets; a two-level order by kind.
+
+### Variant — fixed pipeline with restrictions (L6) · NOT ADOPTED
+Stored values, then abilities (losing beats having), then ± on numbers, with no order inside a
+step. Needs: R1 permanents never set numbers or control; R2 an ongoing removal reaches only
+keywords, never another permanent's static ability; R3 ongoing conditions don't read numbers
+permanents change; R4 a grant's scope doesn't read granted abilities. Behavior, wanted as an
+ongoing set, broke R1.
+
+### Variant — MTG's order: sets first, then ± · REPLACED by left to right
+Briefly agreed for permanents with timestamps among them. A history-free rule loses two of four
+cases either way (A +1 area, B Power 0 area, a 2-Power creature: "set first" gives 1 even when B
+arrives after A; "set last, set is absolute" gives 0 even when A arrives after B); timestamps get
+all four right but depend on unseen history once both were there before the creature. Left to
+right keeps the timestamp results and makes the order visible.
+
+### Variant — no ongoing sets (R1) · NOT ADOPTED
+Sets stay allowed, but are meant to be rare; prefer ± or the trigger patterns in item 125.
