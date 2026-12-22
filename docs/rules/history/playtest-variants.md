@@ -709,3 +709,43 @@ right keeps the timestamp results and makes the order visible.
 
 ### Variant — no ongoing sets (R1) · NOT ADOPTED
 Sets stay allowed, but are meant to be rare; prefer ± or the trigger patterns in item 125.
+
+## Countdown and the Aether's order (D179)
+
+**Current rule (D179):** Countdown goes down by 1 in each Champion's Refresh; at 0 the trace enters
+Pending and resolves in that turn's Beginning, after the start-of-turn triggers; an effect that
+brings it to 0 sends it to Pending at once. Future is sorted by Countdown; only `Now` moves; a new
+trace without Countdown enters next to `Now`; an effect that moves a trace or changes its Countdown
+lets that effect's player place it — anywhere in Past or Pending, or among equal Countdowns.
+
+### Variant — Countdown counts like Duration (101-a-2) · NOT ADOPTED (playtest fallback)
+One counting rule for both (the current turn, then player turns). Countdowns would mostly resolve
+at the start of Neutral turns: "Add 3 mana. Countdown 2" cast in A's turn arrives in Neutral B's
+turn and is emptied in A's Refresh. Kept as the fallback if two counting rules feel wrong in play.
+
+### Variant — Duration counts like Countdown (101-a-3) · NOT ADOPTED
+Duration 1 would last through the following Neutral turn; D177 rejected that (a creature that
+attacked with `3~En` couldn't defend against Neutral A's attacks, D116).
+
+### Variant — a Countdown at 0 waits for the next player Beginning (Z2) · NOT ADOPTED
+Every countdown resolves at the same kind of moment; paying off or speeding up then only picks
+which player turn. Also **Z3**: Z2 by default, and a card that wants "now" says so. Rejected: a
+trace waiting at 0 in Future is a strange state, and Pending already handles mid-turn entry.
+
+### Variant — Future ordered by entry (54-b) · NOT ADOPTED
+A trace keeps the position where it entered, whatever its Countdown. Stable, but the picture no
+longer shows what resolves next, and the number and the position can disagree.
+
+### Variant — new traces anywhere among the Countdown 0 traces (P2) · NOT ADOPTED
+One placement rule for everything, chosen by the trace's controller. Adds no power — placing a
+trace deeper is the same as passing and casting it after the other resolves — and puts a placement
+decision on every cast and every Neutral Behavior.
+
+### Variant — the trace's controller places it · NOT ADOPTED
+Instead of the player whose effect changes the Countdown. Delay on an opponent's trace would then
+give the placement to the opponent.
+
+### Variant — a trace moved into or within Past lands next to `Now` · NOT ADOPTED
+Pessimistic default; a card that wants free placement says so. Simpler to follow, but "move a trace
+within Past" would be pointless unless the card names the place, and it breaks the symmetry with
+Future and Pending.

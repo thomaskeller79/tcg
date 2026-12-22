@@ -129,7 +129,6 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Dropped:** stealing tied to conquered land (too specific), donate (too narrow), name purge (destroying every card with a chosen name; too narrow).
 
 ### Open
-- **Countdown X** as a printed property, the opposite of Duration: the trace starts in Future, X counting down to Pending; Ice can freeze it, Fire runs it down, Earth pays it off. "delay" stays the verb for Ice making an existing trace resolve later (`PLAN.md` Track A item 101).
 - **"Revealed" as a rules term** for Light's cards: `PLAN.md` Track A item 105.
 
 ---
@@ -141,7 +140,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 **Pending** is the now: traces about to resolve. **Future** holds traces that wait. **Past** holds what resolved, with its lasting effects. A trace reaches Past only by resolving.
 
 **A second battlefield.** The Future should matter as much as the board: every Element gains something from putting traces into it. Two common tools make that possible:
-- **Countdown X** (`PLAN.md` Track A item 101): the trace starts in Future and resolves X later.
+- **Countdown X** (D179): the trace starts in Future and resolves X later.
 - **Several traces from one card** (item 102): "Afterwards" opens the next trace.
 
 ### Basic operations
@@ -263,7 +262,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Water seeing in the Aether:** nothing beyond what every Element can do.
 
 ### Open
-- **Countdown** is a property on Card and Trace; what it counts and a Countdown that doesn't count down by itself (Earth's installments): `PLAN.md` Track A item 101.
+- **A Countdown that doesn't count down by itself** (Earth's installments): `PLAN.md` Track A item 104 (Countdown itself: D179).
 - **Frozen** is an ability of the trace; which zone an ability works in, and abilities on traces: Track A item 104.
 
 ---
