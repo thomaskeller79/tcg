@@ -18,7 +18,7 @@
 | Mana | Pool per Champion and per Companion, credited live per producer (D77), Elements (D51) | One generic number, recomputed at Beginning/Bond |
 | AP costs | `x`, `x!`, `x~`, `x*` flavors (D116) | `x` and `x!` only; Defend `0*AP` |
 | Turn structure | 4 seats per round (A, Neutral A, B, Neutral B), Setup as A's first Beginning (D114) | 4 seats exist but neutral turns are empty; no Setup |
-| Aether | Every activated ability goes through Pending (D45, D75); Speeds Slow/Quick/Reactive/Instant; Physical Traces with 0 Past residency; Instants auto-advance Now (D92) | Only Creature/Spell casts go through Pending; no Speeds |
+| Aether | Every activated ability goes through Pending (D45, D75); Speeds Slow/Quick/Reactive/Instant; Physical Traces with Duration 1 (D180); Instants auto-advance Now (D92) | Only Creature/Spell casts go through Pending; no Speeds |
 | Casting | C1 commit (card + fixed cost) → C2 amounts → C3 choose → C4 target (+ target-dependent costs) → C5 Pending (`x!AP` drains the rest here, D158); a transaction (D70, D91, D94, D135) | Validate in step order + pay + push |
 | Resolution | Per-instruction checks (identity, visibility, protection, verb applicability); immediate consequences (D112); triggers collected and ordered APNAP/ID/printed/event (D92) | Whole-trace resolution; state-based checks |
 | Combat | Attack = Physical Trace naming terrain + Slice + entity (D115); Defend = Quick ability adding defenders bit by bit (D117); defended/undefended split at resolution | Declare-defenders step, combat object, one window |
@@ -101,7 +101,7 @@ All six are answered (D123–D127, and the Root view layout in §1). The remaini
 Nothing had to be paused for lack of a guess. Not built in this pass because no prototype card needs them yet; each is filed as a `PLAN.md` Track B item:
 
 - **Deception (D18):** faces, claims, Mimic, collapse; concealment effects beyond the Root default (Shadow, D178).
-- **History track (D98)** and card text reading it ("attacked this turn").
+- **Past as the record (D180)** — turn sections, traces recording their outputs — and card text reading it ("if a trace in the current turn felled a creature").
 - **Remand and delays into the Future section** (D69, D38, D138); un-summon is outside the prototype (D141).
 - **The effect form outside the prototype scope (D104):** targeted triggers (G25), choices at resolution, modes, `X` costs, costs on options (D135).
 - **Mulligans** (G13), and Structures a terrain card brings at Setup (`resources-terrain.md` Open question 3).

@@ -8,6 +8,36 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
+### D180 — Past is the record temporal conditions read: turn sections, the current turn; a trace records what conditions need; physical traces last the turn; a destroyed trace takes its record with it
+
+`PLAN.md` Track A item 85 (the Aether as a view of the history), 2026-12-22/23. Before: card text read the past through a separate **history track** of instruction outputs, one per copy, which nothing could act on (D98, D163); the Aether held only objects, and physical traces left it on resolution (D45), so the Aether wasn't a record of what happened.
+
+**Adopted (user):**
+- **Past is the record that temporal conditions read.** A condition about the past asks about the traces in the Aether, as the asking observer's Aether shows them (hidden and deceived parts included, D173, D175). The engine's log for replays and determinism is separate, and the rules never read it (D97).
+- **Past has turn sections.** Each Refresh places a turn boundary at `Now`; as with every automatic movement, nothing else moves (D179). A trace belongs to the turn section it sits in — where it resolved, or where an effect placed it — not to the turn it was created in.
+- **The current turn** (working name) is this turn's section of Past, `Now` and Pending. Pending is always empty when a turn ends, and traces whose Countdown reaches 0 in Refresh belong to the new turn, so Pending is always part of the current turn; Future never is.
+- **Durations say "this turn" (D177); conditions say "in the current turn",** and ask about traces, not acts: *"if a trace in the current turn felled a creature"*, *"for each other trace of yours in the current turn"*, *"creatures a trace in the current turn created"*. "Whenever you cast …" stays a trigger: it fires at the moment and needs no record.
+- **A trace records what conditions need to read:** its outputs (D96) and the costs paid, per observer like all its parts; entries a lie made belong to its Pretend group (D165, D173). It starts with little; a card that needs more adds it.
+- **A destroyed trace is gone, and its record with it.** A trace destroyed in Pending or Future, or Remanded, leaves nothing to read; destroying or moving a trace in Past changes what happened. Wanted: every Element's Aether tools also rewrite history.
+- **Physical traces have Duration 1:** they stay in Past, faint, for the current turn, observed only through what they act on (D172).
+- **Accepted restrictions:** a physical action of an earlier turn can't be asked about ("attacked last turn"), and "this game" can't be asked at all — a condition sees only traces that haven't faded.
+
+**Why (user):** the Aether gains weight when it is the truth about what happened in which turn; per-observer views already exist in the Aether (H-b), so nothing new is needed for them. A destroyed trace that stayed in Past as "countered" would be a special case where the Aether no longer shows the true history. Reading a trace's turn from its position keeps one source of truth, visible on the board, and lets moving a trace mean something; a creation timestamp would be history the Aether doesn't show. Conditions name "the current turn" because they ask about a place in the Aether, while "this turn" stays a duration. Rewriting history by destroying, delaying and moving traces is expected to be interesting in play. Checked against typical conditions — Morbid, Raid, Storm and Combo, a first-spell discount, Revolt, Spectacle, "entered this turn": each fits "a trace [of yours] in the current turn [has action X / did Y]".
+
+**Considered:**
+- **A separate history track** (D98, D163): facts, not objects — the Aether wouldn't be the record.
+- **A trace that leaves Pending or Future without resolving goes to Past,** marked unresolved, like MTG's countered spell (E4-a) — rejected, see above.
+- **A trace's turn from its creation timestamp** (T2): "entered the Aether this turn" could be read anywhere, Future included, but moving a trace in Past wouldn't change it.
+- **"This turn" for conditions too** — the same words for a span of time and a place in the Aether.
+
+**Replaces** (→ `decisions-archive.md`): D98's history track; D163's adopted rules (one history track per copy, any history may be read, the current round in the prototype, what counts as an event); D45's removal of physical traces from the Aether on resolution.
+
+**Open:** what records Refresh and Setup leave (expiry, recharge, falls caused by expiry; proposal: the turn boundary is itself a Refresh trace) and whether conditions may read earlier turn sections (`PLAN.md` item 85); whether once per turn (D176) reads the current turn's traces, so destroying the trace frees the ability again (item 85); what each basic instruction records (item 56).
+
+→ `overview.md` (§1 Aether, §3 time words, Move and attack); `glossary.md` (Aether, Physical Trace, Current turn replacing History track); `object-properties.md` (§3, §5 Trace, History); `interaction-stack.md`; `docs/architecture/implementation-plan.md`; `PLAN.md` Track A items 56, 85, Track B item 9.
+
+---
+
 ### D179 — Countdown X counts down in a player's Refresh; Future is sorted by Countdown; only Now moves; an effect that moves a trace lets its player place it
 
 `PLAN.md` Track A items 101 (Countdown X) and 54 (how Future is ordered), 2026-12-21/22, after item 125 showed that a position in the Aether may decide which ongoing effect applies first. Before: Countdown was a property recorded only in item 101 (user, 2026-11-23), with what it counts left open; Pending was LIFO and Past ordered by entry, but no doc said how Future is ordered or where a moved trace lands.
@@ -469,20 +499,7 @@ From `PLAN.md` Track C item 1 (the Island pass, Water's Lure), 2026-11-25. Befor
 
 `PLAN.md` Track A item 36. D98 left open whose view a history query reads, which facts the track records, and whether a longer memory is ever a card property; its window was one round, as a hard rule.
 
-**Adopted (user):**
-- **Every copy keeps its own history track** — the true one, both Champions' and both neutral seats' (D162). An instruction appends its output in each copy as that copy applied it. A hidden creature's move is in the opponent's track as the opponent saw it: the creature named, its destination `?`.
-- **A history query is a value read in a copy,** like "damage equal to its Power": each copy evaluates it from its own track, and the comparison at resolution reveals a false belief when an outcome shows it (D151). No rule of its own.
-- **Any history may be read — the whole game is the goal.** Replaces D98's one-round window. Card text may ask about anything that happened since the game began.
-- **Prototype: the current round.** Reading further back is outside the prototype scope (D104).
-- **What counts as an event:** everything recorded is an instruction output. A pass of priority is not an event; a fully prevented attack is ("if a creature attacked this turn" holds). Which outputs each basic instruction has is settled with `PLAN.md` Track A item 56.
-- **How the track is stored** (snapshots, diffs, instruction sequences) is an implementation question.
-
-**Why (user's reasoning):**
-- **Each copy appears consistent with its player's belief.** Reading history per copy is what the belief model already does with every other value; a query on the true state would leak hidden information.
-- **From a design perspective every history query should be possible.** A window is a storage limit, not a rule a player should feel; the prototype accepts it only as scope.
-
-**Considered and rejected:**
-- **D98's one-round window as a hard rule**, with longer memory written onto an object as a property ("whenever a creature dies, put a counter on this") (Claude): limits design for a storage reason.
+*Its adopted rules, reasons and rejected option (one history track per copy, any history may be read, the current round in the prototype, what counts as an event) were replaced by D180: Past is the record temporal conditions read (→ `decisions-archive.md`).*
 
 **Checked, already decided:** a conditional instruction still has its targets bound at cast (D83) and its condition checked just before it runs (D95, D135), so a false belief only changes the predicted outcome, never whether a target is needed. Example: "If that creature's Power is 5 or more, target Champion discards a card" needs its target at cast whatever anyone believes.
 
@@ -1483,7 +1500,7 @@ All other properties are copied along the chain (Speed and cast condition stay o
 
 ### D98 — History is a track of facts with a one-round window; physical is a Trace property *(replaced parts in `decisions-archive.md`)*
 
-**Aether holds objects, history holds facts.** Card text asking about the recent past ("did a creature attack this turn?") reads a **history track**: the sequence of instruction outputs (D96 state diffs), each with its timestamp. Nobody can select or target an entry. Considered: answering history from traces — rejected, it would fill the Aether with every Move and dilute its role as the visible record of magic; keeping Physical traces in Past longer — rejected for the same reason, and a card can already print a Duration on a physical ability.
+*Its first part (the Aether holds objects, history holds facts, in a history track) was replaced by D180 (→ `decisions-archive.md`).*
 
 **Physical / non-physical is a Trace property**, not a Duration value of 0 — so "non-physical trace" stays meaningful when a card changes a physical ability's Duration.
 
@@ -1985,7 +2002,7 @@ Default Trace Duration: 5 rounds in the Past before a trace vanishes (placeholde
 
 ### D45 — Speed system (Slow/Quick/Reactive/Instant) replaces D5, D23, and the enumerated priority-window list *(replaced parts in `decisions-archive.md`)*
 **Supersedes D5** (card-level instant/sorcery) **and D23** (`^` per-ability marker); retires `../interaction-stack.md`'s enumerated "priority opens at these events" list. Every card/ability has one of four speeds, gated by the live contents of the Aether's Pending section:
-- **Quick** — whenever only **Physical Traces** are in Pending. A Physical Trace is the trace left by Move, Attack, Ascend, or Descend (confirmed set; extensible). Physical Traces still enter Pending (respondable — a real priority window exists) but on resolution are **removed from the Aether entirely, zero Past residency** — bypasses Trace Duration (D50) rather than using a short number, keeping the Past meaningful despite how often these fire.
+- **Quick** — whenever only **Physical Traces** are in Pending. A Physical Trace is the trace left by Move, Attack, Ascend, or Descend (confirmed set; extensible). Physical Traces still enter Pending (respondable — a real priority window exists) *(their removal on resolution was replaced by D180, → `decisions-archive.md`).*
 - **Reactive** — whenever no **Instant Trace** is in Pending. Kept even though currently vestigial (see Instant) — a robustness safeguard for a possible future card that makes an Instant linger.
 - **Instant** — playable any time, and **resolves fully atomically**: enters Pending and Now immediately advances past it as part of the same action — zero duration, no response window for anyone, not even another Instant. Deliberate: keeps the top speed tier free of MTG-style unbounded stack/priority-passing complexity (the single largest AI/netcode cost `../interaction-stack.md` already flags), while Quick/Reactive still provide real interaction against everything below Instant. The real Reactive-vs-Instant difference is what happens *after* playing, not *when*: Instant resolves with no response window; Reactive goes through the normal Pending/response process.
 → `../economy.md` (remove the `^` marker section), `../interaction-stack.md` (major rewrite), `../overview.md` §1/§3, `../glossary.md`.
