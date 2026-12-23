@@ -92,7 +92,7 @@ One list per object type, built from two shared groups (D103). Each property als
 - **Abilities** are kept as ordered lists per kind: static, triggered, activated.
 - **Copy restriction** (1 or 2 per deck, D167) is definition-only (D99): it is irrelevant once the game has started.
 - **Elements** (D166): an object whose cost has a colored pip takes its Elements from its colored pips; every other object (a terrain, a permanent costing only generic or nothing) states its Elements, at least one. The mana an object produces never adds to them. A trace's Elements are its source's plus the colored pips of the activated ability's cost.
-- **History** ("a trace in the current turn felled a creature") is a condition over the traces in the current turn and their records, not a property (D180; `glossary.md` **Current turn**).
+- **History** ("a creature attacked this turn") is a condition over the traces in the current turn and their records, not a property (D180; `glossary.md` **Current turn**).
 
 **Card** (Mind), grouped like the permanents, minus what exists only on the Island (D108):
 - **Card** (all): name, type, traits, cost (fixed cost and amounts; costs on options and targets live in the rules text, D135), Speed, Countdown (none unless printed, D179), cast condition (D91; outside the prototype scope, D104), ID, timestamp, `source`, section (Hand, Library or Discard) and position in it (D138). Derived: parent (the Mind's Champion, D81), Elements (or stated, D166).

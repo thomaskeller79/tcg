@@ -18,20 +18,21 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Conditions read only the current turn** (D180). Older turn sections aren't read, so older boundaries can fade.
 - **An ability trace** is a trace an ability left — casting a card is activating its Cast ability (D142), so every trace except the Refresh and Setup traces. **Cards that move, destroy, delay or copy traces name ability traces** ("destroy target ability trace"); conditions say "trace" and so also see what Refresh did. No rule protects the Refresh and Setup traces: no card reaches them unless it says so.
 - **Kinds of trace are told apart by what traces carry:** their actions (D170) — every ability has one, Cast and Summon included, and triggers too — and whether they are activated or triggered, a Trace property. Group names come only when cards need them.
+- **Once per turn (D176) is tracked on the permanent,** not read from the Aether: destroying a trace doesn't free the ability again (user). The mechanism is open (`PLAN.md` item 126).
 - **Past is not a replayable log:** applying its traces to an earlier state doesn't give the current one — traces fade or are destroyed, parts are hidden or Pretend. The current state is kept separately, as the objects' properties in every zone.
 
 **Why (user):** the Refresh trace fills the gap D180 left and is the natural separator between turns. Duration 1 is enough when only the current turn is read. A trace that creates permanents lasts as long as they do, and the Setup trace is such a trace; the game ends before it could fade. Naming the normal traces lets cards say positively what they reach, instead of a "never" rule or a "non-…" exclusion, and it covers future special traces as well.
 
 **Considered:**
-- **A rule that Refresh traces can't be moved or destroyed** (M1), or making the boundary a turn marker that isn't a trace (M3) — then "a trace in the current turn felled a creature" would miss deaths caused by expiry.
+- **A rule that Refresh traces can't be moved or destroyed** (M1), or making the boundary a turn marker that isn't a trace (M3) — then "if a creature fell this turn" would miss deaths caused by expiry.
 - **The Refresh trace fades when its turn section is empty** (F2), needed only if earlier turns were read; **the default Duration** (F3).
 - **The Setup trace at Duration 1,** like the Refresh trace.
 - **Accepting that an "any trace" destroy reaches the Setup trace** (S1), a rule that the Setup trace can't be destroyed (S3), or naming the special traces ("pillar trace") and having cards say "non-pillar trace".
 - **"Activation trace"** as a name for traces of abilities other than Cast — not needed, kinds of trace go by action.
 
-**Open:** whether once per turn (D176) reads the current turn's traces (`PLAN.md` item 85); Light's Judgement and Penance in D180's wording (item 85); item 125 for every other trace that creates permanents; terrain without a trace (item 125).
+**Open:** how once per turn is tracked on the permanent (`PLAN.md` item 126); item 125 for every other trace that creates permanents; terrain without a trace (item 125).
 
-→ `overview.md` (§1 Aether, Refresh); `glossary.md` (Trace, Current turn); `object-properties.md` (§5 Trace); `setup.md`; `history/terminology-review.md` (O5); `PLAN.md` Track A items 85, 125, Track D item 42.
+→ `overview.md` (§1 Aether, Refresh); `glossary.md` (Trace, Current turn); `object-properties.md` (§5 Trace); `setup.md`; `history/terminology-review.md` (O5, K2); `champions.md`; `PLAN.md` Track A items 85 (resolved), 125, 126, Track D item 42.
 
 ---
 
@@ -43,19 +44,19 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Past is the record that temporal conditions read.** A condition about the past asks about the traces in the Aether, as the asking observer's Aether shows them (hidden and deceived parts included, D173, D175). The engine's log for replays and determinism is separate, and the rules never read it (D97).
 - **Past has turn sections.** Each Refresh places a turn boundary at `Now`; as with every automatic movement, nothing else moves (D179). A trace belongs to the turn section it sits in — where it resolved, or where an effect placed it — not to the turn it was created in.
 - **The current turn** (working name) is this turn's section of Past, `Now` and Pending. Pending is always empty when a turn ends, and traces whose Countdown reaches 0 in Refresh belong to the new turn, so Pending is always part of the current turn; Future never is.
-- **Durations say "this turn" (D177); conditions say "in the current turn",** and ask about traces, not acts: *"if a trace in the current turn felled a creature"*, *"for each other trace of yours in the current turn"*, *"creatures a trace in the current turn created"*. "Whenever you cast …" stays a trigger: it fires at the moment and needs no record.
+- **Cards say "this turn" for both a duration and a condition about the past:** "gets +3 Power this turn" lasts until the next Refresh (D177); "if a creature attacked this turn" reads the traces in the current turn — the same span, from this turn's Refresh on, and grammar tells the two apart. Conditions ask about traces, not acts: *"for each other trace of yours this turn"*, not "for each spell you cast". "Whenever you cast …" stays a trigger: it fires at the moment and needs no record.
 - **A trace records what conditions need to read:** its outputs (D96) and the costs paid, per observer like all its parts; entries a lie made belong to its Pretend group (D165, D173). It starts with little; a card that needs more adds it.
 - **A destroyed trace is gone, and its record with it.** A trace destroyed in Pending or Future, or Remanded, leaves nothing to read; destroying or moving a trace in Past changes what happened. Wanted: every Element's Aether tools also rewrite history.
 - **Physical traces have Duration 1:** they stay in Past, faint, for the current turn, observed only through what they act on (D172).
 - **Accepted restrictions:** a physical action of an earlier turn can't be asked about ("attacked last turn"), and "this game" can't be asked at all — a condition sees only traces that haven't faded.
 
-**Why (user):** the Aether gains weight when it is the truth about what happened in which turn; per-observer views already exist in the Aether (H-b), so nothing new is needed for them. A destroyed trace that stayed in Past as "countered" would be a special case where the Aether no longer shows the true history. Reading a trace's turn from its position keeps one source of truth, visible on the board, and lets moving a trace mean something; a creation timestamp would be history the Aether doesn't show. Conditions name "the current turn" because they ask about a place in the Aether, while "this turn" stays a duration. Rewriting history by destroying, delaying and moving traces is expected to be interesting in play. Checked against typical conditions — Morbid, Raid, Storm and Combo, a first-spell discount, Revolt, Spectacle, "entered this turn": each fits "a trace [of yours] in the current turn [has action X / did Y]".
+**Why (user):** the Aether gains weight when it is the truth about what happened in which turn; per-observer views already exist in the Aether (H-b), so nothing new is needed for them. A destroyed trace that stayed in Past as "countered" would be a special case where the Aether no longer shows the true history. Reading a trace's turn from its position keeps one source of truth, visible on the board, and lets moving a trace mean something; a creation timestamp would be history the Aether doesn't show. Conditions keep saying "this turn": D177 already made it the span a query reads, and the current turn covers exactly that span. Rewriting history by destroying, delaying and moving traces is expected to be interesting in play. Checked against typical conditions — Morbid, Raid, Storm and Combo, a first-spell discount, Revolt, Spectacle, "entered this turn": each fits "a trace [of yours] in the current turn [has action X / did Y]".
 
 **Considered:**
 - **A separate history track** (D98, D163): facts, not objects — the Aether wouldn't be the record.
 - **A trace that leaves Pending or Future without resolving goes to Past,** marked unresolved, like MTG's countered spell (E4-a) — rejected, see above.
 - **A trace's turn from its creation timestamp** (T2): "entered the Aether this turn" could be read anywhere, Future included, but moving a trace in Past wouldn't change it.
-- **"This turn" for conditions too** — the same words for a span of time and a place in the Aether.
+- **"In the current turn" as the wording of conditions** (Claude) — needless: "this turn" already names the same span (D177).
 
 **Replaces** (→ `decisions-archive.md`): D98's history track; D163's adopted rules (one history track per copy, any history may be read, the current round in the prototype, what counts as an event); D45's removal of physical traces from the Aether on resolution.
 
