@@ -12,7 +12,7 @@ Champion and Terrain are printed and collected like any other card, but never oc
 
 ## Setup is Champion A's first Refresh and Beginning phases (D114)
 
-Setup takes the place of Champion A's turn-1 Refresh and Beginning phases: Champion A is the active seat, and the procedure below replaces the refresh and the start-of-turn triggers. **Setup opens no priority** — nobody can cast, activate or respond while it runs, including to the triggers it fires. Players can observe it, and make the mulligan decisions it asks for.
+Setup takes the place of Champion A's turn-1 Refresh and Beginning phases: Champion A is the active seat, and the procedure below replaces the refresh and the start-of-turn triggers. **Setup opens no priority** — nobody can cast, activate or respond while it runs, including to the triggers it fires. Players can observe it, and make the mulligan decisions it asks for. **Setup leaves the Setup trace** (D181) in Past in place of the first Refresh trace: the first turn boundary, recording what Setup placed. It creates the Champions and the Map's permanents, so it lasts as long as any of them exists.
 
 **Setup-placed permanents enter the Island** under the ordinary rules: they enter with the entry Energy (2, D160) unless they have Haste (`economy.md`), and their "enters the Island" triggers fire as usual, resolving in the trigger step (S9).
 

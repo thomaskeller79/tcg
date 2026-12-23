@@ -8,6 +8,33 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
+### D181 — The Refresh trace records Refresh and separates turns; the Setup trace lasts while its permanents do; conditions read only the current turn; ability trace; Past is not a replayable log
+
+`PLAN.md` Track A item 85 (what D180 left open), 2026-12-23. Before: Refresh and Setup left no trace, so expiry, recharge and falls caused by expiry couldn't be asked about; D180's turn boundary was a bare marker; whether conditions may read earlier turns was open; every trace was an ability's.
+
+**Adopted (user):**
+- **Each Refresh leaves a Refresh trace** (action Refresh) at `Now`. It records what Refresh did — expiry, recharge, mana refresh, countdown, falls caused by expiry — and **is the turn boundary** D180 places. It has no controller and Duration 1, so it fades in the next Refresh, as the next one is created.
+- **Setup leaves the Setup trace** (action Setup), the first boundary, in place of the first Refresh trace (Setup is A's first Refresh and Beginning, D114). It creates the Champions and the permanents the Map places, so it lasts as long as any of them exists — the whole game, since both Champions come from it. This is item 125's working model for a trace that creates permanents, adopted here for the Setup trace.
+- **Conditions read only the current turn** (D180). Older turn sections aren't read, so older boundaries can fade.
+- **An ability trace** is a trace an ability left — casting a card is activating its Cast ability (D142), so every trace except the Refresh and Setup traces. **Cards that move, destroy, delay or copy traces name ability traces** ("destroy target ability trace"); conditions say "trace" and so also see what Refresh did. No rule protects the Refresh and Setup traces: no card reaches them unless it says so.
+- **Kinds of trace are told apart by what traces carry:** their actions (D170) — every ability has one, Cast and Summon included, and triggers too — and whether they are activated or triggered, a Trace property. Group names come only when cards need them.
+- **Past is not a replayable log:** applying its traces to an earlier state doesn't give the current one — traces fade or are destroyed, parts are hidden or Pretend. The current state is kept separately, as the objects' properties in every zone.
+
+**Why (user):** the Refresh trace fills the gap D180 left and is the natural separator between turns. Duration 1 is enough when only the current turn is read. A trace that creates permanents lasts as long as they do, and the Setup trace is such a trace; the game ends before it could fade. Naming the normal traces lets cards say positively what they reach, instead of a "never" rule or a "non-…" exclusion, and it covers future special traces as well.
+
+**Considered:**
+- **A rule that Refresh traces can't be moved or destroyed** (M1), or making the boundary a turn marker that isn't a trace (M3) — then "a trace in the current turn felled a creature" would miss deaths caused by expiry.
+- **The Refresh trace fades when its turn section is empty** (F2), needed only if earlier turns were read; **the default Duration** (F3).
+- **The Setup trace at Duration 1,** like the Refresh trace.
+- **Accepting that an "any trace" destroy reaches the Setup trace** (S1), a rule that the Setup trace can't be destroyed (S3), or naming the special traces ("pillar trace") and having cards say "non-pillar trace".
+- **"Activation trace"** as a name for traces of abilities other than Cast — not needed, kinds of trace go by action.
+
+**Open:** whether once per turn (D176) reads the current turn's traces (`PLAN.md` item 85); Light's Judgement and Penance in D180's wording (item 85); item 125 for every other trace that creates permanents; terrain without a trace (item 125).
+
+→ `overview.md` (§1 Aether, Refresh); `glossary.md` (Trace, Current turn); `object-properties.md` (§5 Trace); `setup.md`; `history/terminology-review.md` (O5); `PLAN.md` Track A items 85, 125, Track D item 42.
+
+---
+
 ### D180 — Past is the record temporal conditions read: turn sections, the current turn; a trace records what conditions need; physical traces last the turn; a destroyed trace takes its record with it
 
 `PLAN.md` Track A item 85 (the Aether as a view of the history), 2026-12-22/23. Before: card text read the past through a separate **history track** of instruction outputs, one per copy, which nothing could act on (D98, D163); the Aether held only objects, and physical traces left it on resolution (D45), so the Aether wasn't a record of what happened.
