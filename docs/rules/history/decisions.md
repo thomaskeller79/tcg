@@ -66,13 +66,14 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
-### D179 — Countdown X counts down in a player's Refresh; Future is sorted by Countdown; only Now moves; an effect that moves a trace lets its player place it
+### D179 — Countdown X counts down in a player's Refresh; Duration counts from entering Past; Future is sorted by Countdown; only Now moves; an effect that moves a trace lets its player place it
 
-`PLAN.md` Track A items 101 (Countdown X) and 54 (how Future is ordered), 2026-12-21/22, after item 125 showed that a position in the Aether may decide which ongoing effect applies first. Before: Countdown was a property recorded only in item 101 (user, 2026-11-23), with what it counts left open; Pending was LIFO and Past ordered by entry, but no doc said how Future is ordered or where a moved trace lands.
+`PLAN.md` Track A items 101 (Countdown X) and 54 (how Future is ordered), 2026-12-21/22, after item 125 showed that a position in the Aether may decide which ongoing effect applies first. Before: Countdown was a property recorded only in item 101 (user, 2026-11-23), with what it counts left open; no doc said when Duration starts counting; Pending was LIFO and Past ordered by entry, but no doc said how Future is ordered or where a moved trace lands.
 
 **Adopted (user):**
 - **Countdown X is a property of Card and Trace,** not of Permanent, like Speed: on a permanent card it reaches the trace and never the permanent. A card without one has Countdown none. A trace with a Countdown waits in Future.
 - **It counts down only in a player's Refresh,** by 1, as part of Refresh's one instruction (D177). A trace whose Countdown reaches 0 loses it and enters Pending, so it resolves in that turn's Beginning: Countdown 1 cast in A's turn resolves at the start of B's turn.
+- **Duration counts from the trace entering Past, and starts over each time it enters** (user, 2026-12-24): "this turn" is the turn the trace resolved in, and a trace returned from Past to Future gets its full Duration again when it resolves. Only the Duration number is stored, possibly changed by effects.
 - **Duration and Countdown count differently** (kept; playtesting decides): Duration counts down at the end of a player's turn (the current turn always counts, D177), Countdown at the start of a player's turn. They differ only for a trace created in a player turn, by the Neutral turn in between.
 - **A Countdown that reaches 0 mid-turn,** through an effect, enters Pending at once, with normal priority.
 - **Effects change Countdown as a number:** delay is "gains Countdown X", speeding up is "loses Countdown X". Countdowns on one trace combine into one, their values added. A trace in Pending that gains Countdown moves to Future.
@@ -80,11 +81,13 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **A new trace without Countdown enters Pending next to Now,** as on MTG's stack: a response resolves before what it responds to. Start-of-turn triggers therefore resolve before the traces whose Countdown ran out in that Refresh.
 - **An effect that moves a trace or changes its Countdown lets that effect's player place it** — the player whose effect it is, not the trace's controller — anywhere in Past or Pending, or among the Future traces with the same Countdown. This covers a trace created with Countdown (its caster places it), delaying an opponent's trace (the delaying player places it), a Countdown removed mid-turn (anywhere in Pending), and a trace returned from Past to Future or moved within Past.
 
-**Why:** counting in player Refreshes lands every countdown at the start of a player's turn, where it is useful: "Add 3 mana. Countdown 2" counted like Duration would arrive in Neutral B's turn and be emptied in A's Refresh. Duration keeps D177's counting so that Duration 1 stays "this turn"; the two read as a pair (end of a player's turn, start of a player's turn). Mid-turn entry needs no new rule, since Pending already works this way, and a trace waiting at 0 in Future would be a strange state; the cost is that speeding up a Countdown 1 is strong. A sorted Future shows what resolves next, and the number and the position can never disagree. Ties need a rule: choosing makes creation and delay placement tools on a timeline people watch, while automatic movements keep the order, so no one chooses when no one acted (a trace counting down to the Countdown of a Frozen one stays on its far side). Placing a new trace deeper than Now adds nothing that passing doesn't give, and would put a placement decision on every cast, Neutral Behaviors included. Past has no key of its own — Duration doesn't order traces — so placing there is free, as in Pending; moving traces is meant to matter.
+**Why:** counting in player Refreshes lands every countdown at the start of a player's turn, where it is useful: "Add 3 mana. Countdown 2" counted like Duration would arrive in Neutral B's turn and be emptied in A's Refresh. Duration keeps D177's counting so that Duration 1 stays "this turn"; the two read as a pair (end of a player's turn, start of a player's turn). Counting from entering Past matches "how long it persists in Past": "Target creature gets +3 Power this turn. Countdown 2" counted from creation would expire in Future before it ever applied. Mid-turn entry needs no new rule, since Pending already works this way, and a trace waiting at 0 in Future would be a strange state; the cost is that speeding up a Countdown 1 is strong. A sorted Future shows what resolves next, and the number and the position can never disagree. Ties need a rule: choosing makes creation and delay placement tools on a timeline people watch, while automatic movements keep the order, so no one chooses when no one acted (a trace counting down to the Countdown of a Frozen one stays on its far side). Placing a new trace deeper than Now adds nothing that passing doesn't give, and would put a placement decision on every cast, Neutral Behaviors included. Past has no key of its own — Duration doesn't order traces — so placing there is free, as in Pending; moving traces is meant to matter.
 
 **Considered:**
 - **Countdown counts like Duration** (101-a-2) — one rule, but countdowns would mostly resolve at the start of Neutral turns.
 - **Duration counts like Countdown** (101-a-3) — Duration 1 would last through the following Neutral turn, which D177 rejected (D116).
+- **Duration counts from creation** (D-b) — a delayed "this turn" effect would expire while it waits in Future.
+- **Duration counts only while in Past and pauses outside** (D-a2) — a returned trace keeps what was left, which needs a stored "turns already used" for little gain.
 - **A Countdown at 0 waits for the next player Beginning** (Z2), or the card says which (Z3).
 - **Future ordered by entry** (54-b) — stable positions, but the picture no longer shows what resolves next.
 - **A new trace anywhere among the Countdown 0 traces,** chosen by its controller (P2) — one rule for everything, but no added power.
@@ -93,7 +96,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 All in `playtest-variants.md` §Countdown and the Aether's order.
 
-**Open:** when Duration starts counting, at creation or on entering Past (`PLAN.md` item 101); a Countdown that doesn't count down (Frozen) and a trace's own activated abilities, such as Earth's installments (item 104); the name Countdown (item 39); which effect applies first across the Aether (item 125).
+**Open:** a Countdown that doesn't count down (Frozen) and a trace's own activated abilities, such as Earth's installments (item 104); the name Countdown (item 39); which effect applies first across the Aether (item 125).
 
 → `overview.md` (§1 Aether, §3 time words); `glossary.md` (Aether, Now marker, Pending, Countdown); `object-properties.md` (§3, §5 Card and Trace); `interaction-stack.md`; `docs/cards/mid-level.md`; `PLAN.md` Track A items 54 (resolved), 101, 104, 125.
 

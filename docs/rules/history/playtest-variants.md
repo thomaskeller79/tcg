@@ -717,6 +717,7 @@ Pending and resolves in that turn's Beginning, after the start-of-turn triggers;
 brings it to 0 sends it to Pending at once. Future is sorted by Countdown; only `Now` moves; a new
 trace without Countdown enters next to `Now`; an effect that moves a trace or changes its Countdown
 lets that effect's player place it — anywhere in Past or Pending, or among equal Countdowns.
+Duration counts from the trace entering Past and starts over on each entry.
 
 ### Variant — Countdown counts like Duration (101-a-2) · NOT ADOPTED (playtest fallback)
 One counting rule for both (the current turn, then player turns). Countdowns would mostly resolve
@@ -749,3 +750,11 @@ give the placement to the opponent.
 Pessimistic default; a card that wants free placement says so. Simpler to follow, but "move a trace
 within Past" would be pointless unless the card names the place, and it breaks the symmetry with
 Future and Pending.
+
+### Variant — Duration counts from creation (D-b) · NOT ADOPTED
+A trace with Countdown would use up its Duration while waiting in Future: "Target creature gets
++3 Power this turn. Countdown 2" would expire before it applied.
+
+### Variant — Duration counts only while in Past, pausing outside (D-a2) · NOT ADOPTED
+A trace returned from Past to Future keeps only the Duration it had left. Needs a stored "turns
+already used" next to the Duration, for little gain.
