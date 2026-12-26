@@ -13,7 +13,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 `PLAN.md` Track A item 125, 2026-12-17 to 2026-12-26. Before: D144 gave every effect a vessel but no order between lasting effects; a permanent's trace faded with the default Duration, so a permanent became harder to reach through it as it aged (D97); terrain had no trace; a bounced permanent read its current state, so a temporary buff could be banked (D69).
 
 **Adopted (user):**
-- **Every game object starts from its base values:** all its stored properties — its numbers (Power, Health, …), its list of abilities, its Behavior and the rest. A one-time effect changes them for good: it sets or changes a property, and adds, removes or alters an ability ("gains 1 Power and First Strike"; Armor 2 becoming Armor 3 for a cumulative ability). An added ability may carry its own duration ("gets +3 Power this turn"). Lasting effects can modify any of these properties, Behavior included; which ones only one-time effects change stays `PLAN.md` item 125. Bounce and Flicker read the base values (D69): an added ability goes along, with its duration; a lasting effect doesn't.
+- **Every game object starts from its base values:** all its stored properties — its numbers (Power, Health, …), its list of abilities, its Behavior and the rest. A one-time effect changes them for good: it sets or changes a property, and adds, removes or alters an ability ("gains 1 Power and First Strike"; Armor 2 becoming Armor 3 for a cumulative ability). An added ability may carry its own duration ("gets +3 Power this turn"). Lasting effects can modify any of these properties — Behavior, control, types, traits and Speed (an ordinary set) included — **except becoming a copy, which is one-time.** A copy takes the original's base values, the properties a Bounce keeps (name, type, traits, abilities, numbers, cost, Speed). A temporary copy is a card design: copy once, and grant an ability that changes it back. Derived properties (Element) aren't modified directly. Copy, control, types and traits are design traps (`docs/cards/design-traps.md`). Bounce and Flicker read the base values (D69): an added ability goes along, with its duration; a lasting effect doesn't.
 - **Every lasting effect has a trace, and lasting effects apply in the Aether's order: for each trace from left to right, every game object is updated with that trace.** One sweep over all objects at once, since effects read other objects (a condition on Power reads the modified Power). Sets, ±, grants and removals go in this one order — no timestamps, no order by kind. Moving a trace changes the result.
 - **Traces that change objects:**
   - **A permanent's trace** carries the permanent's lasting effects. They reach every object that meets their conditions, newcomers included, and end when the permanent, its trace or the ability is gone.
@@ -34,6 +34,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Aging needs traces nobody can reach that still hold a place in the order,** and that order must be visible: two ordinary lords already depend on it (Banner, "allied creatures get +1 Power", and War Drum, "creatures with Power 3 or more get +1 Power", give a 2-Power creature 4 or 3). Visible but unreachable, they are just traces in Past.
 - **Timed effects are wanted,** and as abilities on the permanent they need no rule of their own.
 - **Bounce reading base values** ends banking a temporary buff.
+- **One order needs no layers,** so control, types, traits and Speed can be lasting. A lasting copy would be a set of every property at its trace: cast after the lords, as it nearly always is, it would wipe their bonuses.
 
 **Considered** (`playtest-variants.md` §Ordering ongoing effects):
 - **A granted effect at the receiving permanent's trace** — it would apply before the ability exists in the sweep.
@@ -42,12 +43,14 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Only permanents with a lasting effect keep their trace** — a creature whose trace has faded and that later gains one has no place.
 - **Aging as a rule:** a permanent's trace reachable only during its Duration, or the **Aether fog** (faded traces of permanents keep their place but can't be reached).
 - **Every "this turn" effect tied to a trace** — timed effects are wanted.
+- **A lasting copy:** a set at its trace (wipes the lords' bonuses to its left), or replacing the values the sweep starts from (an exception to the one order). **Copying the original's values at the copy trace** — counts lasting effects twice (the copy takes the Banner's +1, then gets it again).
+- **Control only one-time,** a temporary steal as a give-back trace ("Afterwards, the player who controlled it when this was cast regains control. Countdown 1") — needs item 102; a lasting control change ends with its trace.
 
 **Replaces** (→ `decisions-archive.md`): D97's "permanents get harder to reach through their trace as they age"; D69's banked temporary buff. Refines D144 (effects now have an order; an added ability may carry its own duration) and D181 (five Setup traces; the Map's rules and terrain's lasting effects).
 
-**Open:** the test case for pure left to right (Sky Banner left of Wind Shrine); whether types, traits and Speed can be changed by lasting effects; Duration's counting (all `PLAN.md` item 125); a UI for one trace per permanent in Past (Track B item 127).
+**Open:** the test case for pure left to right (Sky Banner left of Wind Shrine); Duration's counting (all `PLAN.md` item 125); a UI for one trace per permanent in Past (Track B item 127).
 
-→ `overview.md` (§1 Aether); `object-properties.md` (§2, §3, §5 Trace); `glossary.md` (Trace, Modifier, Un-summon); `setup.md`; `history/playtest-variants.md`; `PLAN.md` Track A item 125, Track B item 127, Track C items 8 and 14.
+→ `overview.md` (§1 Aether); `object-properties.md` (§2, §3, §5 Trace); `glossary.md` (Trace, Modifier, Un-summon); `setup.md`; `docs/cards/design-traps.md`; `history/playtest-variants.md`; `PLAN.md` Track A item 125, Track B item 127, Track C items 8 and 14.
 
 ---
 

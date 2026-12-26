@@ -734,6 +734,19 @@ Discard, too strong; only ends the effect (M4-b) — needs a stored "inactive" s
 leftmost; **A2**: always leftmost with the Setup traces; **A3**: a card moved by a cost isn't bound to
 the trace. Replaced by triggers that create a trace (D182).
 
+### Variant — a lasting copy as a set at its trace (CP-a) · NOT ADOPTED
+No new rule, but a copy is nearly always cast after the lords, so it wipes their bonuses: the copy
+shows 2 while the original shows 3. Also **CP-b**: a lasting copy replaces the values the sweep
+starts from, so every lasting effect still applies — an exception to the one order, like MTG's
+layer 1. And **copying the original's values at the copy trace** (C1-b) instead of its base
+values: counts lasting effects twice. Copy stays one-time (D182).
+
+### Variant — control only as a one-time change · NOT ADOPTED
+A temporary steal as a give-back trace: "Afterwards, the player who controlled it when this was
+cast regains control. Countdown 1" (needs item 102; naming the player at casting keeps overlapping
+steals right). Under D182 a lasting control change ends with its trace; overlapping steals go by
+order.
+
 ### Variant — only permanents with a lasting effect keep their trace (P3) · NOT ADOPTED
 A vanilla creature's trace fades with its Duration, which keeps Past small. A creature whose trace
 has faded and that later gains a lasting ability has no place in the order.
