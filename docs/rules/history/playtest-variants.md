@@ -747,6 +747,14 @@ cast regains control. Countdown 1" (needs item 102; naming the player at casting
 steals right). Under D182 a lasting control change ends with its trace; overlapping steals go by
 order.
 
+### Variant — Behavior deleted on a change of control, or "player" while controlled · NOT ADOPTED
+Every effect that returns a permanent to Neutral (the end of a temporary steal) would have to name a
+Behavior again. Kept instead, without effect while a player controls the permanent (D182).
+
+### Variant — Element as a changeable set (E2) · NOT ADOPTED
+Effects add or remove Elements like traits (the Corruption idea's Taint). Needs a rule for what an
+Element on a permanent does; Element stays derived (E1) until a card needs it.
+
 ### Variant — only permanents with a lasting effect keep their trace (P3) · NOT ADOPTED
 A vanilla creature's trace fades with its Duration, which keeps Past small. A creature whose trace
 has faded and that later gains a lasting ability has no place in the order.
