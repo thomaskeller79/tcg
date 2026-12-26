@@ -244,8 +244,8 @@ hex as a genuine tactical option.
 ## Objects leaving every zone (D97)
 
 **Current rule (adopted to try):** an object that leaves every zone ceases to exist; links through
-it are joined up, so a permanent can be reached through its trace only while the trace lasts. See
-`../object-properties.md` §2.
+it are joined up. A permanent's trace lasts as long as the permanent (D182), so a permanent stays
+reachable through it. See `../object-properties.md` §2.
 
 ### Variant — record state · NOT ADOPTED, kept as the fallback
 An object that leaves every zone stays as a record: no player can select it, but stored links
@@ -253,12 +253,10 @@ An object that leaves every zone stays as a record: no player can select it, but
 
 **Argued for:** nothing is ever lost; any chain can always be walked back to its card.
 
-**Why not (for now):** it is an exile zone under another name, and it removes the age-hardening
-D97 wants to try — permanents becoming harder to reach through their trace as it fades, which makes
-trace Duration a design lever.
+**Why not (for now):** it is an exile zone under another name. (It was also argued to remove D97's
+age-hardening; D182 dropped that.)
 
-**Worth revisiting if:** age-hardening isn't fun in play, or cards keep wanting to reach a faded
-trace. Switching back only changes what the rules may read; the engine can keep the records anyway.
+**Worth revisiting if:** cards keep wanting to reach a faded trace. Switching back only changes what the rules may read; the engine can keep the records anyway.
 
 ## What a falling permanent leaves (D110, D111)
 
@@ -641,16 +639,17 @@ separated by "then" goes into the Aether as its own trace. Not discussed further
 
 ## Ordering ongoing effects (`PLAN.md` Track A item 125)
 
-**Current rule (D144):** an effect is permanent or lives as long as its vessel, a trace or a
-permanent with a static ability; no order between ongoing effects is defined. **Working
-hypothesis (item 125, not decided):** every ongoing effect has a trace, a permanent's trace lasts
-as long as the permanent, and effects apply from left to right in the Aether. Test scenarios used
+**Current rule (D182):** every object starts from its base values (numbers and abilities; a
+one-time effect changes them for good); every lasting effect has a trace; for each trace from left
+to right in the Aether, every object is updated with that trace. A permanent's trace lasts as long
+as the permanent; a granted lasting effect sits at the granting trace; cards in the Mind have no
+lasting effects (they create a trace with a trigger). Test scenarios used
 to compare the first options: S1 undo a resolved +3 Power with one card; S2 one answer undoes a
 spell's +1 on five creatures; S3 destroying a Banner ends its bonus; S4 removing printed and
 granted First Strike; S5 Ice, Fire and Light reach a −2 Power curse; S6 a permanent +1 can be
 removed later (nice, not required).
 
-### Variant — timed effects with their own expiry · OPEN (playtest)
+### Variant — timed effects with their own expiry · ADOPTED (D182, as an added ability with its own duration)
 "Gets +3 Power this turn" ends in the next Refresh whatever happens to its trace (the user's
 first reading: in most games the tie to a trace isn't implied, and it should be stated). Can't be
 dispelled after it resolves; Ice and Fire can't touch it. Kept as a playtest question against tied
@@ -709,6 +708,42 @@ right keeps the timestamp results and makes the order visible.
 
 ### Variant — no ongoing sets (R1) · NOT ADOPTED
 Sets stay allowed, but are meant to be rare; prefer ± or the trigger patterns in item 125.
+
+### Variant — every "this turn" effect tied to a trace · NOT ADOPTED
+Would follow from "modifiers live only in traces" taken strictly. Timed effects are wanted (user);
+as an ability added to the permanent with its own duration they need no rule of their own (D182).
+
+### Variant — a granted lasting effect at the receiving permanent's trace (G4-b) · NOT ADOPTED
+A trace gives a creature "allies get +1 Power"; the +1 would sit at the creature's trace. If that
+trace is left of "creatures lose all abilities" and the granting trace right of it, the +1 applies
+before the ability exists in the sweep.
+
+### Variant — two sweeps (G4-c) · NOT ADOPTED
+A first sweep adds abilities to objects, a second applies modifiers. MTG's layers 6 and 7 — an
+order by kind — and it loops when a grant's condition reads Power.
+
+### Variant — no granted lasting effects (G4-d) · NOT ADOPTED
+Simple, but loses the classic aura ("this creature gives allies +1 Power" granted by a spell).
+
+### Variant — lasting effects of cards in the Mind at the trace that moved the card · NOT ADOPTED
+An Anger-style card's effect sits at the trace that put it into its section (Setup, a draw, a
+cast), and that trace lasts while the card stays there. Destroying the trace then: destroys the
+card (M4-a) — destroying Anger's cast trace would wipe the creature, the trace and the card in the
+Discard, too strong; only ends the effect (M4-b) — needs a stored "inactive" state; returns the card
+(M4-c) — odd for a draw, impossible for Setup. Also **A1**: at that trace while it exists, then
+leftmost; **A2**: always leftmost with the Setup traces; **A3**: a card moved by a cost isn't bound to
+the trace. Replaced by triggers that create a trace (D182).
+
+### Variant — only permanents with a lasting effect keep their trace (P3) · NOT ADOPTED
+A vanilla creature's trace fades with its Duration, which keeps Past small. A creature whose trace
+has faded and that later gains a lasting ability has no place in the order.
+
+### Variant — aging: a permanent's trace reachable only during its Duration (O2) · NOT ADOPTED
+Keeps D97's age-hardening as a rule; the trace stays for the order but cards stop reaching it. Also
+**the Aether fog** (user): faded traces of permanents go into a fog where nothing reaches them but
+they keep their order. The order must stay visible (Banner and War Drum give a 2-Power creature 4
+or 3 depending on it), and then the fog is just traces in Past nobody can reach. A card that wants
+aging says so.
 
 ## Countdown and the Aether's order (D179)
 

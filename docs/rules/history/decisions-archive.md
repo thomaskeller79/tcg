@@ -4,6 +4,20 @@
 
 ---
 
+### D182 — replacements in D97 and D69 (aging through a permanent's trace, banking a temporary buff)
+
+*Replaced by D182 (2026-12-26): a permanent's trace lasts as long as the permanent; Bounce and Flicker read the base values. Moved verbatim.*
+
+**D97**, end of the sentence on joined-up links, after "So Mind → Matter stays reachable (a card and the permanent it produced stay linked while both exist),":
+
+while Aether → Matter lasts only while the trace does — permanents get harder to reach through their trace as they age, making Duration a design lever.
+
+**D69**, from "Property tiers fall out of this directly":
+
+This lets a temporary buff be "banked" into a permanent upgrade via Bounce — accepted as intentional, differently-costed design space (a lasting +2/+2 is categorically more expensive than a temporary one) rather than something the engine should prevent.
+
+---
+
 ### D180 — replacements in D98, D163 and D45 (the history track, physical traces leaving the Aether)
 
 *Replaced by D180 (2026-12-22/23): Past is the record temporal conditions read. Moved verbatim.*
