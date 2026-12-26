@@ -639,7 +639,7 @@ separated by "then" goes into the Aether as its own trace. Not discussed further
 
 ## Ordering ongoing effects (`PLAN.md` Track A item 125)
 
-**Current rule (D182):** every object starts from its base values (numbers and abilities; a
+**Current rule (D182):** every object starts from its base values (all its stored properties; a
 one-time effect changes them for good); every lasting effect has a trace; for each trace from left
 to right in the Aether, every object is updated with that trace. A permanent's trace lasts as long
 as the permanent; a granted lasting effect sits at the granting trace; cards in the Mind have no
