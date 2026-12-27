@@ -98,7 +98,7 @@ Each step is choose → bind → pay (`interaction-stack.md` §Casting). Text co
 | **R1** E4 create Warrior | ✓ | Fire Warrior #41, 2 Energy left (D160), parent = payer (A). | **t4** Warcaller for #41 (A) | ✓ **created Fire Warrior #41** |
 | **R1** E4 create Warrior | ✓ | Fire Warrior #42. | **t5** Warcaller for #42 (A) | ✓ **created Fire Warrior #42** |
 | **R1** E4 create Imp | ✓ | Ember Imp #43, Neutral, parentless root, 2 Energy left (D160). | none | ✓ **created Ember Imp #43** |
-| **R2 Into Past** | | Trace → Past (Duration 5). | | |
+| **R2 Into Past** | | Trace → Past; it created permanents, so it lasts as long as they do (D182). | | |
 | **R3 Triggers** | | The collected triggers enter Pending. | | |
 
 ## Trigger order

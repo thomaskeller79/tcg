@@ -89,7 +89,7 @@ The Champion **has an Energy value and spends it directly**, exactly like a crea
 1. **recharge** — rec refill to max each turn, no carryover.
 2. **Champion base Energy** — the baseline total (proposed: 7, tuning) that funds all of draw/bond/move/attack/ability each turn. See `champions.md`.
 3. **Champion starting Energy at Setup** (D114) — placeholder 4 for both Champions, real number deferred.
-4. **Trace Duration** (D50, D144, D177) — ends in the Refresh after X turns have ended, the current turn always counted, later only player turns; placeholder about 10, real number deferred.
+4. **Trace Duration** (D50, D144, D177) — ends in the Refresh after X turns have ended, the current turn always counted, later only player turns; default 1 for a trace with a one-time effect; placeholder about 10 for one with a lasting effect, real number deferred (D182).
 5. **Entry Energy** (D160) — placeholder 2, kept below the Attack cost; set together with the default action costs (`PLAN.md` Track A item 67).
 
 ## Complexity discipline

@@ -31,6 +31,8 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **A permanent's trace lasts exactly as long as the permanent, both ways:** it doesn't fade while the permanent exists, and destroying it destroys the permanent (un-summon, D141). Its price is set card by card. A permanent gets no harder to reach through its trace as it ages; a card that wants that says so ("Destroy target trace of a permanent that entered this turn").
 - **The Setup trace is split wherever the order could matter,** always the same way: Setup leaves five Setup traces, from left to right — the Map's rules (lasting effects a Map brings, such as "all creatures have +1 Power"), terrain, the Neutral permanents, Champion A's, Champion B's. A single Setup trace stays only where the order can never matter; between the Map's rules, terrain's, Neutrals' and Champions' lasting effects it can. The Map's rules come first: they are the frame everything placed afterwards builds on.
 - **Cards in the Mind have no lasting effects.** A card that wants one (like MTG's Anger) creates a trace with a trigger: *"When this card is put into your Discard, create a trace with 'Creatures you control have Haste. Destroy this trace if that card leaves your Discard.' Duration 20."* That trace works like any trace with a lasting effect.
+- **The default Duration of a trace with a one-time effect is 1** (DD2), as for physical traces; a card may print a longer one. A trace with a lasting effect keeps the long default (about 10 turns, a placeholder, D144) unless it states its own. Once resolved, a one-time trace matters only to conditions, which read the current turn, and to cards that act on Past (replay, the water cycle, destroying traces in Past).
+- **Pure left to right stays; playtesting decides** (T1). Sky Banner ("Allies with Flying get +1 Power") left of Wind Shrine ("Allies have Flying") gives a flyer no bonus until someone moves a trace; the dependency rule stays the fallback (`playtest-variants.md`).
 - **Countdown changes only through one-time effects** ("gains/loses Countdown X", D179). A lasting effect may give them to new traces ("abilities you activate gain Countdown 1").
 
 **Why:**
@@ -40,6 +42,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Keeping Behavior inactive instead of deleting it on a change of control** spares every effect that returns a permanent to Neutral from naming its Behavior again.
 - **Timed effects are wanted,** and as abilities on the permanent they need no rule of their own.
 - **Bounce reading base values** ends banking a temporary buff.
+- **Duration 1 for one-time traces** keeps Past to this turn's events and the lasting effects, and treats physical and magical one-time effects alike; Ice's longer Duration becomes the way to keep a trace for a later replay. **Pure left to right** is visible and predictable; the hope (user) is that the Aether's extra possibilities make up for the unusual semantics.
 - **One order needs no layers,** so control, types, traits and Speed can be lasting. A lasting copy would be a set of every property at its trace: cast after the lords, as it nearly always is, it would wipe their bonuses.
 
 **Considered** (`playtest-variants.md` §Ordering ongoing effects):
@@ -49,15 +52,17 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Only permanents with a lasting effect keep their trace** — a creature whose trace has faded and that later gains one has no place.
 - **Aging as a rule:** a permanent's trace reachable only during its Duration, or the **Aether fog** (faded traces of permanents keep their place but can't be reached).
 - **Every "this turn" effect tied to a trace** — timed effects are wanted.
+- **The long default Duration for every trace** (DD1) — Past fills with traces that only Past cards still use; **no default at all** (DD3) — every lasting effect would have to state one.
+- **The dependency rule now** (T2) — correct in more cases, but the order is no longer visible at a glance; kept as the fallback.
 - **A lasting copy:** a set at its trace (wipes the lords' bonuses to its left), or replacing the values the sweep starts from (an exception to the one order). **Copying the original's values at the copy trace** — counts lasting effects twice (the copy takes the Banner's +1, then gets it again).
 - **Behavior deleted when control changes,** or a "player" value while controlled — every return to Neutral would have to name a Behavior. **Element as a changeable set** (E2) — needs a rule for what an Element on a permanent does.
 - **Control only one-time,** a temporary steal as a give-back trace ("Afterwards, the player who controlled it when this was cast regains control. Countdown 1") — needs item 102; a lasting control change ends with its trace.
 
-**Replaces** (→ `decisions-archive.md`): D97's "permanents get harder to reach through their trace as they age"; D69's banked temporary buff. Refines D144 (effects now have an order; an added ability may carry its own duration) and D181 (five Setup traces; the Map's rules and terrain's lasting effects).
+**Replaces** (→ `decisions-archive.md`): D97's "permanents get harder to reach through their trace as they age"; D69's banked temporary buff. Refines D144 (effects now have an order; an added ability may carry its own duration; the long default Duration only for traces with a lasting effect) and D181 (five Setup traces; the Map's rules and terrain's lasting effects).
 
-**Open:** the test case for pure left to right (Sky Banner left of Wind Shrine); Duration's counting (all `PLAN.md` item 125); a UI for one trace per permanent in Past (Track B item 127).
+**Open:** a UI for one trace per permanent in Past (`PLAN.md` Track B item 127); Duration as a design space (`docs/cards/mid-level.md` §Assign when needed).
 
-→ `overview.md` (§1 Aether); `object-properties.md` (§2, §3, §5 Trace); `glossary.md` (Trace, Modifier, Un-summon); `setup.md`; `docs/cards/design-traps.md`; `history/playtest-variants.md`; `PLAN.md` Track A item 125, Track B item 127, Track C items 8 and 14.
+→ `overview.md` (§1 Aether); `object-properties.md` (§2, §3, §5 Trace); `glossary.md` (Trace, Modifier, Un-summon); `setup.md`; `docs/cards/design-traps.md`; `history/playtest-variants.md`; `PLAN.md` Track A item 125 (resolved), Track B item 127, Track C items 8 and 14.
 
 ---
 
