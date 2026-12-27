@@ -139,6 +139,33 @@ Variant 2 stays here as a real alternative worth an actual playtest.
 
 ---
 
+## How the cost marks are tracked (D176, D183)
+
+**Current rule (D183, adopted to try):** once per turn (`x*En`) and the `~`/`!` lock are
+conditions on the traces in the current turn — the ability is activatable while no trace with its
+action that you control is there, the permanent while no trace there shows it paying `~` or `!`.
+Destroying or moving your own trace frees the action or the permanent. See `../economy.md`.
+
+### Variant — K1, a lock with a duration on the permanent · NOT ADOPTED, the way back
+
+Paying `x*En` adds "this ability can't be activated this turn" to the permanent; `~` and `!` add
+"can't activate abilities this turn". Added abilities with their own duration (D182), so no new
+mechanism, and trace cards can't free anything. Goes along with Bounce and Flicker, and with a
+copy (a copy of a Champion that drew couldn't draw). **Worth revisiting if:** freeing actions
+through the Aether turns out too strong, above all extra attacks.
+
+### Variant — K2, a counter on the ability · NOT ADOPTED
+
+The ability counts its uses this turn; Refresh resets it. A new kind of property and a new reset
+step; unclear whether the counter survives a Bounce.
+
+### Variant — "a trace of this ability" · NOT ADOPTED
+
+Once per turn keyed on the ability (the trace's source), not its action. Every `*` card has to
+say it, and the shared-action design space ("activate exactly one of these") is lost.
+
+---
+
 ## Summoning sickness (D89, D160)
 
 **Current rule (D160):** a permanent enters with 2 Activation Points (placeholder, below the Attack

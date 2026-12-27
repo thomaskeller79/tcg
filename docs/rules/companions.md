@@ -82,3 +82,4 @@ The network root above is one graph (terrain/mana); the **Ancestry** (`ancestry.
 ## Open questions
 
 2. **Meta-progression shape:** "more linear than the Champion" — needs its own pass once the meta-layer is actually being designed (post-M4, PLAN §9). Parked, not blocking the in-match rules above.
+3. **Does a Companion's Bond share the Champion's limit?** Once per turn reads the traces with the same action that you control (D183), and both Bonds have the action Bond, so today a Champion and its Companions bond only once between them per turn. A design question: keep that tension, or give the Companion's Bond an action of its own.

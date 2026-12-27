@@ -4,6 +4,24 @@
 
 ---
 
+### D183 — replacements in D181, D177 and D144 (once per turn and the `~` lock held by the permanent)
+
+*Replaced by D183 (2026-12-28): once per turn and the commit lock are conditions on the traces in the current turn. Moved verbatim.*
+
+**D181**, adopted:
+
+- **Once per turn (D176) is tracked on the permanent,** not read from the Aether: destroying a trace doesn't free the ability again (user). The mechanism is open (`PLAN.md` item 126).
+
+**D177**, in "Cards say this turn":
+
+the `~`/`!` lock is "can't activate abilities this turn".
+
+**D144**, adopted:
+
+- **The `~AP` lock (D116) stays** a cost flavor tied to the turn structure: it comes from a cost, not from an effect with a vessel.
+
+---
+
 ### D182 — replacements in D97 and D69 (aging through a permanent's trace, banking a temporary buff)
 
 *Replaced by D182 (2026-12-26): a permanent's trace lasts as long as the permanent; Bounce and Flicker read the base values. Moved verbatim.*

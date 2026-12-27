@@ -12,3 +12,11 @@ Lasting effects apply trace by trace from left to right in the Aether, over each
 - **Control may change through a lasting effect;** overlapping steals go by order, the rightmost wins. A lord left of the steal still sees the old controller: a stolen creature keeps its old controller's "allied creatures get +1 Power" and doesn't get yours. A card whose steal should feel complete may be better as a one-time change.
 - **Types and traits** granted to the right of an effect that reads them come too late: Sky Banner ("Allies with Flying get +1 Power") left of Wind Shrine ("Allies have Flying") gives a flyer no bonus until someone moves a trace (D182: kept, playtesting decides).
 - **Lasting sets** ("creatures have Power 1") wipe everything to their left, and hide one-time changes beneath them until they end: a one-time "+2 Power" under the set shows nothing. Keep them rare; prefer ±.
+
+## Freeing your own actions (D183)
+
+Once per turn and the `~`/`!` lock read the traces in the current turn, so destroying or moving your own trace frees the action or the permanent again.
+
+- **Extra attacks.** Default Attack is `3~En`: destroying your own Attack trace lets the creature attack again if it has 3 Energy left. A cheap, repeatable trace destroy together with Energy grants gives unlimited attacks — price it like a repeatable untap.
+- **Moving a resolved trace into Future** makes it resolve again and frees its action: keep it expensive.
+- **Shared actions** share once per turn: abilities with the same action limit each other ("activate exactly one of these"). A card that must not share the limit needs an action of its own.

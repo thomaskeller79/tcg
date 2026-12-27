@@ -8,6 +8,32 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
+### D183 — The cost marks read the Aether: once per turn and the commit lock are conditions on the traces in the current turn
+
+`PLAN.md` Track A item 126, 2026-12-27/28. Before: D181 tracked once per turn on the permanent, so destroying a trace couldn't free the ability again, with the mechanism open; the `~`/`!` lock was "the permanent can't activate abilities this turn", held by the permanent (D144, D176, D177).
+
+**Adopted (user):**
+- **Once per turn reads the Aether:** `x*En` spends exactly x, and the ability can be activated only while **no trace with its action that you control is in the current turn** (this turn's section of Past, `Now` and Pending). Abilities that share an action share the limit: the user's "you may activate exactly one of these abilities" is a card design.
+- **Commit reads the Aether:** a permanent can activate abilities only while **no trace in the current turn shows it paying a `~` or `!` cost**. Traces record the costs paid (D181), the mark included.
+- **Exhaust** is commit plus its drain: the drain of all remaining Energy changes the permanent for good, so destroying the trace frees the permanent but gives no Energy back.
+- **Whether an activation is legal is checked against the truth,** not the player's view. A player who is shown a trace as something else (a Pretend) and activates is refused, and that is a contradiction for the Pretend (D173).
+
+**Why (user):** it opens design space and the consequences are acceptable. Destroying or moving your own trace frees the ability, but moving a resolved trace into Future must be expensive anyway (it resolves again), and moving a Pending trace into Future frees the ability while the turn still gets only one draw or bond. Shared actions create tension worth having ("exactly one of these"); an ability that truly must not be used twice gets its own mechanism when a card needs one — Draw and Bond don't. The order exhaust ≥ commit ≥ once per turn (D176) still holds: destroying a `!` trace frees the permanent without Energy, a `~` trace frees the permanent, a `*` trace frees one action. Nothing is stored on the permanent and nothing expires in Refresh. Accepted: destroying your own Attack trace lets a creature attack again if it has 3 Energy left; Flicker makes a new permanent, so its old commit traces don't lock it, but it enters with 2 Energy (D160), below Attack's 3. Playtesting decides (user: "we need to test it and can always go back").
+
+**Considered:**
+- **K1, a lock with a duration:** paying `x*En` adds "this ability can't be activated this turn" to the permanent (an added ability with its own duration, D182); it went along with Bounce and Flicker and also with a copy.
+- **K2, a counter** on the ability, reset in Refresh — a new kind of property and a new reset step.
+- **"A trace of this ability"** in place of the action — every `*` card would have to say it, and it loses the shared-action design space.
+- **Keeping `~` and `!` as locks on the permanent** (Claude): Attack is `3~En`, and a trace-destroy card would allow multi-attack. Accepted as a card cost (`docs/cards/design-traps.md`).
+
+**Replaces** (→ `decisions-archive.md`): D181's "once per turn is tracked on the permanent"; D177's "the `~`/`!` lock is 'can't activate abilities this turn'"; D144's "the `~AP` lock stays a cost flavor … not from an effect with a vessel". Refines D176 (same order, read from the Aether).
+
+**Open:** whether a Champion's and its Companion's Bond share one action (`companions.md` §Open questions).
+
+→ `economy.md` (§Energy cost flavors); `glossary.md` (Drain, `!`, `~`, `*`); `overview.md` (§3 cost flavors); `champions.md`; `companions.md`; `docs/cards/design-traps.md`; `history/playtest-variants.md`; `PLAN.md` Track A item 126 (resolved).
+
+---
+
 ### D182 — Lasting effects apply in the Aether's order: base values first, then trace by trace from left to right; a permanent's trace lasts as long as the permanent; cards in the Mind have no lasting effects
 
 `PLAN.md` Track A item 125, 2026-12-17 to 2026-12-26. Before: D144 gave every effect a vessel but no order between lasting effects; a permanent's trace faded with the default Duration, so a permanent became harder to reach through it as it aged (D97); terrain had no trace; a bounced permanent read its current state, so a temporary buff could be banked (D69).
@@ -66,7 +92,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
-### D181 — The Refresh trace records Refresh and separates turns; the Setup traces last while what they created does; conditions read only the current turn; ability trace; Past is not a replayable log
+### D181 — The Refresh trace records Refresh and separates turns; the Setup traces last while what they created does; conditions read only the current turn; ability trace; Past is not a replayable log *(replaced parts in `decisions-archive.md`)*
 
 `PLAN.md` Track A item 85 (what D180 left open), 2026-12-23. Before: Refresh and Setup left no trace, so expiry, recharge and falls caused by expiry couldn't be asked about; D180's turn boundary was a bare marker; whether conditions may read earlier turns was open; every trace was an ability's.
 
@@ -76,7 +102,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Conditions read only the current turn** (D180). Older turn sections aren't read, so older boundaries can fade.
 - **An ability trace** is a trace an ability left — casting a card is activating its Cast ability (D142), so every trace except the Refresh and Setup traces. **Cards that move, destroy, delay or copy traces name ability traces** ("destroy target ability trace"); conditions say "trace" and so also see what Refresh did. No rule protects the Refresh and Setup traces: no card reaches them unless it says so.
 - **Kinds of trace are told apart by what traces carry:** their actions (D170) — every ability has one, Cast and Summon included, and triggers too — and whether they are activated or triggered, a Trace property. Group names come only when cards need them.
-- **Once per turn (D176) is tracked on the permanent,** not read from the Aether: destroying a trace doesn't free the ability again (user). The mechanism is open (`PLAN.md` item 126).
+- *(Once per turn: D183.)*
 - **Past is not a replayable log:** applying its traces to an earlier state doesn't give the current one — traces fade or are destroyed, parts are hidden or Pretend. The current state is kept separately, as the objects' properties in every zone.
 
 **Why (user):** the Refresh trace fills the gap D180 left and is the natural separator between turns. Duration 1 is enough when only the current turn is read. A trace that creates permanents lasts as long as they do (D182), and the Setup traces are such traces; the game ends before the Champions' could fade. Naming the normal traces lets cards say positively what they reach, instead of a "never" rule or a "non-…" exclusion, and it covers future special traces as well.
@@ -87,8 +113,6 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **The Setup traces at Duration 1,** like the Refresh trace.
 - **Accepting that an "any trace" destroy reaches a Setup trace** (S1), a rule that the Setup traces can't be destroyed (S3), or naming the special traces ("pillar trace") and having cards say "non-pillar trace".
 - **"Activation trace"** as a name for traces of abilities other than Cast — not needed, kinds of trace go by action.
-
-**Open:** how once per turn is tracked on the permanent (`PLAN.md` item 126).
 
 → `overview.md` (§1 Aether, Refresh); `glossary.md` (Trace, Current turn); `object-properties.md` (§5 Trace); `setup.md`; `history/terminology-review.md` (O5, K2); `champions.md`; `PLAN.md` Track A items 85 (resolved), 125, 126, Track D item 42.
 
@@ -191,14 +215,14 @@ All in `playtest-variants.md` §Countdown and the Aether's order.
 
 ---
 
-### D177 — A turn is Refresh, Beginning, Action, End: expiry moves into Refresh; cards say "this turn"; Duration counts the current turn, then player turns
+### D177 — A turn is Refresh, Beginning, Action, End: expiry moves into Refresh; cards say "this turn"; Duration counts the current turn, then player turns *(replaced parts in `decisions-archive.md`)*
 
 New Track A topic from the user, 2026-12-08/09: card text keeps naming three moments around a turn change ("at the end of your turn", "until end of turn", "at the beginning of your turn"); can they become one? Before: three phases (D21) — Beginning held refresh, recharge and the start-of-turn triggers, End the end-of-turn triggers and the expiry of "until end of turn" effects; Duration counted the ends of player turns (D144).
 
 **Adopted (user):**
 - **A turn has four phases, one job each.** **Refresh:** one instruction with no order inside and no priority — expiry of every effect whose Duration has run out, the deck-out check (D167), mana refresh and Energy recharge; an expiry that fells one Champion while the other is decked out is therefore a draw (D113), and triggers it fires join the Beginning's. **Beginning:** start-of-turn triggers, APNAP, priority while Pending is non-empty (D128). **Action:** unchanged. **End:** end-of-turn triggers, which see the turn as it ended — this turn's effects still apply, nothing is refreshed yet.
 - **Triggers read the current state;** a card never refers back to an earlier one. Cards name two time points, "at the start of your turn" and "at the end of your turn".
-- **Cards say "this turn"** for the short duration: "gets +3 Power this turn"; the `~`/`!` lock is "can't activate abilities this turn". It is the span from one Refresh to the next — the same span a query ("attacked this turn") and once per turn (D176) read.
+- **Cards say "this turn"** for the short duration: "gets +3 Power this turn" (the `~`/`!` lock: D183). It is the span from one Refresh to the next — the same span a query ("attacked this turn") and once per turn (D176) read.
 - **Duration X ends in the Refresh after X turns have ended: the current turn always counts, later only player turns.** Duration 1 is exactly "this turn", whatever turn it is created in.
 - **The last chance to act** at the end of a turn stays as it is — the active Champion's final pass already opens a response window (D21) — kept for now, to be challenged (`PLAN.md` item 117).
 
@@ -934,7 +958,7 @@ Closes the duration question raised during `PLAN.md` Track A item 51. Before: D5
 - **An effect is permanent, or lives as long as its vessel:** a trace (its `Duration X`; destroying the trace ends it early) or a permanent with a static ability. "Until end of turn" is a short Duration, not a duration kind of its own.
 - The default Duration (5 rounds) becomes about 10 turns, still a placeholder. How turns are counted: D177.
 - **±X is a modifier**, counted while its vessel exists (`glossary.md` **Modifier**, pillar 5), which is why ±X must be the exact mirror of −X (D143).
-- **The `~AP` lock (D116) stays** a cost flavor tied to the turn structure: it comes from a cost, not from an effect with a vessel.
+- *(The `~AP` lock: D183.)*
 
 **Why (user):** it gives the Aether, a concept unique to this game, more weight — interacting with traces matters more, and dispelling an effect is destroying its trace, with no layer or timestamp system. Rounds are too coarse: some effects must end with this turn.
 
