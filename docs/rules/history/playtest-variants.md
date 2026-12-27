@@ -707,7 +707,13 @@ all four right but depend on unseen history once both were there before the crea
 right keeps the timestamp results and makes the order visible.
 
 ### Variant — no ongoing sets (R1) · NOT ADOPTED
-Sets stay allowed, but are meant to be rare; prefer ± or the trigger patterns in item 125.
+Sets stay allowed, but are meant to be rare; prefer ±.
+
+### Variant — setters as triggers · NOT ADOPTED
+A card that shouldn't be a lasting set lowers and raises the value with triggers instead. Delta pattern: *"Silencing Tower. Structure. When this enters, and whenever a creature comes within distance 2 of this: if that creature doesn't have Silenced, it gets −X Power, where X is its Power, and gains Silenced X: 'When this is no longer within distance 2 of any Silencing Tower, it gets +X Power and loses Silenced X.'"* — keeps gains made inside, needs stored values below 0; its triggers leave a window in Pending. Set-only values only allow snapshot and restore (a Behavior bell): a change made inside is lost, and different setters overlapping restore the wrong value — not worth it for Behavior.
+Not needed under D182: a permanent with "creatures within distance 2 have Power 0" works as a lasting
+set. The only gain is that one-time changes stay visible under it; and X includes lasting bonuses
+read when the trigger resolves, so a lord that leaves in between is given back by "+X".
 
 ### Variant — every "this turn" effect tied to a trace · NOT ADOPTED
 Would follow from "modifiers live only in traces" taken strictly. Timed effects are wanted (user);
