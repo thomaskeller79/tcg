@@ -29,6 +29,8 @@ The user wants to train their own vocabulary. Whenever the user uses an outdated
 | until end of turn, until the end of this turn | **this turn** — expiry happens in the next turn's Refresh phase | D177 |
 | main phase | **Action** phase | D21 |
 | refresh/recharge as part of the Beginning | its own phase, **Refresh**: a turn is Refresh, Beginning, Action, End | D177 |
-| Immediate Past (the part of Past in this turn) | **the current turn** — this turn's section of Past, `Now` and Pending | D180 |
+| Immediate Past (the part of Past in this turn) | **Recent** — a section of its own, between Past and `Now` | D184 |
+| the current turn (as a part of the Aether) | **Recent or Pending** — no group name yet | D184 |
+| a trace "in Now" | nothing is ever in `Now` — it's a point between two traces | D184 |
 
 Add a row whenever a decision settles a term the user used differently before. The current terms live in `docs/rules/glossary.md`.

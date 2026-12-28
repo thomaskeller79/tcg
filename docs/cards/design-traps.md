@@ -15,8 +15,8 @@ Lasting effects apply trace by trace from left to right in the Aether, over each
 
 ## Freeing your own actions (D183)
 
-Once per turn and the `~`/`!` lock read the traces in the current turn, so destroying or moving your own trace frees the action or the permanent again.
+Once per turn and the `~`/`!` lock read the traces in Recent and Pending, so destroying or moving your own trace frees the action or the permanent again.
 
 - **Extra attacks.** Default Attack is `3~En`: destroying your own Attack trace lets the creature attack again if it has 3 Energy left. A cheap, repeatable trace destroy together with Energy grants gives unlimited attacks — price it like a repeatable untap.
-- **Moving a resolved trace into Future** makes it resolve again and frees its action: keep it expensive.
+- **Moving a resolved trace (in Recent or Past) into Future** makes it resolve again and frees its action: keep it expensive.
 - **Shared actions** share once per turn: abilities with the same action limit each other ("activate exactly one of these"). A card that must not share the limit needs an action of its own.

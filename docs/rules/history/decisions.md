@@ -8,13 +8,42 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
-### D183 — The cost marks read the Aether: once per turn and the commit lock are conditions on the traces in the current turn
+### D184 — Recent: the traces resolved this turn are a section of their own, between Past and `Now`
+
+Raised by the user after D183, 2026-12-28. Before: the Aether had three sections; "the current turn" (D180, working name) was this turn's part of Past, `Now` and Pending, marked off by turn boundaries in Past; Duration counted from entering Past.
+
+**Adopted (user):**
+- **Four sections,** left to right: **Past** (traces resolved in earlier turns), **Recent** (traces resolved this turn), **Pending**, **Future**. A card that says "in Past" doesn't reach Recent, just as "in Future" doesn't reach Pending; a card that wants both names both ("in Recent or Past").
+- **No names for groups of sections yet** — "Past or Recent", "Recent or Pending" and "Pending or Future" will be needed often, and a group gets a name when cards need it. Trying showed that names exist that don't need Past or Future, so those stay the sections' names.
+- **Each Refresh moves Recent into Past** and leaves the Refresh trace at `Now`, the first trace of the new Recent; the Setup traces open the first Recent. Relative positions don't change (D179).
+- **Conditions about the past read Recent and Pending** ("if a creature attacked this turn"), and so do the cost marks (D183). Past isn't read by conditions.
+- **Duration counts from the trace entering Recent or Past from Pending or Future** (resolving, or an effect placing it there), starting over on each such entry; moving from Recent into Past doesn't restart it.
+- **Physical traces** (Duration 1) live in Recent and fade without reaching Past.
+- **An effect that places a trace** may place it in Past, Recent or Pending (D179).
+- **`Now` is not a section, and no trace is ever in it** (user): it is a point between two traces.
+
+**Why (user):** cards need a way to name the part of Past resolved this turn, and a section name is shorter than a phrase ("the current turn"). Recent and Past mirror Pending and Future, which are separate sections too.
+
+**Considered:**
+- **N1, Recent as a part of Past:** Past stays one section, so "in Past" also reaches this turn's traces — shorter card text for trace cards, but not symmetric to Pending and Future.
+- **"Resolved" as the section's name** — every trace in Past is resolved, so it doesn't say "this turn".
+- **Names for the groups** (Claude): Resolved (Past or Recent), Present (Recent or Pending), Unresolved (Pending or Future); "This turn" for Recent or Pending; Behind and Ahead.
+
+**Accepted cost:** card sketches that meant "resolved" now say "in Recent or Past" (`docs/cards/mid-level.md`, `element-identities.md`).
+
+**Replaces** (→ `decisions-archive.md`): D180's turn sections and "the current turn"; D181's Refresh trace as "the turn boundary" and "conditions read only the current turn"; D179's "Duration counts from entering Past" and "anywhere in Past or Pending". Rewrites D182 and D183 in place (same session).
+
+→ `overview.md` (§1 Aether, §3 Refresh, time words, Move and attack, cost flavors); `glossary.md` (Section, Aether, Trace, Physical Trace, Now marker, Recent replacing Current turn, `~`, `*`); `object-properties.md`; `interaction-stack.md`; `setup.md`; `economy.md`; `champions.md`; `examples/cinder-verdict.md`; `docs/cards/design-traps.md`, `mid-level.md`, `element-identities.md`; `docs/architecture/implementation-plan.md`; `CLAUDE.md`.
+
+---
+
+### D183 — The cost marks read the Aether: once per turn and the commit lock are conditions on the traces in Recent and Pending
 
 `PLAN.md` Track A item 126, 2026-12-27/28. Before: D181 tracked once per turn on the permanent, so destroying a trace couldn't free the ability again, with the mechanism open; the `~`/`!` lock was "the permanent can't activate abilities this turn", held by the permanent (D144, D176, D177).
 
 **Adopted (user):**
-- **Once per turn reads the Aether:** `x*En` spends exactly x, and the ability can be activated only while **no trace with its action that you control is in the current turn** (this turn's section of Past, `Now` and Pending). Abilities that share an action share the limit: the user's "you may activate exactly one of these abilities" is a card design.
-- **Commit reads the Aether:** a permanent can activate abilities only while **no trace in the current turn shows it paying a `~` or `!` cost**. Traces record the costs paid (D181), the mark included.
+- **Once per turn reads the Aether:** `x*En` spends exactly x, and the ability can be activated only while **no trace with its action that you control is in Recent or Pending** (D184). Abilities that share an action share the limit: the user's "you may activate exactly one of these abilities" is a card design.
+- **Commit reads the Aether:** a permanent can activate abilities only while **no trace in Recent or Pending shows it paying a `~` or `!` cost**. Traces record the costs paid (D181), the mark included.
 - **Exhaust** is commit plus its drain: the drain of all remaining Energy changes the permanent for good, so destroying the trace frees the permanent but gives no Energy back.
 - **Whether an activation is legal is checked against the truth,** not the player's view. A player who is shown a trace as something else (a Pretend) and activates is refused, and that is a contradiction for the Pretend (D173).
 
@@ -49,7 +78,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **Traces that change objects:**
   - **A permanent's trace** carries the permanent's lasting effects. They reach every object that meets their conditions, newcomers included, and end when the permanent, its trace or the ability is gone.
   - **Terrain's lasting effects** sit at the Setup trace for terrain and work the same way.
-  - **A trace with a lasting effect of its own** ("Creatures you control get +1 Power. Duration 8") reaches every object that meets its conditions, newcomers included, unless the card says otherwise. It ends when the trace or that ability is gone. It works wherever the trace is: in Past, and in Future while it waits (Light's vigils).
+  - **A trace with a lasting effect of its own** ("Creatures you control get +1 Power. Duration 8") reaches every object that meets its conditions, newcomers included, unless the card says otherwise. It ends when the trace or that ability is gone. It works wherever the trace is: in Recent and Past, and in Future while it waits (Light's vigils).
   - **A trace with a one-time effect** changes base values. Destroying it doesn't undo them; it only takes its record out of what temporal conditions read (D180).
   - **The Setup and Refresh traces** follow the same rule; the Setup traces carry the lasting effects of what they created.
 - **A trace has one-time effects or lasting effects, not both.** A card that wants both splits them with "Afterwards" (`PLAN.md` item 102).
@@ -57,7 +86,7 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 - **A permanent's trace lasts exactly as long as the permanent, both ways:** it doesn't fade while the permanent exists, and destroying it destroys the permanent (un-summon, D141). Its price is set card by card. A permanent gets no harder to reach through its trace as it ages; a card that wants that says so ("Destroy target trace of a permanent that entered this turn").
 - **The Setup trace is split wherever the order could matter,** always the same way: Setup leaves five Setup traces, from left to right — the Map's rules (lasting effects a Map brings, such as "all creatures have +1 Power"), terrain, the Neutral permanents, Champion A's, Champion B's. A single Setup trace stays only where the order can never matter; between the Map's rules, terrain's, Neutrals' and Champions' lasting effects it can. The Map's rules come first: they are the frame everything placed afterwards builds on.
 - **Cards in the Mind have no lasting effects.** A card that wants one (like MTG's Anger) creates a trace with a trigger: *"When this card is put into your Discard, create a trace with 'Creatures you control have Haste. Destroy this trace if that card leaves your Discard.' Duration 20."* That trace works like any trace with a lasting effect.
-- **The default Duration of a trace with a one-time effect is 1** (DD2), as for physical traces; a card may print a longer one. A trace with a lasting effect keeps the long default (about 10 turns, a placeholder, D144) unless it states its own. Once resolved, a one-time trace matters only to conditions, which read the current turn, and to cards that act on Past (replay, the water cycle, destroying traces in Past).
+- **The default Duration of a trace with a one-time effect is 1** (DD2), as for physical traces; a card may print a longer one. A trace with a lasting effect keeps the long default (about 10 turns, a placeholder, D144) unless it states its own. Once resolved, a one-time trace matters only to conditions, which read Recent and Pending, and to cards that act on resolved traces (replay, the water cycle, destroying traces in Recent or Past).
 - **Pure left to right stays; playtesting decides** (T1). Sky Banner ("Allies with Flying get +1 Power") left of Wind Shrine ("Allies have Flying") gives a flyer no bonus until someone moves a trace; the dependency rule stays the fallback (`playtest-variants.md`).
 - **Countdown changes only through one-time effects** ("gains/loses Countdown X", D179). A lasting effect may give them to new traces ("abilities you activate gain Countdown 1").
 
@@ -97,9 +126,9 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 `PLAN.md` Track A item 85 (what D180 left open), 2026-12-23. Before: Refresh and Setup left no trace, so expiry, recharge and falls caused by expiry couldn't be asked about; D180's turn boundary was a bare marker; whether conditions may read earlier turns was open; every trace was an ability's.
 
 **Adopted (user):**
-- **Each Refresh leaves a Refresh trace** (action Refresh) at `Now`. It records what Refresh did — expiry, recharge, mana refresh, countdown, falls caused by expiry — and **is the turn boundary** D180 places. It has no controller and Duration 1, so it fades in the next Refresh, as the next one is created.
-- **Setup leaves the Setup traces** (action Setup), the first boundary, in place of the first Refresh trace (Setup is A's first Refresh and Beginning, D114). They create the Map's rules, terrain's lasting effects, the Champions and the permanents the Map places, so each lasts as long as anything it created exists — the whole game for terrain's and each Champion's. How many there are and in what order: D182.
-- **Conditions read only the current turn** (D180). Older turn sections aren't read, so older boundaries can fade.
+- **Each Refresh leaves a Refresh trace** (action Refresh) at `Now`. It records what Refresh did — expiry, recharge, mana refresh, countdown, falls caused by expiry — and is the first trace of the new Recent (D184). It has no controller and Duration 1, so it fades in the next Refresh, as the next one is created.
+- **Setup leaves the Setup traces** (action Setup), opening the first Recent (D184), in place of the first Refresh trace (Setup is A's first Refresh and Beginning, D114). They create the Map's rules, terrain's lasting effects, the Champions and the permanents the Map places, so each lasts as long as anything it created exists — the whole game for terrain's and each Champion's. How many there are and in what order: D182.
+- *(What conditions read: D184.)*
 - **An ability trace** is a trace an ability left — casting a card is activating its Cast ability (D142), so every trace except the Refresh and Setup traces. **Cards that move, destroy, delay or copy traces name ability traces** ("destroy target ability trace"); conditions say "trace" and so also see what Refresh did. No rule protects the Refresh and Setup traces: no card reaches them unless it says so.
 - **Kinds of trace are told apart by what traces carry:** their actions (D170) — every ability has one, Cast and Summon included, and triggers too — and whether they are activated or triggered, a Trace property. Group names come only when cards need them.
 - *(Once per turn: D183.)*
@@ -118,18 +147,17 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
-### D180 — Past is the record temporal conditions read: turn sections, the current turn; a trace records what conditions need; physical traces last the turn; a destroyed trace takes its record with it
+### D180 — Past is the record temporal conditions read: turn sections, the current turn; a trace records what conditions need; physical traces last the turn; a destroyed trace takes its record with it *(replaced parts in `decisions-archive.md`)*
 
 `PLAN.md` Track A item 85 (the Aether as a view of the history), 2026-12-22/23. Before: card text read the past through a separate **history track** of instruction outputs, one per copy, which nothing could act on (D98, D163); the Aether held only objects, and physical traces left it on resolution (D45), so the Aether wasn't a record of what happened.
 
 **Adopted (user):**
 - **Past is the record that temporal conditions read.** A condition about the past asks about the traces in the Aether, as the asking observer's Aether shows them (hidden and deceived parts included, D173, D175). The engine's log for replays and determinism is separate, and the rules never read it (D97).
-- **Past has turn sections.** Each Refresh places a turn boundary at `Now`; as with every automatic movement, nothing else moves (D179). A trace belongs to the turn section it sits in — where it resolved, or where an effect placed it — not to the turn it was created in.
-- **The current turn** (working name) is this turn's section of Past, `Now` and Pending. Pending is always empty when a turn ends, and traces whose Countdown reaches 0 in Refresh belong to the new turn, so Pending is always part of the current turn; Future never is.
-- **Cards say "this turn" for both a duration and a condition about the past:** "gets +3 Power this turn" lasts until the next Refresh (D177); "if a creature attacked this turn" reads the traces in the current turn — the same span, from this turn's Refresh on, and grammar tells the two apart. Conditions ask about traces, not acts: *"for each other trace of yours this turn"*, not "for each spell you cast". "Whenever you cast …" stays a trigger: it fires at the moment and needs no record.
+- *(Turn sections and the current turn: replaced by the section Recent, D184.)*
+- **Cards say "this turn" for both a duration and a condition about the past:** "gets +3 Power this turn" lasts until the next Refresh (D177); "if a creature attacked this turn" reads the traces in Recent and Pending (D184) — the same span, from this turn's Refresh on, and grammar tells the two apart. Conditions ask about traces, not acts: *"for each other trace of yours this turn"*, not "for each spell you cast". "Whenever you cast …" stays a trigger: it fires at the moment and needs no record.
 - **A trace records what conditions need to read:** its outputs (D96) and the costs paid, per observer like all its parts; entries a lie made belong to its Pretend group (D165, D173). It starts with little; a card that needs more adds it.
 - **A destroyed trace is gone, and its record with it.** A trace destroyed in Pending or Future, or Remanded, leaves nothing to read; destroying or moving a trace in Past changes what happened. Wanted: every Element's Aether tools also rewrite history.
-- **Physical traces have Duration 1:** they stay in Past, faint, for the current turn, observed only through what they act on (D172).
+- **Physical traces have Duration 1:** they stay in Recent, faint, for their turn (D184), observed only through what they act on (D172).
 - **Accepted restrictions:** a physical action of an earlier turn can't be asked about ("attacked last turn"), and "this game" can't be asked at all — a condition sees only traces that haven't faded.
 
 **Why (user):** the Aether gains weight when it is the truth about what happened in which turn; per-observer views already exist in the Aether (H-b), so nothing new is needed for them. A destroyed trace that stayed in Past as "countered" would be a special case where the Aether no longer shows the true history. Reading a trace's turn from its position keeps one source of truth, visible on the board, and lets moving a trace mean something; a creation timestamp would be history the Aether doesn't show. Conditions keep saying "this turn": D177 already made it the span a query reads, and the current turn covers exactly that span. Rewriting history by destroying, delaying and moving traces is expected to be interesting in play. Checked against typical conditions — Morbid, Raid, Storm and Combo, a first-spell discount, Revolt, Spectacle, "entered this turn": each fits "a trace [of yours] in the current turn [has action X / did Y]".
@@ -148,20 +176,20 @@ Decisions, and parts of decisions, that later decisions replaced are in `decisio
 
 ---
 
-### D179 — Countdown X counts down in a player's Refresh; Duration counts from entering Past; Future is sorted by Countdown; only Now moves; an effect that moves a trace lets its player place it
+### D179 — Countdown X counts down in a player's Refresh; Duration counts from entering Past; Future is sorted by Countdown; only Now moves; an effect that moves a trace lets its player place it *(replaced parts in `decisions-archive.md`)*
 
 `PLAN.md` Track A items 101 (Countdown X) and 54 (how Future is ordered), 2026-12-21/22, after item 125 showed that a position in the Aether may decide which ongoing effect applies first. Before: Countdown was a property recorded only in item 101 (user, 2026-11-23), with what it counts left open; no doc said when Duration starts counting; Pending was LIFO and Past ordered by entry, but no doc said how Future is ordered or where a moved trace lands.
 
 **Adopted (user):**
 - **Countdown X is a property of Card and Trace,** not of Permanent, like Speed: on a permanent card it reaches the trace and never the permanent. A card without one has Countdown none. A trace with a Countdown waits in Future.
 - **It counts down only in a player's Refresh,** by 1, as part of Refresh's one instruction (D177). A trace whose Countdown reaches 0 loses it and enters Pending, so it resolves in that turn's Beginning: Countdown 1 cast in A's turn resolves at the start of B's turn.
-- **Duration counts from the trace entering Past, and starts over each time it enters** (user, 2026-12-24): "this turn" is the turn the trace resolved in, and a trace returned from Past to Future gets its full Duration again when it resolves. Only the Duration number is stored, possibly changed by effects.
+- **Duration counts from the trace entering Recent or Past from Pending or Future, and starts over on each such entry** (user, 2026-12-24; sections: D184): "this turn" is the turn the trace resolved in, and a trace returned from Past to Future gets its full Duration again when it resolves. Only the Duration number is stored, possibly changed by effects.
 - **Duration and Countdown count differently** (kept; playtesting decides): Duration counts down at the end of a player's turn (the current turn always counts, D177), Countdown at the start of a player's turn. They differ only for a trace created in a player turn, by the Neutral turn in between.
 - **A Countdown that reaches 0 mid-turn,** through an effect, enters Pending at once, with normal priority.
 - **Effects change Countdown as a number:** delay is "gains Countdown X", speeding up is "loses Countdown X". Countdowns on one trace combine into one, their values added. A trace in Pending that gains Countdown moves to Future.
 - **Only Now moves.** Future is sorted by Countdown, lowest next to Pending. Automatic movements never change relative positions: counting down keeps Future's order; traces whose Countdown reaches 0 in Refresh enter Pending in that order; resolving moves Now past a trace, so Past is in resolution order.
 - **A new trace without Countdown enters Pending next to Now,** as on MTG's stack: a response resolves before what it responds to. Start-of-turn triggers therefore resolve before the traces whose Countdown ran out in that Refresh.
-- **An effect that moves a trace or changes its Countdown lets that effect's player place it** — the player whose effect it is, not the trace's controller — anywhere in Past or Pending, or among the Future traces with the same Countdown. This covers a trace created with Countdown (its caster places it), delaying an opponent's trace (the delaying player places it), a Countdown removed mid-turn (anywhere in Pending), and a trace returned from Past to Future or moved within Past.
+- **An effect that moves a trace or changes its Countdown lets that effect's player place it** — the player whose effect it is, not the trace's controller — anywhere in Past, Recent (D184) or Pending, or among the Future traces with the same Countdown. This covers a trace created with Countdown (its caster places it), delaying an opponent's trace (the delaying player places it), a Countdown removed mid-turn (anywhere in Pending), and a trace returned from Past to Future or moved within Past.
 
 **Why:** counting in player Refreshes lands every countdown at the start of a player's turn, where it is useful: "Add 3 mana. Countdown 2" counted like Duration would arrive in Neutral B's turn and be emptied in A's Refresh. Duration keeps D177's counting so that Duration 1 stays "this turn"; the two read as a pair (end of a player's turn, start of a player's turn). Counting from entering Past matches "how long it persists in Past": "Target creature gets +3 Power this turn. Countdown 2" counted from creation would expire in Future before it ever applied. Mid-turn entry needs no new rule, since Pending already works this way, and a trace waiting at 0 in Future would be a strange state; the cost is that speeding up a Countdown 1 is strong. A sorted Future shows what resolves next, and the number and the position can never disagree. Ties need a rule: choosing makes creation and delay placement tools on a timeline people watch, while automatic movements keep the order, so no one chooses when no one acted (a trace counting down to the Countdown of a Frozen one stays on its far side). Placing a new trace deeper than Now adds nothing that passing doesn't give, and would put a placement decision on every cast, Neutral Behaviors included. Past has no key of its own — Duration doesn't order traces — so placing there is free, as in Pending; moving traces is meant to matter.
 

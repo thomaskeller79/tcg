@@ -101,7 +101,7 @@ All six are answered (D123–D127, and the Root view layout in §1). The remaini
 Nothing had to be paused for lack of a guess. Not built in this pass because no prototype card needs them yet; each is filed as a `PLAN.md` Track B item:
 
 - **Deception (D18):** faces, claims, Mimic, collapse; concealment effects beyond the Root default (Shadow, D178).
-- **Past as the record (D180)** — turn sections, traces recording their outputs — and card text reading it ("a creature attacked this turn").
+- **Recent as the record (D180, D184)** — the Recent section, traces recording their outputs — and card text reading it ("a creature attacked this turn").
 - **Remand and delays into the Future section** (D69, D38, D138); un-summon is outside the prototype (D141).
 - **The effect form outside the prototype scope (D104):** targeted triggers (G25), choices at resolution, modes, `X` costs, costs on options (D135).
 - **Mulligans** (G13), and Structures a terrain card brings at Setup (`resources-terrain.md` Open question 3).

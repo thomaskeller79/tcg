@@ -4,9 +4,48 @@
 
 ---
 
+### D184 — replacements in D181, D180 and D179 (turn sections, the current turn, Duration from entering Past)
+
+*Replaced by D184 (2026-12-28): Recent is a section of its own, between Past and `Now`. Moved verbatim.*
+
+**D181, adopted, in "Each Refresh leaves a Refresh trace":**
+
+and **is the turn boundary** D180 places.
+
+**D181, adopted, in "Setup leaves the Setup traces":**
+
+(action Setup), the first boundary, in place of
+
+**D181, adopted:**
+
+- **Conditions read only the current turn** (D180). Older turn sections aren't read, so older boundaries can fade.
+
+**D180, adopted:**
+
+- **Past has turn sections.** Each Refresh places a turn boundary at `Now`; as with every automatic movement, nothing else moves (D179). A trace belongs to the turn section it sits in — where it resolved, or where an effect placed it — not to the turn it was created in.
+- **The current turn** (working name) is this turn's section of Past, `Now` and Pending. Pending is always empty when a turn ends, and traces whose Countdown reaches 0 in Refresh belong to the new turn, so Pending is always part of the current turn; Future never is.
+
+**D180, adopted, in "Cards say this turn":**
+
+"if a creature attacked this turn" reads the traces in the current turn — the same span
+
+**D180, adopted, in "Physical traces have Duration 1":**
+
+they stay in Past, faint, for the current turn, observed
+
+**D179, adopted:**
+
+- **Duration counts from the trace entering Past, and starts over each time it enters** (user, 2026-12-24): "this turn" is the turn the trace resolved in, and a trace returned from Past to Future gets its full Duration again when it resolves.
+
+**D179, adopted, in "An effect that moves a trace":**
+
+anywhere in Past or Pending, or among the Future traces with the same Countdown. This covers
+
+---
+
 ### D183 — replacements in D181, D177 and D144 (once per turn and the `~` lock held by the permanent)
 
-*Replaced by D183 (2026-12-28): once per turn and the commit lock are conditions on the traces in the current turn. Moved verbatim.*
+*Replaced by D183 (2026-12-28): once per turn and the commit lock are conditions on the traces in Recent and Pending (D184). Moved verbatim.*
 
 **D181**, adopted:
 

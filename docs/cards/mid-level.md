@@ -153,8 +153,8 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
   - who controls it.
 
   Only the combinations that stand out became concepts.
-- **Destroy.** In Pending or Future it's a counter. In Past it ends a lasting effect.
-- **Move.** Between sections (speed up, delay, back from Past to Pending) and within one (swap).
+- **Destroy.** In Pending or Future it's a counter. In Recent or Past it ends a lasting effect.
+- **Move.** Between sections (speed up, delay, back from Recent or Past to Pending) and within one (swap).
 - **See.** A trace is always observed, except a physical trace whose objects nobody observes (D172). Its content can be hidden or revealed.
 - **Change.** A trace's targets, values, controller, Duration and Countdown, and whether it is frozen.
 
@@ -163,7 +163,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 | Element | Create | Destroy and move | See and change |
 |---|---|---|---|
 | **Light** | Activating a Neutral permanent's ability; flicker; prophecy; vigils | Counter | Reveals a trace's content and breaks Pretends on traces; making a trace Neutral (idea) |
-| **Fire** | Pacts | Destroys traces in Past; speeds up any trace | Shorter Duration |
+| **Fire** | Pacts | Destroys traces in Recent or Past; speeds up any trace | Shorter Duration |
 | **Metal** | Copying its own traces (with Water); timed machines | — | Strengthening a trace's values (proposed); formation pairs; merging traces |
 | **Earth** | Spread over several traces (maybe) | Pays off its own Countdowns (installments, growing installments); rooted traces | — |
 | **Darkness** | Hidden doom; traps | — | Hides a trace's content |
@@ -183,7 +183,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 
 **Fire — spending the future now.**
 - **Pacts:** power now, price later. *"Target creature gets +3 Power. Afterwards, Countdown 3: fell that creature."*
-- **Destroying traces in Past:** ends lasting effects sooner, its own and the opponent's. Un-summoning a permanent is not a default of it.
+- **Destroying traces in Recent or Past:** ends lasting effects sooner, its own and the opponent's. Un-summoning a permanent is not a default of it.
 - **Speeding up any trace:** runs a Countdown down. At its strongest: *"All traces in Future resolve now."* (user, 2026-12-17; holding traces back so they arrive together is Ice's, a delay).
 - **Shorter Duration.**
 - Fire destroys its own Discard cards as a cost (the Mind), but doesn't recast them; recasting is Ice's.
@@ -211,7 +211,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 - **Delay:** an existing trace resolves later. Not only on spells: a creature can delay too (user's example). *"4!En, 2 mana: Delay target trace you control and target trace you don't control by 2."*
 - **The dam** (user, 2026-12-16): a barrier in Future, which works like a battlefield moving toward now on its own, so blocking a trace's way is one way to deal with its position. *"Countdown 2. This Countdown doesn't count down. If a trace an opponent controls would move past this trace, it doesn't unless its controller pays its mana cost again."* "Moving past" means its Countdown would drop below this one's; traces already below it aren't held. Open: how the dam ends. A second card can hold back Ice's own traces instead, so they all arrive together in one big turn. "Past" and "between" in Future: `PLAN.md` Track A item 103.
 - **Freeze:** a trace in Future stops counting down. Close to a counter, but a change, not a destroy. *"Target trace gains Countdown 1 and Frozen."*
-- **Replay:** a trace in Past returns to Pending and resolves again.
+- **Replay:** a trace in Recent or Past returns to Pending and resolves again.
 - **Stasis:** a permanent becomes a trace held in Future, and returns exactly as it was.
 - **Longer Duration:** the only Element that makes temporary effects last.
 - No several-traces style of its own: it owns delay.
@@ -219,7 +219,7 @@ Excitement and power of each Element's card advantage and card quality, 1–5, r
 **Water — flow.**
 - **Copying its own traces** (shared with Metal).
 - **Dripping:** a trace that repeats itself, smaller. *"Target creature takes 1 damage, ignoring Armor. Copy this trace with Countdown 1; the copy targets the same creature."* As written, every copy copies itself again, so it drips until the target is gone; a card that should stop says so.
-- **The water cycle:** a trace in Past returns to Future and comes again later. Nobody else sends a trace back into Future (Ice's replay sends one to Pending, to resolve at once). Water's Aether is cycles: dripping, copying its own traces, returning — always the same things again.
+- **The water cycle:** a trace in Recent or Past returns to Future and comes again later. Nobody else sends a trace back into Future (Ice's replay sends one to Pending, to resolve at once). Water's Aether is cycles: dripping, copying its own traces, returning — always the same things again.
 
 **Air — the Aether as space.** Fire and Ice see the Aether as a timeline; Air sees a space where it moves things around.
 - **Swapping traces:** in Pending, or by swapping Countdowns.
@@ -344,7 +344,7 @@ The structure of the Aether matters: which traces wait together, and where. Open
 - **Light:** mass freeing is an option, not a decision.
 
 **Stopping a creature** (three neighbours):
-- **Earth — turn to stone** (user, 2026-12-17): it can't be damaged and can't act, which protects as much as it stops — on an enemy it buys time and lets slow creatures catch up; on its own creature it protects. *"As long as this is in Past, target creature can't be damaged and its Energy becomes 0."* It ends when the trace fades from Past. A stoned creature that gains Chilled shatters (Chilled 1 is at least Energy 0).
+- **Earth — turn to stone** (user, 2026-12-17): it can't be damaged and can't act, which protects as much as it stops — on an enemy it buys time and lets slow creatures catch up; on its own creature it protects. *"As long as this is in Recent or Past, target creature can't be damaged and its Energy becomes 0."* It ends when the trace fades from Past. A stoned creature that gains Chilled shatters (Chilled 1 is at least Energy 0).
 - **Darkness — sleep:** it can't act.
 - **Ice — Chilled:** slows it every turn, and shatters it once Chilled reaches its Energy (Chilled X, below).
 
@@ -538,7 +538,7 @@ The lurer casts it on their own turn and walks the creature in the opponent's Ac
 
 **Terrain and mana** (user, 2026-12-09):
 - **Burning (Fire):** a scorched terrain produces no mana for a given number of turns, then grows back by itself (the timer running out, not something Fire does). *Scorched X* is a keyword with a number that counts down like Burning (user, 2026-12-14). A scorched terrain still connects its network — mana from terrain behind it keeps flowing and the bond stays; only its own mana stops. It hits whoever controls the terrain, Fire included. A desert (a terrain kind that produces nothing, or only every other turn) only if we need it.
-- **Wildfire (Fire, evergreen; user 2026-12-14):** Fire's fire walks across the map as a front. *Burning X* is a keyword on a terrain: each Unit there is dealt 1 damage at the beginning of its controller's turn; once per round X drops by 1, and at Burning 1 the keyword goes and the terrain is scorched. These triggers need no choice, so they happen whoever controls the terrain. *Spreading* is the caster's trace in Future, which comes back each turn and picks the next terrain: an ability granted to the terrain would be the terrain's controller's (D174), who would steer the fire away. Only the head spreads, so the fire is a front with a cooling tail, not a blaze that doubles each turn. *"Wildfire. Target terrain gains Burning 3. Afterwards, Countdown 1: a terrain next to the last one this burned gains Burning 3. Repeat twice."* The fire stops by itself: the trace has a fixed number of steps, and each terrain burns out and then grows back; the opponent can stop the front early by answering the trace. A trace that walks is one way to spread fire, not the only one (user, 2026-12-14); another is a lasting trace in Past whose ability spreads it for mana — *"4 mana: Target terrain gains Burning 3. 2 mana: Target terrain next to a terrain with Burning gains Burning 3. Activate only while this trace is in Past."* (traces' activated abilities: `PLAN.md` Track A item 104). The scorched ground behind the front is Fire's: it summons there (§Create) and the opponent's mana stops there (above). Details open.
+- **Wildfire (Fire, evergreen; user 2026-12-14):** Fire's fire walks across the map as a front. *Burning X* is a keyword on a terrain: each Unit there is dealt 1 damage at the beginning of its controller's turn; once per round X drops by 1, and at Burning 1 the keyword goes and the terrain is scorched. These triggers need no choice, so they happen whoever controls the terrain. *Spreading* is the caster's trace in Future, which comes back each turn and picks the next terrain: an ability granted to the terrain would be the terrain's controller's (D174), who would steer the fire away. Only the head spreads, so the fire is a front with a cooling tail, not a blaze that doubles each turn. *"Wildfire. Target terrain gains Burning 3. Afterwards, Countdown 1: a terrain next to the last one this burned gains Burning 3. Repeat twice."* The fire stops by itself: the trace has a fixed number of steps, and each terrain burns out and then grows back; the opponent can stop the front early by answering the trace. A trace that walks is one way to spread fire, not the only one (user, 2026-12-14); another is a lasting trace in Recent or Past whose ability spreads it for mana — *"4 mana: Target terrain gains Burning 3. 2 mana: Target terrain next to a terrain with Burning gains Burning 3. Activate only while this trace is in Recent or Past."* (traces' activated abilities: `PLAN.md` Track A item 104). The scorched ground behind the front is Fire's: it summons there (§Create) and the opponent's mana stops there (above). Details open.
 - **Earthquakes (Earth):** *"Rift. Exchange target terrain in your realm with an adjacent terrain. Permanents on them move with them."* It reshapes the network — a distant terrain moves into connection, an enemy's path is cut, an enemy standing there is dragged along. Terrain doesn't move today: `PLAN.md` Track A item 119.
 - **Ice** drops the knot: freezing ground that pauses bonds would be mana denial on top of Ice's control. Ice sheets: open list (Ice's shatter chain and ice sheets).
 - **Water:** water terrain is any terrain that can produce Water mana; Water summons on it; a flood is an option (open list: Water's flood).
@@ -588,5 +588,5 @@ Concepts without an owner (user, 2026-12-16). None is part of an Element's core 
 - **Granting and removing abilities (CH2):** it isn't clear yet which abilities the game will have; needs a list of keywords first (`PLAN.md` Track A item 39).
 - **Untargetable:** *"This can't be the target of your opponents' abilities."* (Magic's hexproof); a name is open (Shroud was a candidate for Shadow). A Light form came up: only while next to an ally (2026-12-13).
 - **Aging:** a one-shot loss of Health, *"Target creature ages: it gets −3 Health."* Taken from Fire as questionable — Fire doesn't need it, and aging that goes on is slow, not Fire.
-- **Duration as a design space** (user, 2026-12-24): making Duration longer or, above all, shorter could be a versatile tool, and it hasn't been explored yet. Since an effect lasts as long as its trace stays in Past, shortening a Duration ends the effect early and lengthening it keeps the effect going. Fire's shorter Duration and Ice's longer Duration (§The Aether) are first owners; what else it can do, and for whom, is open.
+- **Duration as a design space** (user, 2026-12-24): making Duration longer or, above all, shorter could be a versatile tool, and it hasn't been explored yet. Since an effect lasts as long as its trace stays in Recent or Past, shortening a Duration ends the effect early and lengthening it keeps the effect going. Fire's shorter Duration and Ice's longer Duration (§The Aether) are first owners; what else it can do, and for whom, is open.
 - **Obstacles for every Element:** making entry harder or impossible, each Element with its own flavorful obstacles (§Move). Earth has its own (mire, Quicksand, walls). Fire's burning ground (user, 2026-12-10): it can't be entered (capacity 0 in the Ground), and whoever stands in it must flee at the start of the next turn. Details are hard — a creature surrounded by fire, flyers, who picks the hex to flee to.
