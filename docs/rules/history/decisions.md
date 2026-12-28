@@ -27,7 +27,7 @@ Raised by the user after D183, 2026-12-28. Before: the Aether had three sections
 **Considered:**
 - **N1, Recent as a part of Past:** Past stays one section, so "in Past" also reaches this turn's traces — shorter card text for trace cards, but not symmetric to Pending and Future.
 - **"Resolved" as the section's name** — every trace in Past is resolved, so it doesn't say "this turn".
-- **Names for the groups** (Claude): Resolved (Past or Recent), Present (Recent or Pending), Unresolved (Pending or Future); "This turn" for Recent or Pending; Behind and Ahead.
+- **Names for the groups** (Claude): Resolved (Past or Recent), Present (Recent or Pending), Unresolved (Pending or Future); "This turn" for Recent or Pending; Behind and Ahead. The user's Afterglow (Past or Recent) and the suggestions Spotlight and Dawn are in `PLAN.md` item 39.
 
 **Accepted cost:** card sketches that meant "resolved" now say "in Recent or Past" (`docs/cards/mid-level.md`, `element-identities.md`).
 
