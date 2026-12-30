@@ -4,6 +4,48 @@
 
 ---
 
+### D185 — replacements in D173 and `asymmetric-information.md` (timestamp order, always explained contradictions, Hidden on whole objects)
+
+*Replaced by D185 (2026-12-30): beliefs are computed like the truth; Hidden is per property; Root sight pretends instructions at creation; a contradiction destroys only observed Pretends and may stay unexplained. Moved verbatim.*
+
+**D173, adopted, in "Requirements first":**
+
+a contradiction is an observation impossible under the belief and is resolved when it occurs, judged against what the rules allow;
+
+**D173, adopted, in "Pretend and Hidden are entries on game objects":**
+
+A view is the truth changed by its observer's Pretend entries, in timestamp order, without the objects Hidden from it.
+
+**D173, adopted, in "Contradiction":**
+
+It always ends, since destroying every relevant entry gives the true values.
+
+**D173, adopted, in "Hidden [observer]":**
+
+or granted by a static while its condition holds, checked after every instruction.
+
+**`asymmetric-information.md` §Requirements, B7:**
+
+- **B7. Contradictions are resolved** when they occur: afterwards the belief considers the observation possible. What is possible is judged against anything the rules allow, never against the true cards, the printed cards or the true state.
+
+**`asymmetric-information.md` §The core model:**
+
+> **There is one true state. Every observer's view of it is computed: the true values, changed by the observer's own Pretend entries, without the objects Hidden from it.**
+
+**`asymmetric-information.md` §The Root Slice:**
+
+the **Root Slice is hidden by default** through a default ability of every terrain (D173): **a permanent in this terrain's Root is Hidden from every observer that has no actor in the Root at distance ≤ 1 of it.**
+
+**`asymmetric-information.md` §Pretend groups:**
+
+A view applies its observer's entries to the true value in timestamp order: an absolute entry hides what came before it, and a later entry or observed change applies on top.
+
+**`asymmetric-information.md` §Contradiction:**
+
+Every difference between the truth and the view is a Pretend, so destroying every entry the instruction read gives the true values: the procedure always ends.
+
+---
+
 ### D184 — replacements in D181, D180 and D179 (turn sections, the current turn, Duration from entering Past)
 
 *Replaced by D184 (2026-12-28): Recent is a section of its own, between Past and `Now`. Moved verbatim.*
